@@ -289,6 +289,24 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Hotel management change does not affect real estate markets."
+  },
+  "b0d7c2ada9c0": {
+   "relevant": false,
+   "headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
+   "summary": "Abu Dhabi has greenlit a major housing support package worth over Dh6 billion for local citizens.",
+   "why": "This initiative targets local citizens rather than the general property market or investors.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Applies exclusively to Emirati citizens."
+  },
+  "44c813c21d0f": {
+   "relevant": true,
+   "headline": "Dubai Introduces Smart Housing Passport for Properties",
+   "summary": "A new digital identity system has been launched in Dubai to streamline property records and maintenance. The initiative offers homeowners lifetime access to essential documentation and AI-driven upkeep tools.",
+   "why": "It introduces new digital infrastructure affecting property management and records in Dubai.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves property management efficiency."
   }
  }
 }
