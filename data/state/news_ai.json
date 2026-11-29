@@ -1,222 +1,4 @@
 {
- "2026-11-28": {
-  "b0b9206e0010": {
-   "relevant": true,
-   "headline": "Dubai equities erase geopolitical losses",
-   "summary": "Financial and real estate shares drove a recovery that completely wiped out earlier market declines.",
-   "why": "It shows strong investor confidence in Dubai property and financial sectors.",
-   "category": "Macro & geopolitics",
-   "impact": "High",
-   "impact_reason": "Boosts investor sentiment and property market liquidity."
-  },
-  "4c902b7fb0d7": {
-   "relevant": true,
-   "headline": "Dubai airport expansion contracts reach $21.8bn",
-   "summary": "Aviation sector growth accelerates as major airport development contracts hit a massive milestone.",
-   "why": "Infrastructure growth of this scale directly drives real estate demand and economic expansion.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances long-term regional connectivity and property appeal."
-  },
-  "f4ef66452d78": {
-   "relevant": true,
-   "headline": "Aldar achieves $245m in Yas Island sales",
-   "summary": "Strong international and expatriate demand propelled recent property transactions for the developer in Abu Dhabi.",
-   "why": "It highlights robust foreign investment trends within the UAE property market.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Reflects strong buyer demand and developer sales performance."
-  },
-  "3aa9a4c8bbf5": {
-   "relevant": true,
-   "headline": "Etihad Rail opens two Al Dhafra stations",
-   "summary": "New passenger stations in Liwa and Madinat Zayed expand the national network ahead of a cultural festival.",
-   "why": "Transport infrastructure improvements can enhance regional accessibility and long-term development value.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves regional transport connectivity and accessibility."
-  },
-  "679910662fe5": {
-   "relevant": true,
-   "headline": "Etihad Rail connects Abu Dhabi desert towns",
-   "summary": "Madinat Zayed and Liwa stations officially join the passenger network to ease winter travel.",
-   "why": "Expanded rail connectivity links remote areas to the wider emirate, supporting future growth.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Expands national rail network access to regional towns."
-  },
-  "49a8d3143456": {
-   "relevant": false,
-   "headline": "Global oil benchmarks and UAE petrol prices",
-   "summary": "Global oil prices decline as the UAE prepares to announce upcoming fuel rate adjustments.",
-   "why": "This is a general macroeconomic news piece without direct impact on property or mortgages.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "No direct impact on real estate or mortgages."
-  },
-  "dcc769e07395": {
-   "relevant": false,
-   "headline": "Traffic congestion concerns for Dubai buyers",
-   "summary": "Rapid development in areas like Arjan raises questions about road infrastructure capacity.",
-   "why": "An opinion piece and reader query lacking hard news value.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Opinion piece containing no actionable news."
-  },
-  "308abd39be3f": {
-   "relevant": false,
-   "headline": "Dubai stocks record strong monthly gains",
-   "summary": "Equities surge on government incentives, corporate earnings, and foreign investment inflows.",
-   "why": "Broader stock market performance is not directly tied to real estate transactions.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Focuses on general equity markets rather than property."
-  },
-  "abe3589df081": {
-   "relevant": true,
-   "headline": "Dubai housing authority introduces smart property passports",
-   "summary": "A new digital passport system has been launched to consolidate residential data in Dubai. This initiative aims to streamline information access for the housing sector.",
-   "why": "It improves transparency and data organization across the local property market.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Enhances data management without altering market fundamentals."
-  },
-  "a7f80ccca095": {
-   "relevant": true,
-   "headline": "Binghatti takes Dubai real estate to Lagos",
-   "summary": "Binghatti Developer is hosting an exhibition to present its Dubai portfolio to investors in Lagos. The event targets international buyers interested in the local market.",
-   "why": "It highlights international marketing efforts targeting overseas capital for Dubai real estate.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Marketing event with minimal immediate impact on domestic supply."
-  },
-  "8c9272209425": {
-   "relevant": true,
-   "headline": "Aldar launches NOMA creative district in Abu Dhabi",
-   "summary": "Aldar has introduced an expansive creative neighbourhood spanning 88,000 square metres within Saadiyat Cultural District. The project expands the cultural and residential footprint in the capital.",
-   "why": "It increases the regional supply of mixed-use real estate developments.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Large-scale project launch expands regional cultural and residential supply."
-  },
-  "f876089f3cd4": {
-   "relevant": false,
-   "headline": "Fitch forecasts high profitability for Borouge",
-   "summary": "Fitch Ratings expects Abu Dhabi chemicals firm Borouge to maintain strong profitability through the decade.",
-   "why": "This is a corporate earnings report for a chemicals manufacturer, not real estate or macro property news.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Chemicals sector earnings do not impact property markets."
-  },
-  "5db69ce9a819": {
-   "relevant": true,
-   "headline": "Etihad Rail opens two passenger stations on November 30",
-   "summary": "Etihad Rail will launch two new passenger stations across the UAE at the end of November.",
-   "why": "New rail infrastructure enhances regional connectivity and can influence surrounding real estate demand.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improved transport infrastructure boosts regional property appeal."
-  },
-  "6afecbe3ce34": {
-   "relevant": true,
-   "headline": "Nakheel awards Dh1.4bn Palm Jebel Ali villa contract",
-   "summary": "Nakheel has given Ginco a Dh1.4 billion contract to build 176 luxury villas on Palm Jebel Ali.",
-   "why": "Major construction contracts signal continued development progress and buyer confidence on major waterfront projects.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Progress on major mega-projects drives market confidence."
-  },
-  "0cad42f68be2": {
-   "relevant": true,
-   "headline": "Comparing UAE Golden Visa residence routes and costs",
-   "summary": "An analysis evaluates the costs, trade-offs, and various pathways available for obtaining a UAE Golden Visa.",
-   "why": "Residency rules directly influence foreign investment and expatriate property buying decisions in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Golden visa details directly affect investor residency decisions."
-  },
-  "b1767ae53937": {
-   "relevant": true,
-   "headline": "Dubai launches smart housing passport for digital home IDs",
-   "summary": "The Mohammed Bin Rashid Housing Establishment introduced a smart housing passport providing digital property identities.",
-   "why": "Digital property documentation streamlines housing data management for owners across the property lifecycle.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Administrative digital tool with minimal direct market impact."
-  },
-  "50f2b9982915": {
-   "relevant": false,
-   "headline": "Aldar announces Eid Al Etihad mall celebrations",
-   "summary": "Aldar plans festive celebrations across six of its malls in Abu Dhabi, Al Ain, and Ras Al Khaimah.",
-   "why": "This is a lifestyle and retail event announcement rather than real estate news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Mall events do not affect real estate fundamentals."
-  },
-  "167f40a6d4b2": {
-   "relevant": true,
-   "headline": "Rental ruling requires landlords to provide registered Ejari contracts",
-   "summary": "A Dubai rental dispute ruling mandates that landlords supply tenants with officially registered Ejari agreements.",
-   "why": "Legal requirements regarding Ejari protect tenant rights and clarify rental contract compliance.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Enforces existing rental documentation rules without altering costs."
-  },
-  "e538e5ceb32b": {
-   "relevant": true,
-   "headline": "Dubai court rules withholding Ejari breaches tenancy contract",
-   "summary": "Dubai courts have ruled that landlords withholding an Ejari are in violation of the tenancy agreement.",
-   "why": "Court precedents reinforce strict adherence to rental registration laws in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Judicial clarification on tenancy law enforcement."
-  },
-  "59154dfe3095": {
-   "relevant": true,
-   "headline": "Dubai Stock Market Rises on Real Estate and Bank Growth",
-   "summary": "Local equities bounced back strongly, with the banking and property sectors leading the upward trend. This recovery signals positive economic momentum in the emirate.",
-   "why": "It reflects general economic conditions and market sentiment affecting the local property sector.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Reflects broad market sentiment without direct property policy changes."
-  },
-  "43350cd1735f": {
-   "relevant": true,
-   "headline": "Emaar India unveils new Gurugram office tower",
-   "summary": "Emaar India has introduced a Grade-A office building in Sector 65, Gurugram. The commercial project expands the developer's commercial portfolio.",
-   "why": "It shows international commercial property expansion by a major developer active in Dubai.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Regional commercial development has minimal direct Dubai impact."
-  },
-  "b7dc8f2e7222": {
-   "relevant": true,
-   "headline": "ACICO Industries profits from Dubai asset sale",
-   "summary": "ACICO Industries offloaded a Dubai property for AED 170 million. The transaction generated a notable profit of AED 45.1 million.",
-   "why": "It highlights significant property liquidity and corporate asset transactions within the local market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "A single corporate asset sale does not shift broader trends."
-  },
-  "2451c890f0e9": {
-   "relevant": true,
-   "headline": "Etihad Rail Expands Access to UAE Desert Destinations",
-   "summary": "New railway connections now link residents to Al Dhafra's desert landscapes and historic sites. The expansion facilitates domestic travel for upcoming holidays.",
-   "why": "Improves regional connectivity and accessibility across the UAE.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances regional connectivity and transport links."
-  },
-  "596f3f51497f": {
-   "relevant": true,
-   "headline": "Dubai Introduces Smart Housing Passport for Digital Identities",
-   "summary": "Dubai has unveiled the world's first smart housing passport to provide properties with a digital identity.",
-   "why": "Introduces a new digital tracking system for properties in Dubai.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Administrative digital update with minimal immediate market effect."
-  }
- },
  "2026-11-29": {
   "b4506779280e": {
    "relevant": true,
@@ -352,6 +134,53 @@
    "category": "Infrastructure",
    "impact": "Medium",
    "impact_reason": "Improves digital property management and records in Dubai."
+  }
+ },
+ "2026-11-30": {
+  "8c4bff1e189c": {
+   "relevant": true,
+   "headline": "Opec+ keeps output targets steady as quota reviews face delays",
+   "summary": "Opec+ plans to maintain current oil production targets in early 2027. Capacity reviews are postponed amid ongoing Gulf supply disruptions.",
+   "why": "Oil market stability significantly influences the broader UAE economy and investor sentiment.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Affects broader economic sentiment and oil revenues."
+  },
+  "6a9dcd3106fb": {
+   "relevant": true,
+   "headline": "Etihad Rail opens passenger ticket bookings for Al Dhafra routes",
+   "summary": "Travelers can now reserve train trips to Liwa and Madinat Zayed ahead of station openings. This expands passenger rail connectivity across the emirate.",
+   "why": "New transport links improve regional accessibility and boost surrounding property appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances regional connectivity and accessibility."
+  },
+  "221bc0361640": {
+   "relevant": true,
+   "headline": "US Federal Reserve enters quiet period amid rising inflation concerns",
+   "summary": "The central bank began its communication blackout window as traders anticipate upcoming rate decisions. Policymakers are closely monitoring broadening inflation pressures.",
+   "why": "Global interest rate trends directly impact mortgage costs and borrowing in Dubai.",
+   "category": "Macro & geopolitics",
+   "impact": "High",
+   "impact_reason": "Directly influences global interest rates and local borrowing costs."
+  },
+  "b040daeeb1d3": {
+   "relevant": false,
+   "headline": "OPEC+ delays contentious production capacity decision",
+   "summary": "OPEC+ postpones difficult discussions regarding future oil output quotas.",
+   "why": "This is a duplicate macro update with limited direct property impact.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Limited direct impact on real estate."
+  },
+  "78d153e05360": {
+   "relevant": false,
+   "headline": "Emaar founder launches Dubai Mall Online app",
+   "summary": "Emaar founder Mohamed Alabbar introduces a new online shopping application offering free delivery.",
+   "why": "This is a retail and e-commerce announcement rather than property news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Retail app launch with no real estate relevance."
   }
  }
 }
