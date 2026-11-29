@@ -334,6 +334,24 @@
    "category": "Infrastructure",
    "impact": "Low",
    "impact_reason": "Digital initiative with limited immediate financial effect."
+  },
+  "6a04e8da56dd": {
+   "relevant": false,
+   "headline": "OPEC's Future Uncertain Amid Evolving Global Oil Markets",
+   "summary": "Analysts discuss potential shifts in the global oil market and the future relevance of OPEC. The discussion stems from historical contexts and recent geopolitical pressures.",
+   "why": "This is a global macroeconomic topic unrelated to Dubai property, mortgages, or local residency rules.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "No direct link to Dubai real estate."
+  },
+  "b3eab02eba40": {
+   "relevant": true,
+   "headline": "Dubai Launches Smart Housing Passport for Properties",
+   "summary": "Dubai introduces a digital identity system designed for residential properties across the emirate. This initiative aims to streamline property documentation and management digitally.",
+   "why": "It introduces a new digital system for residential properties in Dubai, affecting property management.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves digital property management and records in Dubai."
   }
  }
 }

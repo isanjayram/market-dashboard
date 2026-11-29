@@ -259,5 +259,19 @@
 "impact_reason": "Digital initiative with limited immediate financial effect.",
 "watch": false,
 "topic": "Infrastructure"
+},
+{
+"id": "b3eab02eba40",
+"headline": "Dubai Launches Smart Housing Passport for Properties",
+"summary": "Dubai introduces a digital identity system designed for residential properties across the emirate. This initiative aims to streamline property documentation and management digitally.",
+"why": "It introduces a new digital system for residential properties in Dubai, affecting property management.",
+"source": "Dubai Chronicle",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zb0pkeEZlYkZIUE9ZTl9IRUJDTzEwMXBkWE9rUWRXbzZ4UzJ0MW9DbFhSZTVOTkNyay1YTTR3b1J2R21GWlBITXd4OHlRUlpvZnFLT0FZY2tVdEJhUGVFTzJpeVdTTG1nY2x5ZDdUYnhXcUh0ZzhoNnEtTQ?oc=5",
+"published": "2026-11-29T17:47+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Improves digital property management and records in Dubai.",
+"watch": false,
+"topic": "Infrastructure"
 }
 ]

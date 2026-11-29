@@ -20,7 +20,7 @@
    "headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
    "summary": "Abu Dhabi has allocated Dh6.13 billion for citizen housing benefits. The package covers ready-built homes, residential land, and housing loans.",
    "why": "This massive government housing package directly impacts local real estate supply and citizen welfare.",
-   "age_hours": 2.4,
+   "age_hours": 2.8,
    "topic": "abu dhabi"
   },
   {
@@ -39,7 +39,7 @@
    "headline": "Abu Dhabi Launches $1.67bn Housing Package",
    "summary": "Nearly 3,900 citizens will benefit from a newly announced housing benefits package.",
    "why": "Government-backed housing allocations influence domestic property demand and residential development.",
-   "age_hours": 2.9,
+   "age_hours": 3.2,
    "topic": "abu dhabi"
   },
   {
@@ -58,8 +58,27 @@
    "headline": "Dubai Property Market Hits $3.6 Billion in Weekly Sales",
    "summary": "Dubai's property sector achieved $3.6 billion in transactions over the past week. This included a notable $21 million apartment sale.",
    "why": "It provides a clear snapshot of current weekly market liquidity and high-value transactions.",
-   "age_hours": 19.1,
+   "age_hours": 19.5,
    "topic": "Supply & market reports"
+  },
+  {
+   "id": "b3eab02eba40",
+   "title": "Dubai Smart Housing Passport: A Digital Identity for Every Home",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zb0pkeEZlYkZIUE9ZTl9IRUJDTzEwMXBkWE9rUWRXbzZ4UzJ0MW9DbFhSZTVOTkNyay1YTTR3b1J2R21GWlBITXd4OHlRUlpvZnFLT0FZY2tVdEJhUGVFTzJpeVdTTG1nY2x5ZDdUYnhXcUh0ZzhoNnEtTQ?oc=5",
+   "source": "Dubai Chronicle",
+   "kind": "search",
+   "published": "2026-11-29T17:47+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves digital property management and records in Dubai.",
+   "watch": false,
+   "headline": "Dubai Launches Smart Housing Passport for Properties",
+   "summary": "Dubai introduces a digital identity system designed for residential properties across the emirate. This initiative aims to streamline property documentation and management digitally.",
+   "why": "It introduces a new digital system for residential properties in Dubai, affecting property management.",
+   "age_hours": 0.1,
+   "topic": "Infrastructure"
   },
   {
    "id": "a05456621df1",
@@ -77,36 +96,36 @@
    "headline": "Ras Al Khaimah Penthouse Listed with Private Yacht",
    "summary": "A luxury penthouse in Ras Al Khaimah has hit the market with a price tag of $26.1 million. The property purchase includes a private luxury yacht.",
    "why": "It highlights luxury bundling trends in the wider UAE property market.",
-   "age_hours": 17.6,
+   "age_hours": 18.0,
    "topic": "Macro & geopolitics"
   },
   {
-   "id": "94880369512e",
-   "title": "UAE Business: Dubai launches smart housing passport initiative",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xQ3dLNjJrS21wNUp1ZFlSeWhCSzJiZW40RlZzTXFoQXc1Ykp2bVlHU0FiR1Y1TUJQaGlUd0xZRlMxZGZXOVlnakpRWF8xSDF0UTRV?oc=5",
-   "source": "Gulf Daily News (Bahrain)",
+   "id": "474cf07302ec",
+   "title": "Dubai launches smart housing passport initiative",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnkyVTVGaUJ5bm1yOU5Na1ZmYTAzZHBtbGd3MUNQVmhmZlYtUGxlSFVNc0NXZmpOVGNhTEFrR1V2T1VsNUxyV1R0LV9kWDFKelozak9qLVRYV3E2YXZoS09DWm1BMGRxdk1HMHBuQ01uTVBxX2JINTZIX3B4OENFblRaYkhYeTZUOHp3N0JpeDA3Zw?oc=5",
+   "source": "TradeArabia",
    "kind": "search",
-   "published": "2026-11-28T19:05+04:00",
+   "published": "2026-11-28T19:02+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Infrastructure",
+   "category": "Macro & geopolitics",
    "impact": "Low",
-   "impact_reason": "Digital initiative with limited immediate financial effect.",
+   "impact_reason": "Administrative initiative with limited immediate financial impact.",
    "watch": false,
    "headline": "Dubai Introduces Smart Housing Passport Initiative",
-   "summary": "Dubai has rolled out a new smart housing passport program. The initiative aims to enhance the residential sector through digital solutions.",
-   "why": "It introduces a new government housing technology initiative in Dubai.",
-   "age_hours": 22.4,
-   "topic": "Infrastructure"
+   "summary": "Dubai has rolled out a new smart housing passport scheme. Details outline digital documentation for residential properties.",
+   "why": "Government prop-tech initiatives affect property administration and owner processes.",
+   "age_hours": 22.8,
+   "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
- "count_relevant": 12,
- "count_fetched": 288,
+ "count_relevant": 13,
+ "count_fetched": 294,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-11-29T17:28+04:00",
- "saved_at": "2026-11-29T17:28+04:00"
+ "as_of": "2026-11-29T17:50+04:00",
+ "saved_at": "2026-11-29T17:50+04:00"
 }
