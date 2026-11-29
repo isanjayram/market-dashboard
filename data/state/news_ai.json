@@ -325,6 +325,15 @@
    "category": "Macro & geopolitics",
    "impact": "Medium",
    "impact_reason": "Drives local residential development and citizen housing."
+  },
+  "94880369512e": {
+   "relevant": true,
+   "headline": "Dubai Introduces Smart Housing Passport Initiative",
+   "summary": "Dubai has rolled out a new smart housing passport program. The initiative aims to enhance the residential sector through digital solutions.",
+   "why": "It introduces a new government housing technology initiative in Dubai.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Digital initiative with limited immediate financial effect."
   }
  }
 }
