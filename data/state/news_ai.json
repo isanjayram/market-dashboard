@@ -307,6 +307,24 @@
    "category": "Infrastructure",
    "impact": "Medium",
    "impact_reason": "Improves property management efficiency."
+  },
+  "8f3d84e4ab5c": {
+   "relevant": true,
+   "headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
+   "summary": "Abu Dhabi has allocated Dh6.13 billion for citizen housing benefits. The package covers ready-built homes, residential land, and housing loans.",
+   "why": "This massive government housing package directly impacts local real estate supply and citizen welfare.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Boosts local housing supply and citizen welfare."
+  },
+  "16c4eb62663e": {
+   "relevant": true,
+   "headline": "Abu Dhabi Launches $1.67bn Housing Package",
+   "summary": "Nearly 3,900 citizens will benefit from a newly announced housing benefits package.",
+   "why": "Government-backed housing allocations influence domestic property demand and residential development.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Drives local residential development and citizen housing."
   }
  }
 }

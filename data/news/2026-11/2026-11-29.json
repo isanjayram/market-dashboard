@@ -212,5 +212,38 @@
 "impact_reason": "A single corporate asset sale does not shift broader trends.",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "8f3d84e4ab5c",
+"headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
+"summary": "Abu Dhabi has allocated Dh6.13 billion for citizen housing benefits. The package covers ready-built homes, residential land, and housing loans.",
+"why": "This massive government housing package directly impacts local real estate supply and citizen welfare.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/news/uae/2026/11/29/abu-dhabi-approves-dh613-billion-housing-package-for-3867-emiratis/",
+"published": "2026-11-29T15:02+04:00",
+"category": "Macro & geopolitics",
+"impact": "Medium",
+"impact_reason": "Boosts local housing supply and citizen welfare.",
+"watch": false,
+"also": [
+"Khaleej Times",
+"Gulf News",
+"Gulf News"
+],
+"topic": "abu dhabi"
+},
+{
+"id": "16c4eb62663e",
+"headline": "Abu Dhabi Launches $1.67bn Housing Package",
+"summary": "Nearly 3,900 citizens will benefit from a newly announced housing benefits package.",
+"why": "Government-backed housing allocations influence domestic property demand and residential development.",
+"source": "Arabian Business",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGFMX0xPQ19uc04ydE1SSU1DX1lZWHhOQlVMM1BBM0ZsTWdOX1BTbGF3T051OTNPNUFDMHVWQWVtSUhLQ3ZIclJkazhkWURjSmx2NDlIU1A2T2d3ZTE5NWtHUEViZ3JSYjFXd1RFTWV0M09tbTlDSmk3cGgtMlFVajJRVjVCZk80N1hEQkU2UHRHZ1VtQU1Bay1JN2dIVExfSm5jdkFlcmxaWVFsd1E?oc=5",
+"published": "2026-11-29T14:36+04:00",
+"category": "Macro & geopolitics",
+"impact": "Medium",
+"impact_reason": "Drives local residential development and citizen housing.",
+"watch": false,
+"topic": "abu dhabi"
 }
 ]
