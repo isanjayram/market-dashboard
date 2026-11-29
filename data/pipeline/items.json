@@ -3326,5 +3326,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"edc64b193f45": {
+"id": "edc64b193f45",
+"title": "New Etihad Rail Stations Connect Deserts Across the UAE",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTkVnT3d2SkM0bVZMRXA5ZmxZRXF5RXpjRWJRNTgyUUd0TTFqMmZZaGQ0UFh2TVV4cXcyaktoUjNRc3RPa1laVDZaYVBybmJoRUhCeFY4Q0wzRHJhQ0dqQW95VlBYTmh0SEZ0d2o0MnltSEZjOTVZRkV1bFotNm4wZ2hCTDVSMjU2R2lOeDV5VkFIeVRkbG14eEVjcVpRbUJ3VFlSeHlTTmhabjhBeWJPZnc4M0N2aVBCcGYzdHNhVW1kSjM1ZFVSdkluTWJUV0VWMDFudUF4YXRwVF9ROUY1Wm55N3hrUdIB5gFBVV95cUxPTkVnT3d2SkM0bVZMRXA5ZmxZRXF5RXpjRWJRNTgyUUd0TTFqMmZZaGQ0UFh2TVV4cXcyaktoUjNRc3RPa1laVDZaYVBybmJoRUhCeFY4Q0wzRHJhQ0dqQW95VlBYTmh0SEZ0d2o0MnltSEZjOTVZRkV1bFotNm4wZ2hCTDVSMjU2R2lOeDV5VkFIeVRkbG14eEVjcVpRbUJ3VFlSeHlTTmhabjhBeWJPZnc4M0N2aVBCcGYzdHNhVW1kSjM1ZFVSdkluTWJUV0VWMDFudUF4YXRwVF9ROUY1Wm55N3hrUQ?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-11-28T15:30+04:00",
+"first_seen": "2026-11-29",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"8c9272209425": {
+"id": "8c9272209425",
+"title": "Aldar launches NOMA creative district in Abu Dhabi",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmg0c0VER0FlcGtlY2RYNFpYV3U5X0tiRmZtbzJxQU1XeG1VRWFiZl9ORmZhaFJVTFVVRVRGNVNYTW44NVBPOXE3R19IZktkWHFQcnZQUzV5RW5PSmRCTng0UDdzdThvUjFPTWdnNXhubmZ4b1d1cHc3TUxvdkdvYnh6UEFYUGVBeUVxdDNKdXkyOHNGbUNKXzY1NzAyTDF4dktqQjRKeVFwVmdCZGZmVkhPaHh4QUNOUk1jZmJoMUEzbUQ4MHNmOUpiOE4xemt0bUZmNkY3d2FzX0w4d0d3?oc=5",
+"source": "PropNewsTime",
+"category": "Developer news",
+"published": "2026-11-27T23:34+04:00",
+"first_seen": "2026-11-29",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "NOMA creative district",
+"developer": "Aldar",
+"location": "Abu Dhabi",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
