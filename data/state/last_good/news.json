@@ -1,24 +1,121 @@
 {
  "top": [
   {
-   "id": "221bc0361640",
-   "title": "US Fed enters quiet period as policymakers see inflation broadening",
-   "link": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/",
-   "source": "The National",
-   "kind": "outlet",
-   "published": "2026-11-29T21:16+04:00",
+   "id": "d99b85ecbd66",
+   "title": "Dubai launches monthly rent payment initiative for residential tenants",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1JySk81b2FXZURmN1RoY2c5OVNibmpldTNPQk5lWUt3dkhvV2RhRk1JTEI2UF9jNXJmRUNUSzNVWng5aVFtclE5MDBuM1F4dW5iYU1kZjEyakZBMks0NF9wdFg3b0NGSkpjcUt1ejJZWHRVOV9BamFRa1BGYnpveUd2NEU5MHoyX3hnbmNURWFMdHlQV1BocW1HVENjZlZILXJJLVRkQnZWZ09PNUo4?oc=5",
+   "source": "Gulf Business",
+   "kind": "search",
+   "published": "2026-11-30T14:57+04:00",
    "tags": [],
-   "teaser": "The US Federal Reserve began its self-imposed blackout window at the weekend, with traders locking in their bets the central bank will raise interest rates next month to clamp down on inflation. During the two-week period, policymakers at the central bank are prohibited from making public remarks on policy. The current blackout period runs from November 28 through December 10. Traders widely antic",
-   "category": "Macro & geopolitics",
+   "teaser": "",
+   "category": "Regulation & fees",
    "impact": "High",
-   "impact_reason": "Directly influences global interest rates and local borrowing costs.",
+   "impact_reason": "Improves cash flow flexibility for residential tenants.",
    "watch": false,
-   "headline": "US Federal Reserve enters quiet period amid rising inflation concerns",
-   "summary": "The central bank began its communication blackout window as traders anticipate upcoming rate decisions. Policymakers are closely monitoring broadening inflation pressures.",
-   "why": "Global interest rate trends directly impact mortgage costs and borrowing in Dubai.",
-   "age_hours": 16.6,
-   "topic": "Macro & geopolitics",
-   "more": 3
+   "also": [
+    "Gulf Business",
+    "Gulf Business"
+   ],
+   "headline": "New Monthly Rent Payment Initiative Launched for Dubai Residential Tenants",
+   "summary": "Dubai has officially rolled out a structured monthly rent payment program to ease financial management for tenants.",
+   "why": "It impacts how tenants handle recurring housing payments in the emirate.",
+   "age_hours": 1.4,
+   "topic": "rent",
+   "more": 1
+  },
+  {
+   "id": "0f1057f83465",
+   "title": "Dubai expands monthly rent payment options with Emirates NBD deal",
+   "link": "https://gulfnews.com/business/property/dubai-expands-monthly-rent-payment-options-with-emirates-nbd-deal-1.500766052",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-11-30T14:08+04:00",
+   "tags": [
+    "Property",
+    "YourMoney-Saving-Investment",
+    "Banking"
+   ],
+   "teaser": "Dubai: Dubai is expanding its push towards flexible rental payments, with Dubai Land Department (DLD) and Emirates NBD launching a monthly instalment facility linked directly to Ejari tenancy contract registration and renewal. The initiative, announced on Monday, allows eligible residential tenants to spread their rental payments using an Emirates NBD credit card through the Dubai REST app, while ",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Significantly eases financing and liquidity for residential tenants.",
+   "watch": false,
+   "also": [
+    "Emirates 24|7",
+    "Emirates 24|7"
+   ],
+   "headline": "Emirates NBD partners with DLD for monthly rent",
+   "summary": "Dubai Land Department and Emirates NBD launched a monthly installment facility linked to Ejari and tenancy renewals.",
+   "why": "It provides formal banking support for flexible rental payments.",
+   "age_hours": 2.3,
+   "topic": "rent"
+  },
+  {
+   "id": "8156ef7549e0",
+   "title": "DLD, Emirates NBD launch 'Monthly Rent Payment' initiative",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1p3bEhrUEs1MFpHZXNZQk9LekRjdGd0dFRHMGNRdm0zSVN3dDRzU0JPSzNoN0k1NFBvVFdEanVrWTBpNjhJWndZeWJVdGFTdEIwS19MQUdWbWRQY19QU0lia1FrUlVnWmxPOUZmMEVOblhPeERCeXk1M2pMWWVUcHNTTEpCeHJtTnhLemlBdWRnMXBMdTRydERMVGFYLTNEMlE?oc=5",
+   "source": "Gulf Today",
+   "kind": "search",
+   "published": "2026-11-30T15:45+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant payment terms and rental affordability.",
+   "watch": false,
+   "also": [
+    "FF News",
+    "FF News",
+    "Gulf Today"
+   ],
+   "headline": "DLD and Emirates NBD Launch Monthly Rent Payment Initiative",
+   "summary": "Dubai Land Department and Emirates NBD have partnered to introduce a new monthly rent payment system for tenants.",
+   "why": "It alters payment terms and affordability for residential leasing.",
+   "age_hours": 0.6,
+   "topic": "dld"
+  },
+  {
+   "id": "e5931c0e48ef",
+   "title": "Azizi Developments drives rapid construction across phase 1 of Azizi Venice in Dubai South",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZ2SVNiOGJjdVN5SS00clJ6QWlweDFTcnRVZzk3eGNxeHlva1U5cm5yck5zenhaY1NGakdNQmh0QmIwODBaRG5Cc0JnMU8wZWpjcGhjVEY2WmxmdS1tOV9rNWdoclpRT255QTNrVHlGSVV0UVo3T0tZRDVMcXdPZ1lEVm1MQWg5TlgtZHpwWnVpZWROMnlFTzdZTFludU1ScmFzOXFmUTFhejB5amxCVnA5SWlnYk5YVGN6UXJqQnhJTGhYMkdmMG1oY3JXNWdqS1F6T3QzazlveGpBQkQxVFJRQWJEaXc?oc=5",
+   "source": "Zawya",
+   "kind": "search",
+   "published": "2026-11-30T16:13+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Highlights developer progress on major master communities.",
+   "watch": true,
+   "headline": "Azizi Accelerates Phase 1 Construction at Dubai South Community",
+   "summary": "Azizi Developments is pushing forward with rapid construction progress across the first phase of its Venice project in Dubai South.",
+   "why": "It shows steady construction progress in a major master community.",
+   "age_hours": 0.2,
+   "topic": "Developer news",
+   "more": 1
+  },
+  {
+   "id": "acdffbd69a27",
+   "title": "Dubai tenants can now opt for monthly rent payments when registering, renewing Ejari",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa3IxS2YwRG41aHNpbXdHVXltbExtMzF1eGFtUVlWeE50azNTa05hdnM2dXF4bEpZZEU2MVhXeEo3dElJdm5TVmhTM3VWRm9uUGJtRk4yOHlVLWJuZzRQbm5XZU8yblZwWjJWRVlkR1ZWWWNhTFp5TVVyZDFScmIzbnRzZ1M0VVdUQlVpV0dQUEpzNVZOMlVoYzQzUV9fOTRGbDdMcGNBTGVHUWZ2U05wMmszdWs3UDQ?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-11-30T14:42+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves tenant cash flow and affordability.",
+   "watch": false,
+   "also": [
+    "Khaleej Times"
+   ],
+   "headline": "Dubai tenants gain monthly rent options on Ejari",
+   "summary": "Tenants in Dubai can choose monthly payment options when registering or renewing their Ejari contracts.",
+   "why": "This changes payment terms for renters across the city.",
+   "age_hours": 1.7,
+   "topic": "ejari"
   },
   {
    "id": "f57dccd91883",
@@ -32,7 +129,7 @@
     "UAE",
     "Transport"
    ],
-   "teaser": "New destinations await: Passengers set off on train journeys Passengers arrive at Mohamed bin Zayed City Passenger Station on November 30 to travel to the newly opened stations in Liwa and Madinat Zayed. Passengers arrive at Mohamed bin Zayed City Passenger Station on November 30 to travel to the newly opened stations in Liwa and Madinat Zayed. Passengers arrive at Mohamed bin Zayed City Passenger",
+   "teaser": "'We have arrived at Liwa' We have arrived at Liwa, exactly 80 minutes after leaving Abu Dhabi. The station opens ahead of the Liwa International Festival, which runs from December 11 to January 2, 2027, and Etihad Rail will run four outbound and four return trips daily between December 9 and January 3. The return train to Abu Dhabi leaves at 7.20pm. Views on the way to Liwa Train reaches Madinat Z",
    "category": "Infrastructure",
    "impact": "Medium",
    "impact_reason": "Enhances regional connectivity and accessibility.",
@@ -40,7 +137,7 @@
    "headline": "Etihad Rail launches new passenger stations in Liwa and Madinat Zayed",
    "summary": "Etihad Rail has officially opened passenger train services to Liwa and Madinat Zayed. Commuters can now check new schedules, ticket prices, and travel details.",
    "why": "New rail connectivity improves regional accessibility and boosts the long-term appeal of peripheral real estate markets.",
-   "age_hours": 0.1,
+   "age_hours": 2.7,
    "topic": "etihad rail"
   },
   {
@@ -62,28 +159,8 @@
    "headline": "RAK Villa Prices Increase 4.3 Percent Amid Moderate Growth",
    "summary": "Villa prices in Ras Al Khaimah climbed by 4.3 percent as the local property sector experiences market moderation.",
    "why": "Price shifts in neighboring emirates help gauge broader UAE residential trends.",
-   "age_hours": 2.7,
+   "age_hours": 5.2,
    "topic": "Supply & market reports"
-  },
-  {
-   "id": "1d6042a6450f",
-   "title": "Abu Dhabi approves Dhs6.13bn housing benefits package for 3,867 UAE citizens",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXZENnpUNTBHbVJQRjdhdnFuOTl2cnVtczNqQmFHaV85MWJCV1RXaVVhWHZTOU1XWlZRQm1najczcHhOTmRSODgxZ0ZLMnRUSTR4YUVRSEVqcnBScDF5S3dSLWxBYmhXU3FrWXpadHFGU0dhM3JCdFRvQ09qYjhqZ3Y1SnJaZzNSWEd2enNuRlBfODVfa0p5dFFhWDJnSmd4d05wMTdzbjBKazdIYTFZbkY5RUkteFU5VGcw?oc=5",
-   "source": "Gulf Business",
-   "kind": "search",
-   "published": "2026-11-30T09:11+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Substantial government funding directly affects local housing demand.",
-   "watch": false,
-   "headline": "Abu Dhabi Approves Dhs6.13bn Housing Benefits for Citizens",
-   "summary": "Abu Dhabi has greenlit a housing benefits package worth Dhs6.13 billion to support 3,867 local citizens.",
-   "why": "Large-scale government housing allocations significantly impact local demand and residential construction.",
-   "age_hours": 4.7,
-   "topic": "abu dhabi",
-   "more": 3
   },
   {
    "id": "8c4bff1e189c",
@@ -93,7 +170,7 @@
    "kind": "outlet",
    "published": "2026-11-29T20:41+04:00",
    "tags": [],
-   "teaser": "Opec+ is expected to keep its oil production targets unchanged in the first quarter of 2027 and has delayed a contentious review of members' production capacity, as the Iran war continues to disrupt supplies from the Gulf. The group's seven core members - Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman - warned on Sunday that attacks on energy infrastructure and disruption to ship",
+   "teaser": "Opec+ is expected to keep its oil production targets unchanged in the first quarter of 2027 and has delayed a contentious review of members' production capacity, as the Iran war continues to disrupt supplies from the Gulf. The group's seven core members \u2013 Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman \u2013 warned on Sunday that attacks on energy infrastructure and disruption to ship",
    "category": "Macro & geopolitics",
    "impact": "Medium",
    "impact_reason": "Affects broader economic sentiment and oil revenues.",
@@ -101,8 +178,9 @@
    "headline": "Opec+ keeps output targets steady as quota reviews face delays",
    "summary": "Opec+ plans to maintain current oil production targets in early 2027. Capacity reviews are postponed amid ongoing Gulf supply disruptions.",
    "why": "Oil market stability significantly influences the broader UAE economy and investor sentiment.",
-   "age_hours": 17.2,
-   "topic": "Macro & geopolitics"
+   "age_hours": 19.7,
+   "topic": "Macro & geopolitics",
+   "more": 4
   },
   {
    "id": "679910662fe5",
@@ -117,14 +195,12 @@
    "impact": "Medium",
    "impact_reason": "Expands transport links to regional desert towns.",
    "watch": false,
-   "also": [
-    "Construction Week Online"
-   ],
    "headline": "Etihad Rail connects Al Dhafra with new Liwa and Madinat Zayed stations",
    "summary": "Abu Dhabi's passenger rail network expands into the Al Dhafra region with two newly opened stations. These transport links make traveling to these desert towns easier during winter.",
    "why": "Infrastructure expansion into remote regions supports balanced urban growth and increases regional development prospects.",
-   "age_hours": 19.7,
-   "topic": "abu dhabi"
+   "age_hours": 22.2,
+   "topic": "abu dhabi",
+   "more": 4
   },
   {
    "id": "6a9dcd3106fb",
@@ -142,79 +218,17 @@
    "headline": "Etihad Rail opens passenger ticket bookings for Al Dhafra routes",
    "summary": "Travelers can now reserve train trips to Liwa and Madinat Zayed ahead of station openings. This expands passenger rail connectivity across the emirate.",
    "why": "New transport links improve regional accessibility and boost surrounding property appeal.",
-   "age_hours": 20.1,
+   "age_hours": 22.6,
    "topic": "etihad rail"
-  },
-  {
-   "id": "38743dcfa9a3",
-   "title": "Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
-   "source": "FF News",
-   "kind": "search",
-   "published": "2026-11-30T13:34+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Introduces alternative digital financing and investment structures.",
-   "watch": false,
-   "headline": "Scintilla Network Launches $1B Tokenized Real Estate Project",
-   "summary": "Scintilla Network has introduced a $1 billion tokenized real estate revenue initiative based in Dubai.",
-   "why": "Tokenization initiatives introduce alternative financing models for the local property sector.",
-   "age_hours": 0.3,
-   "topic": "Developer news",
-   "more": 1
-  },
-  {
-   "id": "f2240c5bd0f6",
-   "title": "Sobha Realty, NEOPAY Collaborate to Streamline Real Estate Transactions Across UAE",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlBWejBWTkhOc1liYVNTTmZINHhKa0NnQnZISG9BSmhPWXktNWdKRTBGUmF3MWtqeWoxc0JYZGJSd1VXdEE2bS01RDk4QTUxaGJpZk5UcEs4MmkzZXN1XzNjWTBqUlA5bFdDOXp3cWhkUnRLUS1qeExFTlR5QnJQcXNGV0ZvS1pDSU05WTltd082WU9IUk9acXpaVkVac0k3dUt4SGVHWVJVOUNqclhKb25wV0FJRnVqVGg2SHJXdXZlRFAtR3pBQV9zV2x1dw?oc=5",
-   "source": "Realty Plus Magazine",
-   "kind": "search",
-   "published": "2026-11-30T13:20+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Simplifies property transactions for buyers.",
-   "watch": false,
-   "headline": "Sobha Realty and NEOPAY partner to simplify UAE property payments",
-   "summary": "Sobha Realty has teamed up with NEOPAY to make property purchases and financial transactions smoother across the UAE.",
-   "why": "Streamlined payment processes reduce friction for property buyers, improving overall transaction efficiency.",
-   "age_hours": 0.5,
-   "topic": "sobha"
-  },
-  {
-   "id": "d1a11728fb5c",
-   "title": "UAE Golden Visa 2026: who qualifies and how to apply",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN2VzOTV2b2E4RThRckZfSnNJUzI4eUxnVzltenpmZ1B1MDlGX1R1WG85ZzNiWjVIekFKclNCSzZ1TEptOUEtOUlCR2tBeHlmeERqM2x3aWNndnQ3U19MVUVVanRPY1VpanZVNjhFOEZvQTRfS2JyZnNMT2d5UXdSZVNncEdPZmh6NFBmWm1aSlJ6TW9aM19EVmR6a0pWWHVCUjd4MTZsZm4?oc=5",
-   "source": "Time Out Dubai",
-   "kind": "search",
-   "published": "2026-11-30T08:47+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Clarifies residency qualification rules for investors.",
-   "watch": false,
-   "also": [
-    "Time Out Dubai"
-   ],
-   "headline": "UAE Golden Visa 2026: Qualification criteria and application guide",
-   "summary": "An overview outlines who currently qualifies for the UAE Golden Visa and details the steps required to apply successfully.",
-   "why": "Clear residency guidelines help investors navigate visa eligibility requirements tied to property ownership.",
-   "age_hours": 5.1,
-   "topic": "golden visa"
   }
  ],
  "window_hours": 24,
- "count_relevant": 20,
- "count_fetched": 280,
+ "count_relevant": 34,
+ "count_fetched": 349,
  "feed_errors": {
-  "Khaleej Times": "HTTPError",
-  "News search: launches": "HTTPError"
+  "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-11-30T13:51+04:00",
- "saved_at": "2026-11-30T13:51+04:00"
+ "as_of": "2026-11-30T16:23+04:00",
+ "saved_at": "2026-11-30T16:23+04:00"
 }

@@ -334,6 +334,114 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Reflects strong developer sales without altering broader market regulations."
+  },
+  "e5931c0e48ef": {
+   "relevant": true,
+   "headline": "Azizi Accelerates Phase 1 Construction at Dubai South Community",
+   "summary": "Azizi Developments is pushing forward with rapid construction progress across the first phase of its Venice project in Dubai South.",
+   "why": "It shows steady construction progress in a major master community.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Highlights developer progress on major master communities."
+  },
+  "15d44d534cf0": {
+   "relevant": true,
+   "headline": "Dubai Announces Extended Metro Hours and Free Parking for Holiday",
+   "summary": "The RTA has outlined special holiday operating hours for public transport networks and free parking during the national celebrations.",
+   "why": "It details public transport schedules and parking updates for residents.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Routine holiday transport schedule updates."
+  },
+  "d6b9ca698002": {
+   "relevant": true,
+   "headline": "RTA Details Transport and Parking Schedules for Upcoming National Holiday",
+   "summary": "Dubai authorities released comprehensive timing schedules for the metro, buses, and paid parking zones during the upcoming holiday period.",
+   "why": "It provides logistical updates for getting around the city during holidays.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary holiday schedule adjustments."
+  },
+  "8156ef7549e0": {
+   "relevant": true,
+   "headline": "DLD and Emirates NBD Launch Monthly Rent Payment Initiative",
+   "summary": "Dubai Land Department and Emirates NBD have partnered to introduce a new monthly rent payment system for tenants.",
+   "why": "It alters payment terms and affordability for residential leasing.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant payment terms and rental affordability."
+  },
+  "23e43929b70d": {
+   "relevant": true,
+   "headline": "Emaar and Abu Dhabi Partner on New Capital Project",
+   "summary": "Emaar has teamed up with an Abu Dhabi firm to launch their inaugural joint real estate project in the capital.",
+   "why": "It marks a notable new developer collaboration in the UAE market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands major developer footprint into new markets."
+  },
+  "3fc548114ab6": {
+   "relevant": true,
+   "headline": "Keller Appointed for Ground Engineering on Maserati Island Project",
+   "summary": "Samana Collecta has contracted Keller to execute ground engineering works for the massive Maserati Island development in Dubai.",
+   "why": "It marks a preparatory construction milestone for a luxury project.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Routine contractor appointment for a project."
+  },
+  "1c53e705afd0": {
+   "relevant": false,
+   "headline": "Quick Lease Car Rental Launches New Website and App",
+   "summary": "Quick Lease Car Rental has upgraded its digital booking platforms for UAE drivers and visitors.",
+   "why": "The article focuses on vehicle rental technology rather than real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Not related to property or the macro economy."
+  },
+  "d99b85ecbd66": {
+   "relevant": true,
+   "headline": "New Monthly Rent Payment Initiative Launched for Dubai Residential Tenants",
+   "summary": "Dubai has officially rolled out a structured monthly rent payment program to ease financial management for tenants.",
+   "why": "It impacts how tenants handle recurring housing payments in the emirate.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Improves cash flow flexibility for residential tenants."
+  },
+  "acdffbd69a27": {
+   "relevant": true,
+   "headline": "Dubai tenants gain monthly rent options on Ejari",
+   "summary": "Tenants in Dubai can choose monthly payment options when registering or renewing their Ejari contracts.",
+   "why": "This changes payment terms for renters across the city.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves tenant cash flow and affordability."
+  },
+  "6d61bcf2505c": {
+   "relevant": true,
+   "headline": "Pay Dubai rent monthly using the REST app",
+   "summary": "The REST app now facilitates monthly rental payments for Dubai tenants.",
+   "why": "It introduces a new digital payment channel for leases.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Streamlines administrative payment processes."
+  },
+  "0f1057f83465": {
+   "relevant": true,
+   "headline": "Emirates NBD partners with DLD for monthly rent",
+   "summary": "Dubai Land Department and Emirates NBD launched a monthly installment facility linked to Ejari and tenancy renewals.",
+   "why": "It provides formal banking support for flexible rental payments.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Significantly eases financing and liquidity for residential tenants."
+  },
+  "1dd9b7e317d9": {
+   "relevant": false,
+   "headline": "Quality and connectivity to shape UAE market by 2027",
+   "summary": "Future property market trends will focus heavily on execution, build quality, and connectivity.",
+   "why": "This is an opinion and outlook piece lacking immediate market-moving news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Offers long-term conceptual insight rather than actionable news."
   }
  }
 }
