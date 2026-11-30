@@ -514,6 +514,42 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Simplifies rental payments during official lease registration."
+  },
+  "c40072f94aba": {
+   "relevant": true,
+   "headline": "Sharjah transaction fee cuts drive interest in ACRES 2027",
+   "summary": "Lower property transaction fees are helping build positive momentum for the upcoming ACRES exhibition in Sharjah. This initiative is expected to attract greater buyer interest and market activity.",
+   "why": "Directly impacts transaction costs and market sentiment in the UAE property sector.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Lowers transaction costs and boosts buyer interest."
+  },
+  "c6a23a9e1c9b": {
+   "relevant": false,
+   "headline": "Dubai announces Eid Al Etihad holiday transport timings",
+   "summary": "Authorities released public transport and parking schedules for the upcoming national holiday.",
+   "why": "It concerns holiday transport schedules rather than property markets.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Holiday transport schedules do not affect property markets."
+  },
+  "c4d3ebb02b83": {
+   "relevant": false,
+   "headline": "Azerbaijan joins UAE central bank Jisr payment platform",
+   "summary": "The Central Bank of Azerbaijan signed an agreement to join the UAE's cross-border digital payments platform.",
+   "why": "It deals with bilateral digital payments rather than real estate or mortgages.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Cross-border payment agreements have no direct real estate impact."
+  },
+  "9eff5a57bc9d": {
+   "relevant": false,
+   "headline": "Iraq weighs Opec membership suspension after capacity clashes",
+   "summary": "Reports indicate Iraq is considering leaving Opec following disputes over production capacity reviews.",
+   "why": "Opec membership politics do not directly influence local property markets.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opec geopolitics lack direct property market linkage."
   }
  }
 }

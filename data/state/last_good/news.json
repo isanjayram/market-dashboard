@@ -20,9 +20,8 @@
    "headline": "Dubai Tenants Gain Monthly Rent Payments While Landlords Receive Full Amounts",
    "summary": "A new DLD and Emirates NBD scheme lets tenants pay monthly while ensuring landlords receive full upfront payment.",
    "why": "This bridges tenant affordability needs with landlord liquidity preferences.",
-   "age_hours": 1.2,
-   "topic": "rent",
-   "more": 1
+   "age_hours": 2.4,
+   "topic": "rent"
   },
   {
    "id": "d99b85ecbd66",
@@ -30,20 +29,17 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1JySk81b2FXZURmN1RoY2c5OVNibmpldTNPQk5lWUt3dkhvV2RhRk1JTEI2UF9jNXJmRUNUSzNVWng5aVFtclE5MDBuM1F4dW5iYU1kZjEyakZBMks0NF9wdFg3b0NGSkpjcUt1ejJZWHRVOV9BamFRa1BGYnpveUd2NEU5MHoyX3hnbmNURWFMdHlQV1BocW1HVENjZlZILXJJLVRkQnZWZ09PNUo4?oc=5",
    "source": "Gulf Business",
    "kind": "search",
-   "published": "2026-11-30T14:57+04:00",
+   "published": "2026-11-30T14:58+04:00",
    "tags": [],
    "teaser": "",
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Improves cash flow flexibility for residential tenants.",
    "watch": false,
-   "also": [
-    "Gulf Business"
-   ],
    "headline": "New Monthly Rent Payment Initiative Launched for Dubai Residential Tenants",
    "summary": "Dubai has officially rolled out a structured monthly rent payment program to ease financial management for tenants.",
    "why": "It impacts how tenants handle recurring housing payments in the emirate.",
-   "age_hours": 3.5,
+   "age_hours": 4.7,
    "topic": "rent"
   },
   {
@@ -59,11 +55,40 @@
    "impact": "High",
    "impact_reason": "Simplifies rental payments during official lease registration.",
    "watch": false,
+   "also": [
+    "Khaleej Times"
+   ],
    "headline": "Monthly Rent Payments Available During Ejari Registration and Renewal",
    "summary": "Dubai tenants can now choose monthly payment terms when they register or renew their Ejari.",
    "why": "Integrating monthly payments into official registration streamlines adoption for renters.",
-   "age_hours": 3.8,
+   "age_hours": 4.9,
    "topic": "ejari"
+  },
+  {
+   "id": "8156ef7549e0",
+   "title": "DLD, Emirates NBD launch 'Monthly Rent Payment' initiative",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1p3bEhrUEs1MFpHZXNZQk9LekRjdGd0dFRHMGNRdm0zSVN3dDRzU0JPSzNoN0k1NFBvVFdEanVrWTBpNjhJWndZeWJVdGFTdEIwS19MQUdWbWRQY19QU0lia1FrUlVnWmxPOUZmMEVOblhPeERCeXk1M2pMWWVUcHNTTEpCeHJtTnhLemlBdWRnMXBMdTRydERMVGFYLTNEMlE?oc=5",
+   "source": "Gulf Today",
+   "kind": "search",
+   "published": "2026-11-30T15:45+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant payment terms and rental affordability.",
+   "watch": false,
+   "also": [
+    "FF News",
+    "Emirates 24|7",
+    "FF News",
+    "Gulf Today",
+    "Emirates 24|7"
+   ],
+   "headline": "DLD and Emirates NBD Launch Monthly Rent Payment Initiative",
+   "summary": "Dubai Land Department and Emirates NBD have partnered to introduce a new monthly rent payment system for tenants.",
+   "why": "It alters payment terms and affordability for residential leasing.",
+   "age_hours": 3.9,
+   "topic": "dld"
   },
   {
    "id": "e5931c0e48ef",
@@ -81,9 +106,28 @@
    "headline": "Azizi Accelerates Phase 1 Construction at Dubai South Community",
    "summary": "Azizi Developments is pushing forward with rapid construction progress across the first phase of its Venice project in Dubai South.",
    "why": "It shows steady construction progress in a major master community.",
-   "age_hours": 2.3,
+   "age_hours": 3.4,
    "topic": "Developer news",
    "more": 1
+  },
+  {
+   "id": "c40072f94aba",
+   "title": "Property transaction fee cuts boost momentum for ACRES 2027 in Sharjah",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalhkaHF5dElOOEEzSExDcDJZQnd6WFM3UUNPbHZ6SWlmejhLNDlIRmJmUVlIdmxHcVhseTYwYThXZ3lFR3gydFR5c2RGUTh1SnVDVWhlRmhjXzVYQ0VMYnVNYTV5dzMzTTF2eFRsZC0wR2RsWWhOeFdYbFBjbmp6YTlvcDVnOFZUMTRxXzhJYw?oc=5",
+   "source": "www.wam.ae",
+   "kind": "search",
+   "published": "2026-11-30T19:10+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Lowers transaction costs and boosts buyer interest.",
+   "watch": true,
+   "headline": "Sharjah transaction fee cuts drive interest in ACRES 2027",
+   "summary": "Lower property transaction fees are helping build positive momentum for the upcoming ACRES exhibition in Sharjah. This initiative is expected to attract greater buyer interest and market activity.",
+   "why": "Directly impacts transaction costs and market sentiment in the UAE property sector.",
+   "age_hours": 0.5,
+   "topic": "sharjah"
   },
   {
    "id": "55ef50b09fb8",
@@ -91,7 +135,7 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LNkxEaGhLc015X3hiSmdheXBYbEprU24za3hkUkFyTkhZWVZGMUxWTmx5cHhvRUxTUmRxbGpKMVZOQ2RFMmdpV2kyNnppOGlwSk41S3o1ZUlfaTEwZXc?oc=5",
    "source": "Sharjah24",
    "kind": "search",
-   "published": "2026-11-30T18:24+04:00",
+   "published": "2026-11-30T18:26+04:00",
    "tags": [],
    "teaser": "",
    "category": "Regulation & fees",
@@ -101,7 +145,7 @@
    "headline": "Sharjah Property Growth Boosted by ACRES Fee Reductions",
    "summary": "Sharjah implements transaction fee cuts to further stimulate its property sector.",
    "why": "Lower fees directly reduce buyer transaction costs and encourage market activity.",
-   "age_hours": 0.1,
+   "age_hours": 1.2,
    "topic": "sharjah"
   },
   {
@@ -122,7 +166,7 @@
    "headline": "Etihad Rail Launches First Passenger Journey to Liwa",
    "summary": "Etihad Rail has successfully operated its inaugural passenger train service into the desert region of Liwa.",
    "why": "Improved transport links enhance regional accessibility and regional property appeal.",
-   "age_hours": 0.9,
+   "age_hours": 2.0,
    "topic": "etihad rail"
   },
   {
@@ -146,7 +190,7 @@
    "headline": "Wynn Al Marjan Island Unveils Luxury Waterfront Villas",
    "summary": "Ras Al Khaimah's Wynn project reveals 20 high-end waterfront villas featuring private pools and butler services ahead of its 2027 opening.",
    "why": "New ultra-luxury supply expands the high-end resort real estate segment.",
-   "age_hours": 2.3,
+   "age_hours": 3.5,
    "topic": "Developer news"
   },
   {
@@ -169,56 +213,18 @@
    "headline": "Etihad Rail launches new passenger stations in Liwa and Madinat Zayed",
    "summary": "Etihad Rail has officially opened passenger train services to Liwa and Madinat Zayed. Commuters can now check new schedules, ticket prices, and travel details.",
    "why": "New rail connectivity improves regional accessibility and boosts the long-term appeal of peripheral real estate markets.",
-   "age_hours": 4.7,
+   "age_hours": 5.9,
    "topic": "etihad rail"
-  },
-  {
-   "id": "8c4bff1e189c",
-   "title": "Opec+ set to hold output steady as capacity audit row delays 2027 quotas",
-   "link": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
-   "source": "The National",
-   "kind": "outlet",
-   "published": "2026-11-29T20:41+04:00",
-   "tags": [],
-   "teaser": "Opec+ is expected to keep its oil production targets unchanged in the first quarter of 2027 and has delayed a contentious review of members' production capacity, as the Iran war continues to disrupt supplies from the Gulf. The group's seven core members \u2013 Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman \u2013 warned on Sunday that attacks on energy infrastructure and disruption to ship",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Affects broader economic sentiment and oil revenues.",
-   "watch": false,
-   "headline": "Opec+ keeps output targets steady as quota reviews face delays",
-   "summary": "Opec+ plans to maintain current oil production targets in early 2027. Capacity reviews are postponed amid ongoing Gulf supply disruptions.",
-   "why": "Oil market stability significantly influences the broader UAE economy and investor sentiment.",
-   "age_hours": 21.8,
-   "topic": "Macro & geopolitics",
-   "more": 6
-  },
-  {
-   "id": "027340904639",
-   "title": "Dubai\u2019s Benchmark Stock Index Erases Wartime Losses as Banks, Property Shares Rise",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbW9JZFBFaThCR3FFcWZpbVg0VjZWaEt3RHhhSnVwOFZHcGVCTlVGcl9XcVhUWkVoZ1RObE1RSDFzMG1pVEIweHVmbzVxcEw4QWFXbEVzZkRTX3hHdjFIOEd3OHd0Y20wMmZPMDFHUHFBZWdaVkhnQUtNTlJiV1dyWTNBcGhnZ1p2RV9qU0VSamlBQjJtUHRUbXdHbmJTcENVY2YxVS1VbVpkbFVJb1loLWV1a011eERNSHBTTWdmcU93Zw?oc=5",
-   "source": "WSJ",
-   "kind": "search",
-   "published": "2026-11-30T14:22+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Reflects positive investor sentiment and economic resilience.",
-   "watch": false,
-   "headline": "Dubai Stock Index Recovers Wartime Losses on Property Gains",
-   "summary": "Dubai's main stock index completely recovers previous wartime losses driven by strong performances in banking and real estate shares.",
-   "why": "Market sentiment improves when key sector equities bounce back.",
-   "age_hours": 4.1,
-   "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
  "count_relevant": 38,
- "count_fetched": 332,
+ "count_fetched": 327,
  "feed_errors": {
-  "Khaleej Times": "HTTPError"
+  "Khaleej Times": "HTTPError",
+  "News search: launches": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-11-30T18:28+04:00",
- "saved_at": "2026-11-30T18:28+04:00"
+ "as_of": "2026-11-30T19:37+04:00",
+ "saved_at": "2026-11-30T19:37+04:00"
 }
