@@ -15,13 +15,15 @@
    "watch": false,
    "also": [
     "Arabian Business",
-    "www.thenationalnews.com"
+    "www.thenationalnews.com",
+    "Arabian Business"
    ],
    "headline": "Dubai Tenants Gain Monthly Rent Payments While Landlords Receive Full Amounts",
    "summary": "A new DLD and Emirates NBD scheme lets tenants pay monthly while ensuring landlords receive full upfront payment.",
    "why": "This bridges tenant affordability needs with landlord liquidity preferences.",
-   "age_hours": 2.4,
-   "topic": "rent"
+   "age_hours": 3.0,
+   "topic": "rent",
+   "more": 1
   },
   {
    "id": "d99b85ecbd66",
@@ -39,7 +41,7 @@
    "headline": "New Monthly Rent Payment Initiative Launched for Dubai Residential Tenants",
    "summary": "Dubai has officially rolled out a structured monthly rent payment program to ease financial management for tenants.",
    "why": "It impacts how tenants handle recurring housing payments in the emirate.",
-   "age_hours": 4.7,
+   "age_hours": 5.3,
    "topic": "rent"
   },
   {
@@ -55,60 +57,11 @@
    "impact": "High",
    "impact_reason": "Simplifies rental payments during official lease registration.",
    "watch": false,
-   "also": [
-    "Khaleej Times"
-   ],
    "headline": "Monthly Rent Payments Available During Ejari Registration and Renewal",
    "summary": "Dubai tenants can now choose monthly payment terms when they register or renew their Ejari.",
    "why": "Integrating monthly payments into official registration streamlines adoption for renters.",
-   "age_hours": 4.9,
+   "age_hours": 5.6,
    "topic": "ejari"
-  },
-  {
-   "id": "8156ef7549e0",
-   "title": "DLD, Emirates NBD launch 'Monthly Rent Payment' initiative",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1p3bEhrUEs1MFpHZXNZQk9LekRjdGd0dFRHMGNRdm0zSVN3dDRzU0JPSzNoN0k1NFBvVFdEanVrWTBpNjhJWndZeWJVdGFTdEIwS19MQUdWbWRQY19QU0lia1FrUlVnWmxPOUZmMEVOblhPeERCeXk1M2pMWWVUcHNTTEpCeHJtTnhLemlBdWRnMXBMdTRydERMVGFYLTNEMlE?oc=5",
-   "source": "Gulf Today",
-   "kind": "search",
-   "published": "2026-11-30T15:45+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes tenant payment terms and rental affordability.",
-   "watch": false,
-   "also": [
-    "FF News",
-    "Emirates 24|7",
-    "FF News",
-    "Gulf Today",
-    "Emirates 24|7"
-   ],
-   "headline": "DLD and Emirates NBD Launch Monthly Rent Payment Initiative",
-   "summary": "Dubai Land Department and Emirates NBD have partnered to introduce a new monthly rent payment system for tenants.",
-   "why": "It alters payment terms and affordability for residential leasing.",
-   "age_hours": 3.9,
-   "topic": "dld"
-  },
-  {
-   "id": "e5931c0e48ef",
-   "title": "Azizi Developments drives rapid construction across phase 1 of Azizi Venice in Dubai South",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHZ2SVNiOGJjdVN5SS00clJ6QWlweDFTcnRVZzk3eGNxeHlva1U5cm5yck5zenhaY1NGakdNQmh0QmIwODBaRG5Cc0JnMU8wZWpjcGhjVEY2WmxmdS1tOV9rNWdoclpRT255QTNrVHlGSVV0UVo3T0tZRDVMcXdPZ1lEVm1MQWg5TlgtZHpwWnVpZWROMnlFTzdZTFludU1ScmFzOXFmUTFhejB5amxCVnA5SWlnYk5YVGN6UXJqQnhJTGhYMkdmMG1oY3JXNWdqS1F6T3QzazlveGpBQkQxVFJRQWJEaXc?oc=5",
-   "source": "Zawya",
-   "kind": "search",
-   "published": "2026-11-30T16:13+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Highlights developer progress on major master communities.",
-   "watch": true,
-   "headline": "Azizi Accelerates Phase 1 Construction at Dubai South Community",
-   "summary": "Azizi Developments is pushing forward with rapid construction progress across the first phase of its Venice project in Dubai South.",
-   "why": "It shows steady construction progress in a major master community.",
-   "age_hours": 3.4,
-   "topic": "Developer news",
-   "more": 1
   },
   {
    "id": "c40072f94aba",
@@ -126,7 +79,7 @@
    "headline": "Sharjah transaction fee cuts drive interest in ACRES 2027",
    "summary": "Lower property transaction fees are helping build positive momentum for the upcoming ACRES exhibition in Sharjah. This initiative is expected to attract greater buyer interest and market activity.",
    "why": "Directly impacts transaction costs and market sentiment in the UAE property sector.",
-   "age_hours": 0.5,
+   "age_hours": 1.1,
    "topic": "sharjah"
   },
   {
@@ -145,7 +98,7 @@
    "headline": "Sharjah Property Growth Boosted by ACRES Fee Reductions",
    "summary": "Sharjah implements transaction fee cuts to further stimulate its property sector.",
    "why": "Lower fees directly reduce buyer transaction costs and encourage market activity.",
-   "age_hours": 1.2,
+   "age_hours": 1.8,
    "topic": "sharjah"
   },
   {
@@ -166,7 +119,7 @@
    "headline": "Etihad Rail Launches First Passenger Journey to Liwa",
    "summary": "Etihad Rail has successfully operated its inaugural passenger train service into the desert region of Liwa.",
    "why": "Improved transport links enhance regional accessibility and regional property appeal.",
-   "age_hours": 2.0,
+   "age_hours": 2.7,
    "topic": "etihad rail"
   },
   {
@@ -190,7 +143,7 @@
    "headline": "Wynn Al Marjan Island Unveils Luxury Waterfront Villas",
    "summary": "Ras Al Khaimah's Wynn project reveals 20 high-end waterfront villas featuring private pools and butler services ahead of its 2027 opening.",
    "why": "New ultra-luxury supply expands the high-end resort real estate segment.",
-   "age_hours": 3.5,
+   "age_hours": 4.1,
    "topic": "Developer news"
   },
   {
@@ -213,18 +166,60 @@
    "headline": "Etihad Rail launches new passenger stations in Liwa and Madinat Zayed",
    "summary": "Etihad Rail has officially opened passenger train services to Liwa and Madinat Zayed. Commuters can now check new schedules, ticket prices, and travel details.",
    "why": "New rail connectivity improves regional accessibility and boosts the long-term appeal of peripheral real estate markets.",
-   "age_hours": 5.9,
+   "age_hours": 6.5,
    "topic": "etihad rail"
+  },
+  {
+   "id": "8c4bff1e189c",
+   "title": "Opec+ set to hold output steady as capacity audit row delays 2027 quotas",
+   "link": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-11-29T20:41+04:00",
+   "tags": [],
+   "teaser": "Opec+ is expected to keep its oil production targets unchanged in the first quarter of 2027 and has delayed a contentious review of members' production capacity, as the Iran war continues to disrupt supplies from the Gulf. The group's seven core members \u2013 Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman \u2013 warned on Sunday that attacks on energy infrastructure and disruption to ship",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Affects broader economic sentiment and oil revenues.",
+   "watch": false,
+   "headline": "Opec+ keeps output targets steady as quota reviews face delays",
+   "summary": "Opec+ plans to maintain current oil production targets in early 2027. Capacity reviews are postponed amid ongoing Gulf supply disruptions.",
+   "why": "Oil market stability significantly influences the broader UAE economy and investor sentiment.",
+   "age_hours": 23.6,
+   "topic": "Macro & geopolitics",
+   "more": 5
+  },
+  {
+   "id": "3ec2541a2288",
+   "title": "Abu Dhabi Keeps Its Property Golden Visa Open at AED 2 Million as Europe Closes Its Doors",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTZRSjF4R0lJWWVUQUhDMDFEa0xQZThsYW9EN1VKblducl9NYTRZaVQ0UUNOWllLVjNtREw4T1lNc2lxYmI0NHJsNjVRMWoyQVZJRDd1M3A3RVJlZlNEMHRCVmV1Yk5HVXZ0QzNGOFdXZnhsdmIxVnUzZnB3UEJibXRBaHA4R1NnQVREQzdLOUFHVW1CdWxSeFk4bHAtc09YMlFyMFlHdVhjeE5LWXYtdHBYY2NjNWxGVzVQR25qMA?oc=5",
+   "source": "CEOWORLD magazine",
+   "kind": "search",
+   "published": "2026-11-30T14:39+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Maintains investor residency incentives.",
+   "watch": false,
+   "also": [
+    "CEOWORLD magazine"
+   ],
+   "headline": "Abu Dhabi keeps property Golden Visa threshold at AED 2 million",
+   "summary": "Abu Dhabi maintains its property Golden Visa requirement at AED 2 million while similar investor schemes in Europe close down.",
+   "why": "Stably priced residency incentives continue to attract international capital into the UAE property market.",
+   "age_hours": 5.6,
+   "topic": "abu dhabi",
+   "more": 4
   }
  ],
  "window_hours": 24,
- "count_relevant": 38,
- "count_fetched": 327,
+ "count_relevant": 35,
+ "count_fetched": 322,
  "feed_errors": {
-  "Khaleej Times": "HTTPError",
-  "News search: launches": "HTTPError"
+  "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-11-30T19:37+04:00",
- "saved_at": "2026-11-30T19:37+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-11-30T20:16+04:00",
+ "saved_at": "2026-11-30T20:16+04:00"
 }
