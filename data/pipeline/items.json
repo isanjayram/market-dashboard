@@ -3392,5 +3392,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"38743dcfa9a3": {
+"id": "38743dcfa9a3",
+"title": "Scintilla Network Launches $1B Tokenized Real Estate Project",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
+"source": "FF News",
+"category": "Developer news",
+"published": "2026-11-30T13:34+04:00",
+"first_seen": "2026-11-30",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
