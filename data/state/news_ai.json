@@ -442,6 +442,78 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Offers long-term conceptual insight rather than actionable news."
+  },
+  "55ef50b09fb8": {
+   "relevant": true,
+   "headline": "Sharjah Property Growth Boosted by ACRES Fee Reductions",
+   "summary": "Sharjah implements transaction fee cuts to further stimulate its property sector.",
+   "why": "Lower fees directly reduce buyer transaction costs and encourage market activity.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Reduces transaction costs and supports sector growth."
+  },
+  "f742a1aa1213": {
+   "relevant": true,
+   "headline": "Etihad Rail Launches First Passenger Journey to Liwa",
+   "summary": "Etihad Rail has successfully operated its inaugural passenger train service into the desert region of Liwa.",
+   "why": "Improved transport links enhance regional accessibility and regional property appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances connectivity to remote regional areas."
+  },
+  "5dfe6b0c8108": {
+   "relevant": true,
+   "headline": "Dubai REST App Introduces Monthly Rent Payment Initiative",
+   "summary": "The Dubai Land Department and Emirates NBD partner to enable monthly rent payments through the Dubai REST platform.",
+   "why": "This option alters tenant cash flow management by spreading rental commitments.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Improves tenant cash flow and payment flexibility."
+  },
+  "027340904639": {
+   "relevant": true,
+   "headline": "Dubai Stock Index Recovers Wartime Losses on Property Gains",
+   "summary": "Dubai's main stock index completely recovers previous wartime losses driven by strong performances in banking and real estate shares.",
+   "why": "Market sentiment improves when key sector equities bounce back.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects positive investor sentiment and economic resilience."
+  },
+  "f99a1e183873": {
+   "relevant": false,
+   "headline": "Six Senses Opens First UAE Property on Palm Jumeirah",
+   "summary": "Six Senses launches its inaugural UAE location featuring a wellness clinic on Palm Jumeirah.",
+   "why": "It is a hospitality and wellness launch rather than general real estate or economic news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Hospitality launch with minimal direct market impact."
+  },
+  "4184a4adf2f9": {
+   "relevant": true,
+   "headline": "Dubai Tenants Gain Monthly Rent Payments While Landlords Receive Full Amounts",
+   "summary": "A new DLD and Emirates NBD scheme lets tenants pay monthly while ensuring landlords receive full upfront payment.",
+   "why": "This bridges tenant affordability needs with landlord liquidity preferences.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Transforms rental payment structures for tenants and landlords."
+  },
+  "65028da2022f": {
+   "relevant": true,
+   "headline": "Wynn Al Marjan Island Unveils Luxury Waterfront Villas",
+   "summary": "Ras Al Khaimah's Wynn project reveals 20 high-end waterfront villas featuring private pools and butler services ahead of its 2027 opening.",
+   "why": "New ultra-luxury supply expands the high-end resort real estate segment.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands luxury resort property supply in RAK."
+  },
+  "08287c9857f0": {
+   "relevant": true,
+   "headline": "Monthly Rent Payments Available During Ejari Registration and Renewal",
+   "summary": "Dubai tenants can now choose monthly payment terms when they register or renew their Ejari.",
+   "why": "Integrating monthly payments into official registration streamlines adoption for renters.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Simplifies rental payments during official lease registration."
   }
  }
 }
