@@ -1,141 +1,4 @@
 {
- "2026-11-29": {
-  "b4506779280e": {
-   "relevant": true,
-   "headline": "Dubai Property Market Hits $3.6 Billion in Weekly Sales",
-   "summary": "Dubai's property sector achieved $3.6 billion in transactions over the past week. This included a notable $21 million apartment sale.",
-   "why": "It provides a clear snapshot of current weekly market liquidity and high-value transactions.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Shows strong transaction volume and sustained buyer demand."
-  },
-  "edc64b193f45": {
-   "relevant": true,
-   "headline": "New Etihad Rail Stations Connect Deserts Across the UAE",
-   "summary": "Upcoming Etihad Rail stations will offer direct train travel to the UAE's desert regions. This creates easier holiday getaways across the country.",
-   "why": "Transport links can improve regional accessibility and influence property desirability.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhanced connectivity can boost regional appeal and development value."
-  },
-  "b276f0dc376f": {
-   "relevant": false,
-   "headline": "Cricket Stars Visit Dubai School for ILT20",
-   "summary": "International cricket players visited a Dubai school to promote the ILT20 tournament.",
-   "why": "This is a sports and lifestyle event with no connection to real estate.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Irrelevant to property markets."
-  },
-  "564283387805": {
-   "relevant": false,
-   "headline": "Al Furjan Family Rents Townhouse for Dh195,000",
-   "summary": "A family shares their experience of renting a cozy townhouse in Al Furjan for Dh195,000.",
-   "why": "This is a lifestyle piece and personal anecdote without broader market data.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Personal tenant story lacks macroeconomic relevance."
-  },
-  "a05456621df1": {
-   "relevant": true,
-   "headline": "Ras Al Khaimah Penthouse Listed with Private Yacht",
-   "summary": "A luxury penthouse in Ras Al Khaimah has hit the market with a price tag of $26.1 million. The property purchase includes a private luxury yacht.",
-   "why": "It highlights luxury bundling trends in the wider UAE property market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Single luxury listing has minimal market-wide impact."
-  },
-  "474cf07302ec": {
-   "relevant": true,
-   "headline": "Dubai Introduces Smart Housing Passport Initiative",
-   "summary": "Dubai has rolled out a new smart housing passport scheme. Details outline digital documentation for residential properties.",
-   "why": "Government prop-tech initiatives affect property administration and owner processes.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Administrative initiative with limited immediate financial impact."
-  },
-  "2e6460cc3f2c": {
-   "relevant": false,
-   "headline": "Comparing Dubai Lifestyle Properties",
-   "summary": "An editorial compares two Dubai developments to determine which offers a better lifestyle.",
-   "why": "This is agent or blogger opinion rather than hard real estate news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Opinion piece without factual market news."
-  },
-  "503989056659": {
-   "relevant": false,
-   "headline": "Yas World Resort Joins IHG Portfolio",
-   "summary": "Yas World Resort in Abu Dhabi has become IHG's largest Vignette Collection property.",
-   "why": "This is hospitality industry news rather than residential or commercial property news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Hotel management change does not affect real estate markets."
-  },
-  "b0d7c2ada9c0": {
-   "relevant": false,
-   "headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
-   "summary": "Abu Dhabi has greenlit a major housing support package worth over Dh6 billion for local citizens.",
-   "why": "This initiative targets local citizens rather than the general property market or investors.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Applies exclusively to Emirati citizens."
-  },
-  "44c813c21d0f": {
-   "relevant": true,
-   "headline": "Dubai Introduces Smart Housing Passport for Properties",
-   "summary": "A new digital identity system has been launched in Dubai to streamline property records and maintenance. The initiative offers homeowners lifetime access to essential documentation and AI-driven upkeep tools.",
-   "why": "It introduces new digital infrastructure affecting property management and records in Dubai.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves property management efficiency."
-  },
-  "8f3d84e4ab5c": {
-   "relevant": true,
-   "headline": "Abu Dhabi Approves Dh6.13 Billion Housing Package",
-   "summary": "Abu Dhabi has allocated Dh6.13 billion for citizen housing benefits. The package covers ready-built homes, residential land, and housing loans.",
-   "why": "This massive government housing package directly impacts local real estate supply and citizen welfare.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Boosts local housing supply and citizen welfare."
-  },
-  "16c4eb62663e": {
-   "relevant": true,
-   "headline": "Abu Dhabi Launches $1.67bn Housing Package",
-   "summary": "Nearly 3,900 citizens will benefit from a newly announced housing benefits package.",
-   "why": "Government-backed housing allocations influence domestic property demand and residential development.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Drives local residential development and citizen housing."
-  },
-  "94880369512e": {
-   "relevant": true,
-   "headline": "Dubai Introduces Smart Housing Passport Initiative",
-   "summary": "Dubai has rolled out a new smart housing passport program. The initiative aims to enhance the residential sector through digital solutions.",
-   "why": "It introduces a new government housing technology initiative in Dubai.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Digital initiative with limited immediate financial effect."
-  },
-  "6a04e8da56dd": {
-   "relevant": false,
-   "headline": "OPEC's Future Uncertain Amid Evolving Global Oil Markets",
-   "summary": "Analysts discuss potential shifts in the global oil market and the future relevance of OPEC. The discussion stems from historical contexts and recent geopolitical pressures.",
-   "why": "This is a global macroeconomic topic unrelated to Dubai property, mortgages, or local residency rules.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "No direct link to Dubai real estate."
-  },
-  "b3eab02eba40": {
-   "relevant": true,
-   "headline": "Dubai Launches Smart Housing Passport for Properties",
-   "summary": "Dubai introduces a digital identity system designed for residential properties across the emirate. This initiative aims to streamline property documentation and management digitally.",
-   "why": "It introduces a new digital system for residential properties in Dubai, affecting property management.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves digital property management and records in Dubai."
-  }
- },
  "2026-11-30": {
   "8c4bff1e189c": {
    "relevant": true,
@@ -550,6 +413,170 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Opec geopolitics lack direct property market linkage."
+  }
+ },
+ "2026-12-01": {
+  "745970dbda41": {
+   "relevant": true,
+   "headline": "Sharjah introduces property fee discounts amid high transaction volumes",
+   "summary": "Sharjah is providing reductions on real estate fees. Total transactions in the emirate reached $12.7 billion.",
+   "why": "Lower transaction costs directly affect buyer expenses and market activity.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Reduces transaction costs for buyers."
+  },
+  "9e5f38076724": {
+   "relevant": true,
+   "headline": "Local residents drive Dubai property demand following recent conflicts",
+   "summary": "Developers report that UAE residents are currently leading the buyer demographic in Dubai. This shift follows regional geopolitical events.",
+   "why": "Shifts in buyer demographics influence developer strategies and market sentiment.",
+   "category": "Macro & geopolitics",
+   "impact": "High",
+   "impact_reason": "Highlights shifting buyer demographics."
+  },
+  "7d35d8054f18": {
+   "relevant": true,
+   "headline": "Abu Dhabi rental market stabilizes in Q3 after temporary freeze",
+   "summary": "Rents in Abu Dhabi leveled off during the third quarter. A report indicates this followed a prior temporary freeze.",
+   "why": "Rental stability offers clearer market data for tenants and landlords.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides key market data."
+  },
+  "baf1c13e6d5a": {
+   "relevant": false,
+   "headline": "Qatar sustainable finance hits $3.15 billion",
+   "summary": "Qatar's sustainable finance portfolio reached $3.15 billion by the end of 2025. The central bank released these figures in its latest sustainability report.",
+   "why": "The item is about Qatar's banking sector rather than UAE property markets.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Not relevant to UAE real estate."
+  },
+  "f9a93a0a274b": {
+   "relevant": true,
+   "headline": "Dubai real estate sector navigates major property handover wave",
+   "summary": "Dubai property handovers are moving forward despite various ongoing challenges. Developers are managing the delivery of numerous units.",
+   "why": "High handover volumes impact market supply and inventory levels.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects supply changes through handovers."
+  },
+  "6270243f7f1c": {
+   "relevant": true,
+   "headline": "Dubai real estate sales hit AED 445.14 billion in eleven months",
+   "summary": "Total property sales in Dubai reached AED 445.14 billion over an eleven-month period.",
+   "why": "Sales figures demonstrate strong sector momentum and investor confidence.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates strong overall market volume."
+  },
+  "b8712d096c85": {
+   "relevant": true,
+   "headline": "Surge in Dubai property handovers tests local real estate market",
+   "summary": "A significant wave of upcoming property handovers is testing the capacity of Dubai's real estate market.",
+   "why": "Increased handover activity can create supply pressure and impact rental yields.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Tests market absorption capacity."
+  },
+  "ca59e74d3d26": {
+   "relevant": false,
+   "headline": "Indian engineer expands UAE-made crisp brand globally",
+   "summary": "An Indian engineer who built over 8,000 villas in Dubai during the 1970s shifted to food production. He created the region's first local potato chip factory.",
+   "why": "This is a historical lifestyle and profile piece about a snack brand.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle feature with no current real estate news."
+  },
+  "21d079246f9f": {
+   "relevant": true,
+   "headline": "Sharjah reduces property registration fees to attract buyers",
+   "summary": "Sharjah has lowered property registration fees for investors and buyers at the ACRES event. This move aims to boost investment activity in the emirate.",
+   "why": "It directly reduces transaction costs for buyers in the region.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Lowers transaction costs and boosts buyer interest."
+  },
+  "ded032d723b8": {
+   "relevant": true,
+   "headline": "Lower ACRES transaction fees boost Sharjah real estate appeal",
+   "summary": "Reduced transaction fees introduced at ACRES 2027 are making Sharjah property more attractive. The incentive targets both local buyers and external investors.",
+   "why": "Fee reductions improve market sentiment and lower purchasing costs.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances appeal through reduced transaction costs."
+  },
+  "f57eb617857d": {
+   "relevant": true,
+   "headline": "Peak Trust expands advisory as Dubai targets private investment",
+   "summary": "Peak Trust Global Real Estate is scaling its international advisory services. This aligns with Dubai's ambitious target of attracting Dh1 trillion in private investment.",
+   "why": "It supports massive capital inflows into the local property market.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Supports high private investment targets in Dubai."
+  },
+  "d70bd0f4015e": {
+   "relevant": false,
+   "headline": "Trinity Rental announces luxury car experiences for visitors",
+   "summary": "Trinity Rental is highlighting its luxury and supercar rental services as Dubai strengthens its premium automotive reputation.",
+   "why": "The article focuses on lifestyle and car rentals rather than real estate or the economy.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle piece unrelated to property or finance."
+  },
+  "90fa3ab79996": {
+   "relevant": true,
+   "headline": "Dubai developers pivot to commercial offices as housing cools",
+   "summary": "Real estate developers in Dubai are shifting focus toward office spaces. This follows a cooling phase in the residential housing market.",
+   "why": "It signals a major shift in developer supply strategies.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Shifts development focus from residential to commercial."
+  },
+  "61a4cebd805a": {
+   "relevant": false,
+   "headline": "Opec is not breaking up, says Saudi energy minister",
+   "summary": "The Saudi energy minister dismissed reports of Iraq leaving Opec. He emphasized the continued value of the group working together.",
+   "why": "This is macro energy news without direct impact on property or mortgages.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Broader energy politics without direct real estate link."
+  },
+  "596bbf8c131b": {
+   "relevant": true,
+   "headline": "Dubai property law prompts energy and tech strategy rethink",
+   "summary": "A new property regulation in Dubai will compel stakeholders to re-evaluate energy and technology approaches. The legislation introduces fresh compliance requirements.",
+   "why": "New regulations directly impact property development and operational standards.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes legal compliance and operational requirements."
+  },
+  "a132e2c1d9f3": {
+   "relevant": true,
+   "headline": "Dubai rents drop up to 4% amid Q3 deliveries",
+   "summary": "Rental rates in Dubai decreased by up to 4 percent during the third quarter. This shift followed the delivery of over 15,000 new residential units.",
+   "why": "It reflects current market supply trends and shifting rental affordability.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights shifting rental yields and housing supply."
+  },
+  "8aaedc754b97": {
+   "relevant": true,
+   "headline": "Dubai Property Market Outlook for 2027",
+   "summary": "Analysts share forecasts regarding the future trajectory of the local real estate sector. The outlook examines upcoming trends affecting investors and buyers.",
+   "why": "It offers strategic market foresight for upcoming property investments.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Speculative future outlook without immediate policy or price changes."
+  },
+  "3ed00ca77edf": {
+   "relevant": true,
+   "headline": "Dubai Prices Drop as Thousands of Homes Deliver",
+   "summary": "Both property prices and rental rates have experienced declines in the emirate. This comes as another 34,000 residential units approach completion before the year concludes.",
+   "why": "Increased housing supply directly impacts current property valuation trends.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Shifts buyer dynamics through increased housing supply and lower prices."
   }
  }
 }
