@@ -342,5 +342,47 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "rent"
+},
+{
+"id": "7d35d8054f18",
+"headline": "Abu Dhabi rental market stabilizes in Q3 after temporary freeze",
+"summary": "Rents in Abu Dhabi leveled off during the third quarter. A report indicates this followed a prior temporary freeze.",
+"why": "Rental stability offers clearer market data for tenants and landlords.",
+"source": "TradeArabia",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWVmNFBabkNCLUNnX2dqU3BCWnRXckVTUEdoekNGVFNJNHgxUlc3OVFUaHNVekx4cnF5RW94ZXc5ZEhfdVQ0aXN1WWNIQXYwMDJHU1doR1BVT1hJejFHb3BJeHQwa0duRnRjVE9LLW8ybnEyUFcyV1FDTlR0aDFDUjZTd0tUTExRRFMtN2xsZzl2Z3pCQW9ISml0ZVdvQ0Y1Vnc3bGtwNDZVZw?oc=5",
+"published": "2026-12-01T15:17+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Provides key market data.",
+"watch": false,
+"topic": "abu dhabi"
+},
+{
+"id": "23e43929b70d",
+"headline": "Emaar and Abu Dhabi Partner on Capital Project",
+"summary": "Emaar has teamed up with an Abu Dhabi firm to launch its first development in the capital. This expands their joint footprint.",
+"why": "It marks a major cross-emirate collaboration by a top developer.",
+"source": "MEED",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTBkUkhfNF9WU2Y3RkZOTjlTbjFSc2FxbkFKS3JkUGJQN0dUVnh0dmUwZXRuc3dTdDB2RS1LSTBwTC1keFVLZnhzdkIzVUJaR3ZZVUE4Y3VZc0c0cmNwS295cjFYN083SnhWOXNra05UVHp0T0J3Y2IzX2NNUlBua2FGZXhRQzkx?oc=5",
+"published": "2026-11-30T12:22+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Signals major new development supply in the capital.",
+"watch": false,
+"topic": "abu dhabi"
+},
+{
+"id": "8b38e4a0680f",
+"headline": "Crompton Partners Named Among GCC's Top Real Estate Brokerages",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "MENAFN.com",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT09ack93VWM0Wm41SktQb0FTWXltWHRQMjRLZHhSX0RneUUwNkJ6MkQ5al9RSzBZVFlhUlNpXzAtMlZEdlhSSjFfbGt5dXpWOXdvQ19WZW9RV3Zsd2JIaVpwbFNNUUtwd2E4TWFXSWFnbnNSV1YtUVpfcTBKWUltZmt3V191VEZ1ZEJmV0ZrcTk0aER6VEE?oc=5",
+"published": "2026-12-01T11:00+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"topic": "Macro & geopolitics"
 }
 ]

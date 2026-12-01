@@ -199,6 +199,87 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Corporate award announcement with no market impact."
+  },
+  "027340904639": {
+   "relevant": true,
+   "headline": "Dubai Stock Index Recovers Wartime Losses on Property Growth",
+   "summary": "Dubai's main stock index has wiped out its wartime losses. Gains were driven by rising property shares and banking stocks.",
+   "why": "It reflects strong investor confidence and positive market sentiment in local real estate.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects improving market confidence and property sector strength."
+  },
+  "5dfe6b0c8108": {
+   "relevant": true,
+   "headline": "Emirates NBD and DLD Launch Monthly Rent Scheme",
+   "summary": "Tenants can now pay rent monthly through the Dubai REST app. Landlords continue to receive their full annual payment upfront.",
+   "why": "This changes how tenants manage cash flow while securing upfront payments for landlords.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves tenant affordability and cash flow management."
+  },
+  "3ec2541a2288": {
+   "relevant": true,
+   "headline": "Abu Dhabi Maintains Property Golden Visa at AED 2 Million",
+   "summary": "Abu Dhabi keeps its real estate Golden Visa threshold at AED 2 million. This contrasts with European nations closing similar pathways.",
+   "why": "It attracts foreign property investors looking for secure residency alternatives.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Encourages continuous foreign capital inflow into real estate."
+  },
+  "23e43929b70d": {
+   "relevant": true,
+   "headline": "Emaar and Abu Dhabi Partner on Capital Project",
+   "summary": "Emaar has teamed up with an Abu Dhabi firm to launch its first development in the capital. This expands their joint footprint.",
+   "why": "It marks a major cross-emirate collaboration by a top developer.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Signals major new development supply in the capital."
+  },
+  "d1a11728fb5c": {
+   "relevant": true,
+   "headline": "Guide to UAE Golden Visa Qualifications and Applications",
+   "summary": "An overview details who currently qualifies for the UAE Golden Visa. It also explains the application process for investors.",
+   "why": "It provides clarity on residency rules tied to property ownership.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Clarifies residency pathways for prospective real estate investors."
+  },
+  "9eff5a57bc9d": {
+   "relevant": false,
+   "headline": "Iraq Denies Opec Membership Suspension Reports",
+   "summary": "Iraq has officially denied rumors regarding a potential Opec exit. The country remains committed to the oil group.",
+   "why": "It concerns international oil politics rather than local property markets.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "No direct link to property or mortgages."
+  },
+  "4184a4adf2f9": {
+   "relevant": true,
+   "headline": "New Scheme Allows Monthly Rent Payments in Dubai",
+   "summary": "Residential tenants in Dubai can now opt for monthly rent installments. Landlords retain the benefit of receiving full payment upfront.",
+   "why": "It transforms rental transactions by easing tenant payment burdens.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances tenant cash flow and rental market flexibility."
+  },
+  "d99b85ecbd66": {
+   "relevant": true,
+   "headline": "Dubai Introduces Monthly Residential Rent Payment Initiative",
+   "summary": "Dubai has rolled out a new program for monthly rent payments. The initiative aims to support residential tenants.",
+   "why": "It modernizes payment structures within the rental market.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Facilitates easier rental transactions for tenants."
+  },
+  "08287c9857f0": {
+   "relevant": true,
+   "headline": "Dubai introduces monthly rent payment option through Ejari",
+   "summary": "Tenants across Dubai now have the choice to pay their rent on a monthly basis. This option applies to both new registrations and lease renewals.",
+   "why": "This changes how tenants manage their rental payments and cash flow.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves tenant cash flow and changes payment structures."
   }
  }
 }
