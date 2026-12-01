@@ -577,6 +577,15 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Shifts buyer dynamics through increased housing supply and lower prices."
+  },
+  "3059a1618be4": {
+   "relevant": true,
+   "headline": "Dubai Introduces Monthly Rent Payment Scheme for Residents",
+   "summary": "Dubai has rolled out a new program allowing residential tenants to pay their rent on a monthly basis. This initiative aims to ease financial pressure on renters across the emirate.",
+   "why": "This directly impacts tenant cash flow and how residential leases are managed in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Improves tenant liquidity and alters standard lease payment structures."
   }
  }
 }

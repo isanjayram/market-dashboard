@@ -16,7 +16,7 @@
    "headline": "Sharjah introduces property fee discounts amid high transaction volumes",
    "summary": "Sharjah is providing reductions on real estate fees. Total transactions in the emirate reached $12.7 billion.",
    "why": "Lower transaction costs directly affect buyer expenses and market activity.",
-   "age_hours": 14.3,
+   "age_hours": 16.9,
    "topic": "sharjah",
    "more": 1
   },
@@ -36,7 +36,7 @@
    "headline": "Dubai property law prompts energy and tech strategy rethink",
    "summary": "A new property regulation in Dubai will compel stakeholders to re-evaluate energy and technology approaches. The legislation introduces fresh compliance requirements.",
    "why": "New regulations directly impact property development and operational standards.",
-   "age_hours": 9.6,
+   "age_hours": 12.2,
    "topic": "Regulation & fees"
   },
   {
@@ -55,7 +55,7 @@
    "headline": "Local residents drive Dubai property demand following recent conflicts",
    "summary": "Developers report that UAE residents are currently leading the buyer demographic in Dubai. This shift follows regional geopolitical events.",
    "why": "Shifts in buyer demographics influence developer strategies and market sentiment.",
-   "age_hours": 10.1,
+   "age_hours": 12.7,
    "topic": "Macro & geopolitics",
    "more": 5
   },
@@ -75,7 +75,7 @@
    "headline": "Sharjah reduces property registration fees to attract buyers",
    "summary": "Sharjah has lowered property registration fees for investors and buyers at the ACRES event. This move aims to boost investment activity in the emirate.",
    "why": "It directly reduces transaction costs for buyers in the region.",
-   "age_hours": 20.3,
+   "age_hours": 22.9,
    "topic": "sharjah"
   },
   {
@@ -97,14 +97,14 @@
    "headline": "Peak Trust expands advisory as Dubai targets private investment",
    "summary": "Peak Trust Global Real Estate is scaling its international advisory services. This aligns with Dubai's ambitious target of attracting Dh1 trillion in private investment.",
    "why": "It supports massive capital inflows into the local property market.",
-   "age_hours": 2.7,
+   "age_hours": 5.3,
    "topic": "Macro & geopolitics"
   },
   {
    "id": "90fa3ab79996",
    "title": "Dubai Developers Chase Office Boom as Housing Market Cools",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0hnc0hvd0haXy1JQnY4MmRNNlh4bGp5UGlFYzJtZlQtc2Y3ekoxSERmUWx5RzJUejVwTlFQVGNVQXFPZ2J5bzhaQ1ExNkVDYVJzcVVpMDBiRGtKM2FaTDMtSC1rNGZlUGtyd1pYT29fQnRzVGxmYzZfbTFxMWVxRHJKNU9KQ0R4aFN0RFhxNzMxbkVScF8wMXNIdGxFMFVfR0N2YzkyWmFJdzYtZFE?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "kind": "search",
    "published": "2026-12-01T16:47+04:00",
    "tags": [],
@@ -119,9 +119,8 @@
    "headline": "Dubai developers pivot to commercial offices as housing cools",
    "summary": "Real estate developers in Dubai are shifting focus toward office spaces. This follows a cooling phase in the residential housing market.",
    "why": "It signals a major shift in developer supply strategies.",
-   "age_hours": 4.6,
-   "topic": "Developer news",
-   "more": 1
+   "age_hours": 7.2,
+   "topic": "Developer news"
   },
   {
    "id": "7d35d8054f18",
@@ -139,7 +138,7 @@
    "headline": "Abu Dhabi rental market stabilizes in Q3 after temporary freeze",
    "summary": "Rents in Abu Dhabi leveled off during the third quarter. A report indicates this followed a prior temporary freeze.",
    "why": "Rental stability offers clearer market data for tenants and landlords.",
-   "age_hours": 6.1,
+   "age_hours": 8.7,
    "topic": "abu dhabi"
   },
   {
@@ -158,7 +157,7 @@
    "headline": "Dubai real estate sector navigates major property handover wave",
    "summary": "Dubai property handovers are moving forward despite various ongoing challenges. Developers are managing the delivery of numerous units.",
    "why": "High handover volumes impact market supply and inventory levels.",
-   "age_hours": 10.4,
+   "age_hours": 13.0,
    "topic": "Developer news"
   },
   {
@@ -180,7 +179,7 @@
    "headline": "Dubai rents drop up to 4% amid Q3 deliveries",
    "summary": "Rental rates in Dubai decreased by up to 4 percent during the third quarter. This shift followed the delivery of over 15,000 new residential units.",
    "why": "It reflects current market supply trends and shifting rental affordability.",
-   "age_hours": 11.7,
+   "age_hours": 14.2,
    "topic": "rents"
   },
   {
@@ -202,17 +201,17 @@
    "headline": "Dubai Prices Drop as Thousands of Homes Deliver",
    "summary": "Both property prices and rental rates have experienced declines in the emirate. This comes as another 34,000 residential units approach completion before the year concludes.",
    "why": "Increased housing supply directly impacts current property valuation trends.",
-   "age_hours": 20.7,
+   "age_hours": 23.3,
    "topic": "rents"
   }
  ],
  "window_hours": 24,
  "count_relevant": 28,
- "count_fetched": 306,
+ "count_fetched": 307,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-01T21:22+04:00",
- "saved_at": "2026-12-01T21:22+04:00"
+ "as_of": "2026-12-01T23:57+04:00",
+ "saved_at": "2026-12-01T23:57+04:00"
 }
