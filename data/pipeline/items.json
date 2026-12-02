@@ -3502,5 +3502,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"ccfcf00f84a0": {
+"id": "ccfcf00f84a0",
+"title": "Emaar Seeks Builders for Dubai Square Mall",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2lpeEhmdlVNN3d3M05KbDJQVUwzekxzV05JamhhM1VhSlhSekJRaVF6N0FVMjZta0FSRnh1VE1BaG1EdlNkdHRTWkRIRTBCZTFENUozbkhKOVhCTnJyalBWQldQRHdrVGIya0NWcG1DRmJ6RURrZ3EtRUNRTzJqWHdMTXVVZGNLRVhIcEk5eHNEa3gyYzRB?oc=5",
+"source": "megaproject.com",
+"category": "Infrastructure",
+"published": "2026-12-03T02:09+04:00",
+"first_seen": "2026-12-03",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "Dubai Square Mall",
+"developer": "Emaar",
+"location": "Dubai",
+"type": "Mall",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
