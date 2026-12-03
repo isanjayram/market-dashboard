@@ -13,10 +13,13 @@
    "impact": "Medium",
    "impact_reason": "Demonstrates strong market size and liquidity.",
    "watch": false,
+   "also": [
+    "Khaleej Times"
+   ],
    "headline": "UAE Property Deals Surpass Dh808 Billion",
    "summary": "Real estate transactions exceeded Dh808 billion throughout four different emirates. This milestone highlights strong activity in the regional property sector.",
    "why": "It reflects the immense financial scale and momentum of the regional property market.",
-   "age_hours": 11.2,
+   "age_hours": 13.2,
    "topic": "Supply & market reports"
   },
   {
@@ -35,9 +38,8 @@
    "headline": "Dubai Real Estate Pivots Toward Long-Term Value",
    "summary": "The local property sector is shifting its primary focus away from quick sales and toward sustainable value. Investors are increasingly looking at long-term returns.",
    "why": "It indicates a maturing market that prioritizes steady investment value over speculative flipping.",
-   "age_hours": 13.2,
-   "topic": "Developer news",
-   "more": 1
+   "age_hours": 15.3,
+   "topic": "Developer news"
   },
   {
    "id": "540b2d0f76c3",
@@ -55,7 +57,7 @@
    "headline": "Dubai Rents and Prices Drop as Supply Rises",
    "summary": "Both home prices and rental rates have experienced declines across Dubai. An additional 34,000 residential units are anticipated to enter the market.",
    "why": "Increased housing supply directly impacts pricing power for landlords and buyers.",
-   "age_hours": 8.3,
+   "age_hours": 10.3,
    "topic": "rents"
   },
   {
@@ -74,26 +76,26 @@
    "headline": "Dubai Stock Index Recovers Wartime Losses on Property Growth",
    "summary": "Dubai's main stock index has wiped out its wartime losses. Gains were driven by rising property shares and banking stocks.",
    "why": "It reflects strong investor confidence and positive market sentiment in local real estate.",
-   "age_hours": 12.5,
+   "age_hours": 14.5,
    "topic": "Supply & market reports"
   },
   {
-   "id": "bbb63ac1c17c",
-   "title": "SAMANA COLLECTA Appoints Keller Foundations Contracting L.L.C For Soil And Ground Engineering Works On Maserati Island In Dubai",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLXVGNXNhZnF2WlJuaWJZVEphdjJhNkZMQmRjVElCYnFDcURINTRIZ2F4dXJfQV8tdzR0SWlGc0FFekFpcWg0dU1pT2RlNXE0OWEwaVp4Tmd3aGpkdi1JZlcyeUVqbjc5am9ycmFZSjcwam9Xa1oxQWVFMnNla0VOMjVCRkdhbGFvclFDSXgxazBfQkN4NmRKU0hyaWgxS1ZZNURmc0UxWVRwLTk4NkpnZlZXeXFpajNZTmg3M2Y0Z2wwNjBzbm5wQmNQdEk1WEJFaG9PS0dvQTVfbjljX29VdWNnSVhQS0oxejlZ?oc=5",
-   "source": "menafn",
+   "id": "642d4515fb34",
+   "title": "Dubai developers chase office boom as housing market cools",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMlJSdEw0ZmxJcC1RbHlYVHFzTkpHX0tOTFBzbXdGOThJSjFMSDlRVEpJRmtQYnVIa2dINE83TXo4VXZ3WWx0OS1GN254azQ0UndDYjNzZW52ck5RbExza0dMTVBicGNXVjVLVFNGbHpfbHRTX29McVFmTWxUY0xnVEJwbS1xR2pFd21NbXdRa2lDbDZxVkdlZ3RJVWxFMlRpMWk1NE1fRzE3R2EtTnlhVDRtTEFxVUdvVGp6aFdn?oc=5",
+   "source": "The Business Times",
    "kind": "search",
-   "published": "2026-12-02T15:00+04:00",
+   "published": "2026-12-02T12:14+04:00",
    "tags": [],
    "teaser": "",
    "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Signals active progress on a prominent Dubai development.",
+   "impact_reason": "Shifts developer focus from residential to commercial projects.",
    "watch": false,
-   "headline": "Samana Collecta hires Keller Foundations for Maserati Island project",
-   "summary": "Keller Foundations Contracting will handle soil and ground engineering for the Maserati Island development in Dubai.",
-   "why": "It highlights construction progress on a new branded real estate project in Dubai.",
-   "age_hours": 14.1,
+   "headline": "Dubai developers pivot to commercial spaces amid cooling housing",
+   "summary": "Real estate builders in Dubai are shifting focus toward office construction as the residential sector experiences a slowdown.",
+   "why": "It shows a major shift in developer strategy toward commercial real estate.",
+   "age_hours": 18.9,
    "topic": "Developer news"
   },
   {
@@ -112,7 +114,7 @@
    "headline": "Emaar Seeks Builders for Dubai Square Mall",
    "summary": "Construction bids have been opened by Emaar for the large Dubai Square Mall project. This move advances the development of major commercial infrastructure.",
    "why": "New mega-projects enhance neighborhood appeal and commercial property values nearby.",
-   "age_hours": 3.0,
+   "age_hours": 5.0,
    "topic": "emaar"
   },
   {
@@ -131,7 +133,7 @@
    "headline": "Royal Financial Group Expands European Refinancing Practice",
    "summary": "A Dubai-based financier is broadening its European operations to address refinancing gaps. The move targets mid-market real estate and financial sectors.",
    "why": "Expansion of local firms into broader financing helps liquidity and market stability.",
-   "age_hours": 9.0,
+   "age_hours": 11.1,
    "topic": "Macro & geopolitics"
   },
   {
@@ -150,18 +152,17 @@
    "headline": "Choosing fixed versus variable mortgages in Dubai",
    "summary": "Buyers are advised on the key differences between fixed and variable home loan options ahead of upcoming changes.",
    "why": "It helps buyers make informed financing choices.",
-   "age_hours": 17.4,
+   "age_hours": 19.4,
    "topic": "mortgage"
   }
  ],
  "window_hours": 24,
- "count_relevant": 10,
- "count_fetched": 252,
+ "count_relevant": 9,
+ "count_fetched": 299,
  "feed_errors": {
-  "Khaleej Times": "HTTPError",
-  "News search: Sharjah and Abu Dhabi": "HTTPError"
+  "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-03T05:06+04:00",
- "saved_at": "2026-12-03T05:06+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-03T07:08+04:00",
+ "saved_at": "2026-12-03T07:08+04:00"
 }
