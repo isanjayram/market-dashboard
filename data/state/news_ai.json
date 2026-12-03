@@ -208,6 +208,24 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Eases cash flow and payment burdens for tenants."
+  },
+  "18da1429b7bd": {
+   "relevant": false,
+   "headline": "Dubai metro schedules and airport travel tips for Eid",
+   "summary": "RTA issued travel guidance and metro schedules for airport passengers during Eid Al Etihad.",
+   "why": "This is general public transit news rather than real estate market news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "No direct effect on property markets."
+  },
+  "bbb63ac1c17c": {
+   "relevant": true,
+   "headline": "Samana Collecta hires Keller Foundations for Maserati Island project",
+   "summary": "Keller Foundations Contracting will handle soil and ground engineering for the Maserati Island development in Dubai.",
+   "why": "It highlights construction progress on a new branded real estate project in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Signals active progress on a prominent Dubai development."
   }
  }
 }
