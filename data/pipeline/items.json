@@ -3524,5 +3524,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"e823d30c9657": {
+"id": "e823d30c9657",
+"title": "Taraf launches Fay Gardens villas construction in Masdar City",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajJuQ1ZBWnIydUlTd1pOcGNaVWhvUHBzckVaYzZPODVUVEpyR2dfTVp1VFVXeTJwcUxMYVFQajdwbmhxbXdmYTFpYTBmVUg5ajh6NnIzdFQ0WFQ5MHdDa0QwRmU5TFFmZzlKUFAxZUxsYmU3MFBFMDlYWm5vRFFLWFQ0MWVXU3M3X3NRbFlFQXhzWU1FQUNJdnFVRHFQMU5haVUwWUFUZE8welBCYy04?oc=5",
+"source": "Construction Review",
+"category": "Developer news",
+"published": "2026-12-02T15:06+04:00",
+"first_seen": "2026-12-03",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Fay Gardens",
+"developer": "Taraf",
+"location": "Masdar City",
+"type": "villas",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
