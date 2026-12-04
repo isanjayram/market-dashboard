@@ -1,0 +1,61 @@
+[
+{
+"id": "32668d59704f",
+"headline": "RBI Issues New Transparency Rules for Foreign Exchange Transactions",
+"summary": "Authorized dealer banks must provide clearer disclosures for cross-border transactions and foreign investments under FEMA guidelines. This impacts how non-resident funds flow into overseas property markets.",
+"why": "New cross-border transaction rules affect NRI fund transfers for property investments.",
+"source": "Reserve Bank of India",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+"published": "2026-12-03T10:45+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Changes cross-border payment compliance and transparency.",
+"watch": true,
+"topic": "Regulation & fees"
+},
+{
+"id": "b735f645f7d0",
+"headline": "UAE Central Bank Confirms Continued Operations for United Bank",
+"summary": "All local branches of Pakistan's United Bank Limited will stay open despite recent US dollar transaction restrictions. The Central Bank assured clients that normal banking services remain uninterrupted.",
+"why": "Ensures banking continuity for clients affected by US dollar transaction restrictions.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/business/2026/12/03/uae-central-bank-says-all-branches-of-pakistans-united-bank-to-continue-operating/",
+"published": "2026-12-03T18:54+04:00",
+"category": "Rates & mortgages",
+"impact": "Medium",
+"impact_reason": "Maintains banking stability for affected institution branches.",
+"watch": false,
+"topic": "Rates & mortgages"
+},
+{
+"id": "5e81b340e990",
+"headline": "JLL Warns MENA Developers of Higher Operating Costs",
+"summary": "Regional real estate developers face potential cost increases of up to 20 percent. These rising expenses could influence future project pricing and development timelines.",
+"why": "Higher development costs can directly influence future project pricing and supply.",
+"source": "Gulf Business",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZHR3OWZHQmw2eG50dmRpR3QzcUxiQ3FXNTduV19oQ2NIRGNjUWhDUFgtamdfQ1hIVnBwMlIzLWZaZElzQXl6UVJaR3AwMHVhQy1mblB5NE9GaHFlZlpUZjVhU0dOZTE4SkVjdWtOWTlUR0tsdExwV0tXLWx2WXRuc1l1LXBYSUw1aV9jNnFmTG5QOG5YMkZ5dmtMWkVJNHRVdkk3MmFHbGpNemxCS3VUMHBudjdtQk50RU16Uw?oc=5",
+"published": "2026-12-03T17:09+04:00",
+"category": "Macro & geopolitics",
+"impact": "Medium",
+"impact_reason": "Increases development costs affecting future project supply.",
+"watch": false,
+"also": [
+"Gulf Business"
+],
+"topic": "Macro & geopolitics"
+},
+{
+"id": "c74b74efeb04",
+"headline": "Dubai Luxury Property Slows in Third Quarter",
+"summary": "Dubai's high-end real estate sector saw a slowdown during the third quarter. Meanwhile, markets in Hong Kong and Sydney gained momentum.",
+"why": "It tracks global luxury real estate performance relative to Dubai.",
+"source": "Luxus Plus",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFZieWRoV2Y0dGRLNS0xVjVTTmt4eTByX2FNaXlLSm1tMVVrWFhWUWo0NWhGV2JKaXVrb0pFMngtcTV3U0JjOGliaGItdWsyeExSRnc3VWNQbjQtejNjd2pkVkNkT3pBQV9DbG5CLVFpeHR4UlV2Q2plNVNZbHZybUhXaDYtNHRaNmJfS09sXzVxSC1JakJOUHNvOUdZemQwclBrM1BNWmViUlY1MFA4dTNWbU9lbjZF?oc=5",
+"published": "2026-12-03T10:24+04:00",
+"category": "Supply & market reports",
+"impact": "Low",
+"impact_reason": "It merely reports past international market performance trends.",
+"watch": false,
+"topic": "Supply & market reports"
+}
+]
