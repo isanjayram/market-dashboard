@@ -16,7 +16,7 @@
    "headline": "RBI Issues New Transparency Rules for Foreign Exchange Transactions",
    "summary": "Authorized dealer banks must provide clearer disclosures for cross-border transactions and foreign investments under FEMA guidelines. This impacts how non-resident funds flow into overseas property markets.",
    "why": "New cross-border transaction rules affect NRI fund transfers for property investments.",
-   "age_hours": 22.1,
+   "age_hours": 22.6,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -36,7 +36,7 @@
    "headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
    "summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
    "why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
-   "age_hours": 19.4,
+   "age_hours": 19.9,
    "topic": "Regulation & fees"
   },
   {
@@ -55,7 +55,7 @@
    "headline": "Dubai Introduces Smart Rental Index Regulations",
    "summary": "Dubai launches a new Smart Rental Index outlining updated regulations for tenants and landlords.",
    "why": "Rental regulations directly affect property yields and tenant costs in Dubai.",
-   "age_hours": 0.8,
+   "age_hours": 1.3,
    "topic": "Supply & market reports"
   },
   {
@@ -74,7 +74,7 @@
    "headline": "UAE Central Bank Confirms Continued Operations for United Bank",
    "summary": "All local branches of Pakistan's United Bank Limited will stay open despite recent US dollar transaction restrictions. The Central Bank assured clients that normal banking services remain uninterrupted.",
    "why": "Ensures banking continuity for clients affected by US dollar transaction restrictions.",
-   "age_hours": 13.9,
+   "age_hours": 14.4,
    "topic": "Rates & mortgages"
   },
   {
@@ -96,7 +96,7 @@
    "headline": "JLL Warns MENA Developers of Higher Operating Costs",
    "summary": "Regional real estate developers face potential cost increases of up to 20 percent. These rising expenses could influence future project pricing and development timelines.",
    "why": "Higher development costs can directly influence future project pricing and supply.",
-   "age_hours": 15.7,
+   "age_hours": 16.2,
    "topic": "Macro & geopolitics"
   },
   {
@@ -115,17 +115,17 @@
    "headline": "Dubai Luxury Property Slows in Third Quarter",
    "summary": "Dubai's high-end real estate sector saw a slowdown during the third quarter. Meanwhile, markets in Hong Kong and Sydney gained momentum.",
    "why": "It tracks global luxury real estate performance relative to Dubai.",
-   "age_hours": 22.4,
+   "age_hours": 22.9,
    "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
  "count_relevant": 7,
- "count_fetched": 292,
+ "count_fetched": 296,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-04T08:48+04:00",
- "saved_at": "2026-12-04T08:48+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-04T09:18+04:00",
+ "saved_at": "2026-12-04T09:18+04:00"
 }
