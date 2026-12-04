@@ -208,6 +208,24 @@
    "category": "Supply & market reports",
    "impact": "Low",
    "impact_reason": "It merely reports past international market performance trends."
+  },
+  "1c264628ecd1": {
+   "relevant": true,
+   "headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
+   "summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
+   "why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Clarifies cross-border investment rules for Indian buyers."
+  },
+  "b0f25b4896ca": {
+   "relevant": true,
+   "headline": "Email Tenancy Renewals in Dubai Hold Legal Weight",
+   "summary": "Dubai tenancy contracts renewed through written email acceptance remain legally binding despite lacking a physical signature. A tenant seeking early termination must still abide by the original agreed penalty terms.",
+   "why": "It affects rental dispute management and clarifies digital lease validity for landlords and tenants.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Confirms digital tenancy contract validity in Dubai."
   }
  }
 }

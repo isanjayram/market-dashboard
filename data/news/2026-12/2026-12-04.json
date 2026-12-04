@@ -57,5 +57,33 @@
 "impact_reason": "It merely reports past international market performance trends.",
 "watch": false,
 "topic": "Supply & market reports"
+},
+{
+"id": "1c264628ecd1",
+"headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
+"summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
+"why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
+"source": "Legal 500",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjdzMmhsa1g4WUlvc1JkUGJibjJLWXMxc2RKbkxKUnBlMVZGTU1fTEIycHFhaVZoczRKbW0tOXFvT0FwSzdXQlpZY3l0LXBZazVnTHh5YzNZaVY0QmdPbC12SFUzSFMwOGtTLUFWT2ZfWFhPSDF1ZWtKZkNjeDc1cW9qX2E1ZnBNaXdVVW8yaDVyNTJIWnZDMmtMdDgtU3pRWHUzeWRoS1ZIa0hfTWlhVlBIUjZxamFlbEFuY3lfTWpwRHFQbktsZ0tBLUhLeFlJWURpMHZmeGp0Q0QxQTRaTG9KZ2JjMG9z?oc=5",
+"published": "2026-12-03T13:26+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Clarifies cross-border investment rules for Indian buyers.",
+"watch": true,
+"topic": "Regulation & fees"
+},
+{
+"id": "b0f25b4896ca",
+"headline": "Email Tenancy Renewals in Dubai Hold Legal Weight",
+"summary": "Dubai tenancy contracts renewed through written email acceptance remain legally binding despite lacking a physical signature. A tenant seeking early termination must still abide by the original agreed penalty terms.",
+"why": "It affects rental dispute management and clarifies digital lease validity for landlords and tenants.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/ask-gulf-news/ask-gulf-news-is-a-dubai-tenancy-contract-renewed-by-email-legally-binding-without-a-signature-1.500767678",
+"published": "2026-12-04T06:00+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Confirms digital tenancy contract validity in Dubai.",
+"watch": false,
+"topic": "Regulation & fees"
 }
 ]

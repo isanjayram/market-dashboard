@@ -16,7 +16,27 @@
    "headline": "RBI Issues New Transparency Rules for Foreign Exchange Transactions",
    "summary": "Authorized dealer banks must provide clearer disclosures for cross-border transactions and foreign investments under FEMA guidelines. This impacts how non-resident funds flow into overseas property markets.",
    "why": "New cross-border transaction rules affect NRI fund transfers for property investments.",
-   "age_hours": 19.2,
+   "age_hours": 20.9,
+   "topic": "Regulation & fees",
+   "more": 1
+  },
+  {
+   "id": "1c264628ecd1",
+   "title": "Part 3: Immovable Property Under FEMA, Buying Property Abroad As A Resident Indian",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjdzMmhsa1g4WUlvc1JkUGJibjJLWXMxc2RKbkxKUnBlMVZGTU1fTEIycHFhaVZoczRKbW0tOXFvT0FwSzdXQlpZY3l0LXBZazVnTHh5YzNZaVY0QmdPbC12SFUzSFMwOGtTLUFWT2ZfWFhPSDF1ZWtKZkNjeDc1cW9qX2E1ZnBNaXdVVW8yaDVyNTJIWnZDMmtMdDgtU3pRWHUzeWRoS1ZIa0hfTWlhVlBIUjZxamFlbEFuY3lfTWpwRHFQbktsZ0tBLUhLeFlJWURpMHZmeGp0Q0QxQTRaTG9KZ2JjMG9z?oc=5",
+   "source": "Legal 500",
+   "kind": "search",
+   "published": "2026-12-03T13:26+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Clarifies cross-border investment rules for Indian buyers.",
+   "watch": true,
+   "headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
+   "summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
+   "why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
+   "age_hours": 18.2,
    "topic": "Regulation & fees"
   },
   {
@@ -35,7 +55,7 @@
    "headline": "UAE Central Bank Confirms Continued Operations for United Bank",
    "summary": "All local branches of Pakistan's United Bank Limited will stay open despite recent US dollar transaction restrictions. The Central Bank assured clients that normal banking services remain uninterrupted.",
    "why": "Ensures banking continuity for clients affected by US dollar transaction restrictions.",
-   "age_hours": 11.1,
+   "age_hours": 12.7,
    "topic": "Rates & mortgages"
   },
   {
@@ -57,7 +77,7 @@
    "headline": "JLL Warns MENA Developers of Higher Operating Costs",
    "summary": "Regional real estate developers face potential cost increases of up to 20 percent. These rising expenses could influence future project pricing and development timelines.",
    "why": "Higher development costs can directly influence future project pricing and supply.",
-   "age_hours": 12.8,
+   "age_hours": 14.5,
    "topic": "Macro & geopolitics"
   },
   {
@@ -76,17 +96,17 @@
    "headline": "Dubai Luxury Property Slows in Third Quarter",
    "summary": "Dubai's high-end real estate sector saw a slowdown during the third quarter. Meanwhile, markets in Hong Kong and Sydney gained momentum.",
    "why": "It tracks global luxury real estate performance relative to Dubai.",
-   "age_hours": 19.6,
+   "age_hours": 21.2,
    "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
- "count_relevant": 4,
- "count_fetched": 282,
+ "count_relevant": 6,
+ "count_fetched": 313,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-04T05:59+04:00",
- "saved_at": "2026-12-04T05:59+04:00"
+ "as_of": "2026-12-04T07:36+04:00",
+ "saved_at": "2026-12-04T07:36+04:00"
 }
