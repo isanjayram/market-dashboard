@@ -226,6 +226,24 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Confirms digital tenancy contract validity in Dubai."
+  },
+  "7842283d1795": {
+   "relevant": false,
+   "headline": "Houthi Strike Claimed on Saudi Military Camp",
+   "summary": "Regional conflict involving a Houthi missile claim near the Yemeni border.",
+   "why": "This news is about regional military conflict and has no direct impact on Dubai real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "High",
+   "impact_reason": "Regional conflict affects geopolitical stability."
+  },
+  "46b31fc736ea": {
+   "relevant": true,
+   "headline": "Dubai Introduces Smart Rental Index Regulations",
+   "summary": "Dubai launches a new Smart Rental Index outlining updated regulations for tenants and landlords.",
+   "why": "Rental regulations directly affect property yields and tenant costs in Dubai.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Changes local rental market dynamics."
   }
  }
 }

@@ -16,7 +16,7 @@
    "headline": "RBI Issues New Transparency Rules for Foreign Exchange Transactions",
    "summary": "Authorized dealer banks must provide clearer disclosures for cross-border transactions and foreign investments under FEMA guidelines. This impacts how non-resident funds flow into overseas property markets.",
    "why": "New cross-border transaction rules affect NRI fund transfers for property investments.",
-   "age_hours": 20.9,
+   "age_hours": 22.1,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -36,8 +36,27 @@
    "headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
    "summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
    "why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
-   "age_hours": 18.2,
+   "age_hours": 19.4,
    "topic": "Regulation & fees"
+  },
+  {
+   "id": "46b31fc736ea",
+   "title": "Dubai's Smart Rental Index: The new rules of renting",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUt0LXh6ZGs0MlJfMVhLVVExdlpIeTJvbDVnOHpfWVQzcTFVNVItdlRzak14aThJMld3RHhpTllId25MUjRrZ3I1ZndHalpDNmQ3d1FVMjZ2NVBNMDYtcnhteWFaWjFCQTZVRWx6WFJFejhzWmpzaGlCQWhPamtGc3RpZ2RIcDhRVjVaSjdmQlJEMnVBNEJEeklzclZJX1FaaVFxSDZUMXRnd9IBsgFBVV95cUxPTy1tYXVNTE1sb0h4M2VvbVlQNUd4aVBfLUlzTDBvajEwNzhVZlVJbUkzdGFCeUotQkVlNGRLMDRCLUZJeVNsWHRDY0pLa2gwZGJCZ3VpZnh2S2w2d29Kdnd6RkV2akpiSzQ5NGdjdXIzTVNRSzBZQ09uanBXbXM2Rm1uQ0hxcFMydUdoc0JYekxsYW5aNzh4eEUxallTZ3lfS0tYV1FKTXl4QV9QVGRBV0Z3?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-04T08:00+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Changes local rental market dynamics.",
+   "watch": false,
+   "headline": "Dubai Introduces Smart Rental Index Regulations",
+   "summary": "Dubai launches a new Smart Rental Index outlining updated regulations for tenants and landlords.",
+   "why": "Rental regulations directly affect property yields and tenant costs in Dubai.",
+   "age_hours": 0.8,
+   "topic": "Supply & market reports"
   },
   {
    "id": "b735f645f7d0",
@@ -55,7 +74,7 @@
    "headline": "UAE Central Bank Confirms Continued Operations for United Bank",
    "summary": "All local branches of Pakistan's United Bank Limited will stay open despite recent US dollar transaction restrictions. The Central Bank assured clients that normal banking services remain uninterrupted.",
    "why": "Ensures banking continuity for clients affected by US dollar transaction restrictions.",
-   "age_hours": 12.7,
+   "age_hours": 13.9,
    "topic": "Rates & mortgages"
   },
   {
@@ -77,7 +96,7 @@
    "headline": "JLL Warns MENA Developers of Higher Operating Costs",
    "summary": "Regional real estate developers face potential cost increases of up to 20 percent. These rising expenses could influence future project pricing and development timelines.",
    "why": "Higher development costs can directly influence future project pricing and supply.",
-   "age_hours": 14.5,
+   "age_hours": 15.7,
    "topic": "Macro & geopolitics"
   },
   {
@@ -96,17 +115,17 @@
    "headline": "Dubai Luxury Property Slows in Third Quarter",
    "summary": "Dubai's high-end real estate sector saw a slowdown during the third quarter. Meanwhile, markets in Hong Kong and Sydney gained momentum.",
    "why": "It tracks global luxury real estate performance relative to Dubai.",
-   "age_hours": 21.2,
+   "age_hours": 22.4,
    "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
- "count_relevant": 6,
- "count_fetched": 313,
+ "count_relevant": 7,
+ "count_fetched": 292,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-04T07:36+04:00",
- "saved_at": "2026-12-04T07:36+04:00"
+ "as_of": "2026-12-04T08:48+04:00",
+ "saved_at": "2026-12-04T08:48+04:00"
 }
