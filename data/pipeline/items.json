@@ -3568,5 +3568,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"99c68937e44c": {
+"id": "99c68937e44c",
+"title": "Dubai plans transit and parking upgrades for GITEX 2026",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0JlblN1Mm5uYWtZR0NPVUNpb0ViRzVoZ1JNSS1yQWVBS21VSWRVbzgyTDRRRl96eEtqZDJtVjJ1YkR3azN3cnlEclNBT0hERzZQQVRFOE1Ha1IxY2lvaG9rZ0Q4anB0M3Q0OGN2NHFNTm5GTWc0SGZJRnBrUFREMkUxMk5fUmU5S3d5aklCQ3RnV2ZOYURjTFlBZGxpeFhRbnVQYVRwLWEwZWlJM0w0Sm8zUHpMNk1sSnAycExlMTRLRUFhRG8zcUViUnLSAcwBQVVfeXFMUG9CZW5TdTJubmFrWUdDT1VDaW9FYkc1aGdSTUktckFlQUttVUlkVW84Mkw0UUZfenhLamQybVYydWJEd2szd3J5RHJTQU9IREc2UEFURThNR2tSMWNpb2hva2dEOGpwdDN0NDhjdjRxTU5uRk1nNEhmSUZwa1BURDJFMTJOX1JlOUt3eWpJQkN0Z1dmTmFEY0xZQWRsaXhYUW51UGFUcC1hMGVpSTNMNEpvM1B6TDZNbEpwMnBMZTE0S0VBYURvM3FFYlJy?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-05T12:18+04:00",
+"first_seen": "2026-12-05",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

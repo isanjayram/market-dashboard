@@ -271,6 +271,24 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Protects investor profits from corporate tax liabilities."
+  },
+  "99c68937e44c": {
+   "relevant": true,
+   "headline": "Dubai plans transit and parking upgrades for GITEX 2026",
+   "summary": "Authorities reveal 16,000 new parking spaces alongside expanded Metro and shuttle services. These additions aim to streamline movement across both event locations.",
+   "why": "Transport improvements enhance accessibility and property appeal in surrounding areas.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Boosts accessibility and convenience around the venues."
+  },
+  "a71b4f085f8d": {
+   "relevant": true,
+   "headline": "Al Maktoum International Airport expansion targets 260 million passengers",
+   "summary": "Dubai's mega-airport project is designed to massively scale up annual passenger capacity. This expansion supports long-term economic growth and population influx.",
+   "why": "Massive aviation growth drives demand for housing and commercial property nearby.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Drives long-term real estate demand through massive capacity expansion."
   }
  }
 }

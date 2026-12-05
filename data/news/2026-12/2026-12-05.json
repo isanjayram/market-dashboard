@@ -113,5 +113,33 @@
 "impact_reason": "Protects investor profits from corporate tax liabilities.",
 "watch": false,
 "topic": "rent"
+},
+{
+"id": "99c68937e44c",
+"headline": "Dubai plans transit and parking upgrades for GITEX 2026",
+"summary": "Authorities reveal 16,000 new parking spaces alongside expanded Metro and shuttle services. These additions aim to streamline movement across both event locations.",
+"why": "Transport improvements enhance accessibility and property appeal in surrounding areas.",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0JlblN1Mm5uYWtZR0NPVUNpb0ViRzVoZ1JNSS1yQWVBS21VSWRVbzgyTDRRRl96eEtqZDJtVjJ1YkR3azN3cnlEclNBT0hERzZQQVRFOE1Ha1IxY2lvaG9rZ0Q4anB0M3Q0OGN2NHFNTm5GTWc0SGZJRnBrUFREMkUxMk5fUmU5S3d5aklCQ3RnV2ZOYURjTFlBZGxpeFhRbnVQYVRwLWEwZWlJM0w0Sm8zUHpMNk1sSnAycExlMTRLRUFhRG8zcUViUnLSAcwBQVVfeXFMUG9CZW5TdTJubmFrWUdDT1VDaW9FYkc1aGdSTUktckFlQUttVUlkVW84Mkw0UUZfenhLamQybVYydWJEd2szd3J5RHJTQU9IREc2UEFURThNR2tSMWNpb2hva2dEOGpwdDN0NDhjdjRxTU5uRk1nNEhmSUZwa1BURDJFMTJOX1JlOUt3eWpJQkN0Z1dmTmFEY0xZQWRsaXhYUW51UGFUcC1hMGVpSTNMNEpvM1B6TDZNbEpwMnBMZTE0S0VBYURvM3FFYlJy?oc=5",
+"published": "2026-12-05T12:18+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Boosts accessibility and convenience around the venues.",
+"watch": false,
+"topic": "metro"
+},
+{
+"id": "a71b4f085f8d",
+"headline": "Al Maktoum International Airport expansion targets 260 million passengers",
+"summary": "Dubai's mega-airport project is designed to massively scale up annual passenger capacity. This expansion supports long-term economic growth and population influx.",
+"why": "Massive aviation growth drives demand for housing and commercial property nearby.",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYW0tTlFITjVWbzk2Yk1tSEdNdFVsdEhBRzF5b0REbHN4dUpyckhjZlRfMS0zOUtSc2VxN1YxN2R3alFZNkxSWERFYkxRX3ZuN2p3RFVqbkR5TjZNakdhRmZvZFVVcGN0eHN6N2FBdU9DbWFmMmd0UF9vSDlweW1qRkR1SFBuNzRRd2hpSzBLREpoSFN3T0xqWkN0VUxtdWUxOFRRMnpRWFJDdG9xV2xlbW9DbFNTNTJnMFZPcnBKaWJqRjdCZXByc0s0MmpHakl5cWVwVGhYQXhLT2g2b0lN0gHfAUFVX3lxTE5hbS1OUUhONVZvOTZiTW1IR010VWx0SEFHMXlvRERsc3h1SnJySGNmVF8xLTM5S1JzZXE3VjE3ZHdqUVk2TFJYREViTFFfdm43andEVWpuRHlONk1qR2FGZm9kVVVwY3R4c3o3YUF1T0NtYWYyZ3RQX29IOXB5bWpGRHVIUG43NFF3aGlLMEtESmhIU3dPTGpaQ3RVTG11ZTE4VFEyelFYUkN0b3FXbGVtb0NsU1M1MmcwVk9ycEppYmpGN0JlcHJzSzQyakdqSXlxZXBUaFhBeEtPaDZvSU0?oc=5",
+"published": "2026-12-05T12:00+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Drives long-term real estate demand through massive capacity expansion.",
+"watch": false,
+"topic": "airport"
 }
 ]
