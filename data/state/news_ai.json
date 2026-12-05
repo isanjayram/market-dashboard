@@ -262,6 +262,15 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Individual private purchases do not impact industry trends."
+  },
+  "46ac2c625955": {
+   "relevant": true,
+   "headline": "Personal property ownership exempt from UAE corporate tax",
+   "summary": "Individual investors holding real estate personally avoid corporate taxation on rental yields and capital appreciation. This ensures personal property gains remain protected under current tax laws.",
+   "why": "It directly clarifies tax exemptions for individual real estate investors in the UAE.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Protects investor profits from corporate tax liabilities."
   }
  }
 }
