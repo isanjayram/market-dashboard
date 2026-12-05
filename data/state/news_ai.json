@@ -1,132 +1,4 @@
 {
- "2026-12-03": {
-  "7d209fb52e90": {
-   "relevant": true,
-   "headline": "UAE Property Deals Surpass Dh808 Billion",
-   "summary": "Real estate transactions exceeded Dh808 billion throughout four different emirates. This milestone highlights strong activity in the regional property sector.",
-   "why": "It reflects the immense financial scale and momentum of the regional property market.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates strong market size and liquidity."
-  },
-  "2d91ba3da768": {
-   "relevant": true,
-   "headline": "Dubai Real Estate Pivots Toward Long-Term Value",
-   "summary": "The local property sector is shifting its primary focus away from quick sales and toward sustainable value. Investors are increasingly looking at long-term returns.",
-   "why": "It indicates a maturing market that prioritizes steady investment value over speculative flipping.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Shifts buyer strategy toward sustainable investments."
-  },
-  "ccfcf00f84a0": {
-   "relevant": true,
-   "headline": "Emaar Seeks Builders for Dubai Square Mall",
-   "summary": "Construction bids have been opened by Emaar for the large Dubai Square Mall project. This move advances the development of major commercial infrastructure.",
-   "why": "New mega-projects enhance neighborhood appeal and commercial property values nearby.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Early stage construction tender with limited immediate market impact."
-  },
-  "0552cf064ff0": {
-   "relevant": false,
-   "headline": "World Realty Congress 2026 Set for Dubai",
-   "summary": "The upcoming congress will examine future trends within the real estate sector.",
-   "why": "Industry conferences and corporate events do not directly change property prices or rules.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Conference announcement carries no direct market action."
-  },
-  "540b2d0f76c3": {
-   "relevant": true,
-   "headline": "Dubai Rents and Prices Drop as Supply Rises",
-   "summary": "Both home prices and rental rates have experienced declines across Dubai. An additional 34,000 residential units are anticipated to enter the market.",
-   "why": "Increased housing supply directly impacts pricing power for landlords and buyers.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Signals cooling prices and shifting supply dynamics."
-  },
-  "952c221130b5": {
-   "relevant": true,
-   "headline": "Royal Financial Group Expands European Refinancing Practice",
-   "summary": "A Dubai-based financier is broadening its European operations to address refinancing gaps. The move targets mid-market real estate and financial sectors.",
-   "why": "Expansion of local firms into broader financing helps liquidity and market stability.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Mainly concerns European expansion rather than local property."
-  },
-  "fa2d643be0e9": {
-   "relevant": false,
-   "headline": "Binghatti Chairman Praises Nigerian Firm",
-   "summary": "The chairman commended a Nigerian company during an event held in Dubai.",
-   "why": "Courtesy remarks and corporate shout-outs contain no real estate market news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Purely ceremonial event with zero property impact."
-  },
-  "24966ba1de0b": {
-   "relevant": false,
-   "headline": "Navigating Property Lease Amendments With Lawyers",
-   "summary": "Legal professionals provide guidance on adjusting property leases in Dubai.",
-   "why": "General legal advice articles do not constitute new market data or regulatory updates.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Standard legal guidance piece without news value."
-  },
-  "642d4515fb34": {
-   "relevant": true,
-   "headline": "Dubai developers pivot to commercial spaces amid cooling housing",
-   "summary": "Real estate builders in Dubai are shifting focus toward office construction as the residential sector experiences a slowdown.",
-   "why": "It shows a major shift in developer strategy toward commercial real estate.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Shifts developer focus from residential to commercial projects."
-  },
-  "fe05988cc85d": {
-   "relevant": true,
-   "headline": "Choosing fixed versus variable mortgages in Dubai",
-   "summary": "Buyers are advised on the key differences between fixed and variable home loan options ahead of upcoming changes.",
-   "why": "It helps buyers make informed financing choices.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Provides guidance on mortgage choices without changing rates."
-  },
-  "82a540528ed3": {
-   "relevant": true,
-   "headline": "Dubai tenants can pay annual rent monthly via credit cards",
-   "summary": "Renters in Dubai now have the option to break down their yearly rental payments into monthly credit card instalments.",
-   "why": "It significantly improves tenant cash flow and affordability.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Eases cash flow and payment burdens for tenants."
-  },
-  "18da1429b7bd": {
-   "relevant": false,
-   "headline": "Dubai metro schedules and airport travel tips for Eid",
-   "summary": "RTA issued travel guidance and metro schedules for airport passengers during Eid Al Etihad.",
-   "why": "This is general public transit news rather than real estate market news.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "No direct effect on property markets."
-  },
-  "bbb63ac1c17c": {
-   "relevant": true,
-   "headline": "Samana Collecta hires Keller Foundations for Maserati Island project",
-   "summary": "Keller Foundations Contracting will handle soil and ground engineering for the Maserati Island development in Dubai.",
-   "why": "It highlights construction progress on a new branded real estate project in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Signals active progress on a prominent Dubai development."
-  },
-  "e823d30c9657": {
-   "relevant": true,
-   "headline": "Taraf launches Fay Gardens villas construction in Masdar City",
-   "summary": "Taraf has officially begun construction on its new Fay Gardens villa project located within Masdar City in Abu Dhabi. The development expands the residential options available in this sustainable urban community.",
-   "why": "It reports on a new residential project construction start in the UAE.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Adds new residential supply to the market."
-  }
- },
  "2026-12-04": {
   "32668d59704f": {
    "relevant": true,
@@ -244,6 +116,152 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Changes local rental market dynamics."
+  }
+ },
+ "2026-12-05": {
+  "1a83eb24453c": {
+   "relevant": true,
+   "headline": "Personal real estate ownership exempt from UAE corporate tax",
+   "summary": "Individuals owning property personally will not face corporate tax on rental or sale profits. This policy protects individual property investors from new corporate tax burdens.",
+   "why": "It clarifies tax exemptions for individual property owners.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Protects individual investor returns from corporate taxation."
+  },
+  "ca42b6549e6c": {
+   "relevant": false,
+   "headline": "Personal finance interview with Dubai interior design founder",
+   "summary": "An interior design founder shares her personal views on money management and past family losses. She expresses skepticism about property safety following wartime land loss in Iraq.",
+   "why": "This is a personal lifestyle and opinion profile lacking concrete property news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Personal interview without actionable market news."
+  },
+  "6f10977b8b23": {
+   "relevant": false,
+   "headline": "Transport plans announced for GITEX 2026 across two venues",
+   "summary": "Dubai outlines transport and parking arrangements for GITEX 2026, utilizing two venues with thousands of parking spaces and metro links.",
+   "why": "This is a temporary event logistics update rather than permanent real estate infrastructure.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary event logistics do not affect property values."
+  },
+  "c75da2367e90": {
+   "relevant": true,
+   "headline": "Al Maktoum International Airport expansion targets 260 million passengers",
+   "summary": "Dubai's Al Maktoum International Airport will eventually handle 260 million passengers annually following its massive expansion. The initial phase will bring capacity up to 150 million passengers.",
+   "why": "Major airport expansions boost surrounding real estate demand and long-term values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Mega airport expansion drives nearby residential and commercial demand."
+  },
+  "d3a62c0b4f75": {
+   "relevant": true,
+   "headline": "Dubai November transactions hit $14.8bn with surging mortgages",
+   "summary": "Dubai property transactions reached $14.8 billion in November, accompanied by a 19 percent increase in mortgage values. This highlights sustained financial activity and buyer confidence in the market.",
+   "why": "It reports strong monthly transaction volumes and financing growth.",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Demonstrates robust market liquidity and strong buyer demand."
+  },
+  "a794d1d5d939": {
+   "relevant": true,
+   "headline": "US Federal Reserve expected to raise interest rates",
+   "summary": "The US central bank is anticipated to implement a rate hike despite recent job market softening. Investors are evaluating how further tightening might influence monetary policy.",
+   "why": "Global interest rate changes directly influence UAE mortgage costs due to the currency peg.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Higher US rates typically increase local borrowing costs."
+  },
+  "6f84d4939de3": {
+   "relevant": false,
+   "headline": "Official's relative purchases international property during wartime",
+   "summary": "Reports note foreign property acquisitions made by a public official's family member in the US and Dubai.",
+   "why": "This is an investigative political news piece rather than general market data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Individual political report with no market-wide impact."
+  },
+  "7e61a721dc19": {
+   "relevant": true,
+   "headline": "Dubai property sector stabilizes while attracting Indian investors",
+   "summary": "The Dubai real estate market is stabilizing and maintaining steady appeal among buyers from India. Demand remains resilient across key residential segments.",
+   "why": "It tracks ongoing buyer demand trends from a major international source market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General trend commentary without new market data."
+  },
+  "35444704f2a0": {
+   "relevant": false,
+   "headline": "RTA Announces Al Mamzar Traffic Changes for Triathlon",
+   "summary": "Dubai's RTA has scheduled temporary traffic modifications in Al Mamzar for the upcoming Women's Triathlon World Cup. Motorists should expect brief disruptions on December 6, 2026.",
+   "why": "This is a temporary sporting event traffic advisory rather than real estate news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary traffic restrictions do not affect property markets."
+  },
+  "7ce7c2f18680": {
+   "relevant": false,
+   "headline": "Advice on Buying Dubai Real Estate Amid Regional Tensions",
+   "summary": "An industry expert addresses buyer hesitation regarding whether to purchase Dubai property now or wait out geopolitical uncertainties. The piece weighs potential price drops against missing current market opportunities.",
+   "why": "This is an agent opinion and advice piece with no hard news.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Opinion piece offering no new market data or regulations."
+  },
+  "200d874d9a42": {
+   "relevant": false,
+   "headline": "UAE Central Bank and World Bank Discuss Financial Nexus",
+   "summary": "The CBUAE and the World Bank Group are exploring a partnership to establish a Global Financial Health Nexus in Abu Dhabi. Discussions focus on enhancing consumer protection and financial initiatives.",
+   "why": "This concerns general banking cooperation rather than direct property or mortgage rules.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Institutional financial talks have no immediate impact on mortgages."
+  },
+  "4e9dea999bb6": {
+   "relevant": false,
+   "headline": "Dubai Police Impound Vehicle After Reckless Stunt",
+   "summary": "Dubai Police confiscated a vehicle and took legal action against a driver performing noisy stunts in a residential neighborhood. Footage of the burnout was shared on social media.",
+   "why": "This is a local police enforcement story unrelated to real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Traffic law enforcement does not affect property values or demand."
+  },
+  "f33cd8a661d9": {
+   "relevant": true,
+   "headline": "Dubai Holding Acquires Full Ownership of Tabreed Parks",
+   "summary": "Dubai Holding has secured complete ownership of Tabreed Parks through a $39 million transaction. The deal consolidates the entity's asset portfolio.",
+   "why": "It involves a major Dubai master developer executing a financial acquisition.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Corporate buyout has no direct effect on residential buyers."
+  },
+  "2f40c680f4c3": {
+   "relevant": false,
+   "headline": "Marriott Appoints New Multi-Property Marketing Director in Dubai",
+   "summary": "Marriott International has named Sonia Parmar as its Multi-Property Director of Marketing in Dubai.",
+   "why": "This is a corporate hospitality personnel appointment.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Personnel changes do not impact real estate market fundamentals."
+  },
+  "0e9b94b28222": {
+   "relevant": false,
+   "headline": "Emirae.Pro Expands Business Setup and Real Estate Hub",
+   "summary": "Emirae.Pro has broadened its corporate services to cover business setup, real estate, and gold investments across all seven emirates.",
+   "why": "This is a company promotional announcement rather than a market news item.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Corporate expansion announcements do not change broader market conditions."
+  },
+  "73f80085738d": {
+   "relevant": false,
+   "headline": "Judge's Husband Purchases Overseas Luxury Real Estate",
+   "summary": "Investigative reports reveal that the husband of a judge acquired luxury property assets in the United States and Dubai.",
+   "why": "This is an investigative lifestyle and political piece.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Individual private purchases do not impact industry trends."
   }
  }
 }

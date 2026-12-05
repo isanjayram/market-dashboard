@@ -3546,5 +3546,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"c75da2367e90": {
+"id": "c75da2367e90",
+"title": "Al Maktoum International Airport expansion targets 260 million passengers",
+"link": "https://gulfnews.com/business/aviation/dubais-al-maktoum-international-airport-to-handle-260-million-passengers-annually-1.500772091",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-05T12:00+04:00",
+"first_seen": "2026-12-05",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
