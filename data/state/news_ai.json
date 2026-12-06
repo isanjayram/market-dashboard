@@ -316,6 +316,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": ""
+  },
+  "c4222f85f53f": {
+   "relevant": true,
+   "headline": "Etihad Rail sets Abu Dhabi-Liwa train schedule for 2027 festival",
+   "summary": "Etihad Rail will operate passenger services to Liwa for the upcoming international festival. The schedule supports transport access for the 2027 event.",
+   "why": "Transport links can improve regional accessibility and real estate appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves regional connectivity and accessibility."
+  },
+  "b94a73fb3801": {
+   "relevant": true,
+   "headline": "RTA reveals 13 AI transport initiatives at GITEX GLOBAL 2026",
+   "summary": "Dubai's RTA introduced thirteen artificial intelligence projects to upgrade the emirate's transport network. These measures aim to streamline mobility and urban transit efficiency.",
+   "why": "Smart city upgrades directly influence urban living standards and property attractiveness.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Enhances long-term smart city mobility."
+  },
+  "ec5136061f2a": {
+   "relevant": false,
+   "headline": "British developer Ryan Cornelius released from Dubai prison after 18 years",
+   "summary": "Ryan Cornelius has been freed and returned to the UK following diplomatic efforts. He spent nearly two decades imprisoned in Dubai.",
+   "why": "This is a personal legal case and diplomatic release rather than property market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Personal legal case with no market impact."
   }
  }
 }
