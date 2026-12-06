@@ -19,7 +19,7 @@
    "headline": "Dubai Introduces Monthly Rent Payment System",
    "summary": "Tenants in Dubai can now utilize a new system for paying rent on a monthly basis. Details cover eligibility requirements and associated transaction fees.",
    "why": "It directly alters rental payment structures and tenant affordability in Dubai.",
-   "age_hours": 8.1,
+   "age_hours": 8.5,
    "topic": "rent"
   },
   {
@@ -38,7 +38,7 @@
    "headline": "Dubai property sales hit AED 31.66 billion in November",
    "summary": "Dubai registered AED 31.66 billion in real estate transactions during November. Average home sale values also experienced an increase.",
    "why": "Strong transaction volumes and rising prices directly indicate robust market sentiment and demand.",
-   "age_hours": 17.6,
+   "age_hours": 17.9,
    "topic": "Supply & market reports"
   },
   {
@@ -57,7 +57,7 @@
    "headline": "UAE Golden Visa 2026 application guide released",
    "summary": "A simplified guide has been published for first-time applicants seeking the UAE Golden Visa in 2026. The residency program continues to attract international property investors.",
    "why": "Residency rules directly influence foreign investor demand and long-term real estate commitments.",
-   "age_hours": 18.3,
+   "age_hours": 18.7,
    "topic": "golden visa"
   },
   {
@@ -76,7 +76,7 @@
    "headline": "Etihad Rail launches Liwa festival train services",
    "summary": "Etihad Rail introduces eight daily trips connecting Abu Dhabi and Liwa for the festival. Discounts on local shuttle buses are also available until January 3.",
    "why": "New transport links improve regional connectivity and accessibility for Abu Dhabi residents and visitors.",
-   "age_hours": 4.2,
+   "age_hours": 4.5,
    "topic": "etihad rail"
   },
   {
@@ -95,7 +95,7 @@
    "headline": "Etihad Rail schedules daily Abu Dhabi to Liwa trains",
    "summary": "Eight daily train trips will run between Abu Dhabi and Liwa for the festival until January 3.",
    "why": "Improved railway connectivity supports regional mobility and tourism in Abu Dhabi.",
-   "age_hours": 5.4,
+   "age_hours": 5.7,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -115,7 +115,7 @@
    "headline": "Etihad Rail sets Abu Dhabi-Liwa train schedule for 2027 festival",
    "summary": "Etihad Rail will operate passenger services to Liwa for the upcoming international festival. The schedule supports transport access for the 2027 event.",
    "why": "Transport links can improve regional accessibility and real estate appeal.",
-   "age_hours": 5.4,
+   "age_hours": 5.8,
    "topic": "abu dhabi"
   },
   {
@@ -134,7 +134,7 @@
    "headline": "Dubai Shared Housing Law Details Individual Room Rentals",
    "summary": "Property owners are questioning the regulations surrounding renting out individual rooms in Dubai apartments. The shared housing law outlines the legal framework for this practice.",
    "why": "It clarifies room-by-room rental rules for apartment owners.",
-   "age_hours": 8.4,
+   "age_hours": 8.8,
    "topic": "rent"
   },
   {
@@ -153,7 +153,7 @@
    "headline": "Dubai records $8.6 billion in November property sales",
    "summary": "Dubai property transactions reached $8.6 billion over the course of November. This reflects continued financial momentum in the local real estate sector.",
    "why": "Sales volume data provides essential insights into ongoing investor confidence and market health.",
-   "age_hours": 20.5,
+   "age_hours": 20.9,
    "topic": "Supply & market reports"
   },
   {
@@ -172,17 +172,17 @@
    "headline": "RTA reveals 13 AI transport initiatives at GITEX GLOBAL 2026",
    "summary": "Dubai's RTA introduced thirteen artificial intelligence projects to upgrade the emirate's transport network. These measures aim to streamline mobility and urban transit efficiency.",
    "why": "Smart city upgrades directly influence urban living standards and property attractiveness.",
-   "age_hours": 6.6,
+   "age_hours": 6.9,
    "topic": "Infrastructure"
   }
  ],
  "window_hours": 24,
  "count_relevant": 12,
- "count_fetched": 320,
+ "count_fetched": 317,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-06T17:37+04:00",
- "saved_at": "2026-12-06T17:37+04:00"
+ "as_of": "2026-12-06T17:59+04:00",
+ "saved_at": "2026-12-06T17:59+04:00"
 }

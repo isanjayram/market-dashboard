@@ -352,6 +352,15 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Personal profile with no broader market impact."
+  },
+  "0650e5329873": {
+   "relevant": false,
+   "headline": "Karim Benzema invests in Dubai real estate",
+   "summary": "Football star Karim Benzema has put €20 million into Dubai residential apartments.",
+   "why": "Celebrity property investments do not constitute market-moving news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Celebrity purchase has minimal market impact"
   }
  }
 }
