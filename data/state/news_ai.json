@@ -1,123 +1,4 @@
 {
- "2026-12-04": {
-  "32668d59704f": {
-   "relevant": true,
-   "headline": "RBI Issues New Transparency Rules for Foreign Exchange Transactions",
-   "summary": "Authorized dealer banks must provide clearer disclosures for cross-border transactions and foreign investments under FEMA guidelines. This impacts how non-resident funds flow into overseas property markets.",
-   "why": "New cross-border transaction rules affect NRI fund transfers for property investments.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes cross-border payment compliance and transparency."
-  },
-  "b735f645f7d0": {
-   "relevant": true,
-   "headline": "UAE Central Bank Confirms Continued Operations for United Bank",
-   "summary": "All local branches of Pakistan's United Bank Limited will stay open despite recent US dollar transaction restrictions. The Central Bank assured clients that normal banking services remain uninterrupted.",
-   "why": "Ensures banking continuity for clients affected by US dollar transaction restrictions.",
-   "category": "Rates & mortgages",
-   "impact": "Medium",
-   "impact_reason": "Maintains banking stability for affected institution branches."
-  },
-  "8d7cb5185a09": {
-   "relevant": false,
-   "headline": "Kyiv Judge's Family Acquires Foreign Real Estate",
-   "summary": "Reports indicate significant international property purchases in the US and UAE by a Ukrainian official's spouse.",
-   "why": "This is an investigative report about a specific foreign official, not market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Individual legal news with no broader market impact."
-  },
-  "5e81b340e990": {
-   "relevant": true,
-   "headline": "JLL Warns MENA Developers of Higher Operating Costs",
-   "summary": "Regional real estate developers face potential cost increases of up to 20 percent. These rising expenses could influence future project pricing and development timelines.",
-   "why": "Higher development costs can directly influence future project pricing and supply.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Increases development costs affecting future project supply."
-  },
-  "54221b2c56aa": {
-   "relevant": false,
-   "headline": "Foreign Real Estate Purchases Highlighted in Investigation",
-   "summary": "Investigations detail property acquisitions in overseas markets by a Ukrainian judge's family.",
-   "why": "This is a corruption or lifestyle piece with no relevance to general property trends.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Personal investigative story with no market influence."
-  },
-  "cd220865e07c": {
-   "relevant": false,
-   "headline": "Top Dubai Property Management Companies Listed",
-   "summary": "A published ranking highlights leading property management firms operating within Dubai.",
-   "why": "This is a promotional listicle providing no new macroeconomic or regulatory updates.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Promotional directory content with no news value."
-  },
-  "735389c55ed6": {
-   "relevant": false,
-   "headline": "Legal Guide on Property Snagging in Dubai",
-   "summary": "An informational piece discusses handling defect claims and property snagging with legal assistance.",
-   "why": "This is general legal advice rather than breaking real estate news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Standard legal guidance piece without news value."
-  },
-  "68a1a37d722a": {
-   "relevant": false,
-   "headline": "Aldar Launches New Out-of-Home Campaign",
-   "summary": "Aldar introduces an outdoor advertising campaign to promote its Saadiyat development.",
-   "why": "This is an advertising campaign rather than substantive developer news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Marketing advertisement with no direct market impact."
-  },
-  "c74b74efeb04": {
-   "relevant": true,
-   "headline": "Dubai Luxury Property Slows in Third Quarter",
-   "summary": "Dubai's high-end real estate sector saw a slowdown during the third quarter. Meanwhile, markets in Hong Kong and Sydney gained momentum.",
-   "why": "It tracks global luxury real estate performance relative to Dubai.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "It merely reports past international market performance trends."
-  },
-  "1c264628ecd1": {
-   "relevant": true,
-   "headline": "FEMA Guidelines for Resident Indians Purchasing Overseas Real Estate",
-   "summary": "An overview of the regulations governing how resident Indians can acquire immovable property abroad. It outlines the legal boundaries and compliance requirements under FEMA.",
-   "why": "This is important for Dubai agents targeting Non-Resident Indians and resident investors regarding overseas property purchase rules.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Clarifies cross-border investment rules for Indian buyers."
-  },
-  "b0f25b4896ca": {
-   "relevant": true,
-   "headline": "Email Tenancy Renewals in Dubai Hold Legal Weight",
-   "summary": "Dubai tenancy contracts renewed through written email acceptance remain legally binding despite lacking a physical signature. A tenant seeking early termination must still abide by the original agreed penalty terms.",
-   "why": "It affects rental dispute management and clarifies digital lease validity for landlords and tenants.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Confirms digital tenancy contract validity in Dubai."
-  },
-  "7842283d1795": {
-   "relevant": false,
-   "headline": "Houthi Strike Claimed on Saudi Military Camp",
-   "summary": "Regional conflict involving a Houthi missile claim near the Yemeni border.",
-   "why": "This news is about regional military conflict and has no direct impact on Dubai real estate.",
-   "category": "Macro & geopolitics",
-   "impact": "High",
-   "impact_reason": "Regional conflict affects geopolitical stability."
-  },
-  "46b31fc736ea": {
-   "relevant": true,
-   "headline": "Dubai Introduces Smart Rental Index Regulations",
-   "summary": "Dubai launches a new Smart Rental Index outlining updated regulations for tenants and landlords.",
-   "why": "Rental regulations directly affect property yields and tenant costs in Dubai.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Changes local rental market dynamics."
-  }
- },
  "2026-12-05": {
   "1a83eb24453c": {
    "relevant": true,
@@ -289,6 +170,116 @@
    "category": "Infrastructure",
    "impact": "Medium",
    "impact_reason": "Drives long-term real estate demand through massive capacity expansion."
+  }
+ },
+ "2026-12-06": {
+  "c87844ab310d": {
+   "relevant": true,
+   "headline": "Etihad Rail sets Abu Dhabi to Liwa train schedule for 2027",
+   "summary": "Etihad Rail will operate eight daily trips for the Liwa International Festival starting December 2027. This dedicated passenger service offers families and visitors convenient travel options.",
+   "why": "Transport expansions improve regional connectivity and accessibility, indirectly supporting property attractiveness.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves regional transport connectivity and festival access."
+  },
+  "4553eb57a328": {
+   "relevant": false,
+   "headline": "Dubai GITEX 2026: Full guide to Metro and venues",
+   "summary": "A guide covering transport and parking for GITEX 2026 in Dubai.",
+   "why": "This is an event guide rather than real estate or economic news.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Event logistics do not impact property markets."
+  },
+  "cfdbaa332e88": {
+   "relevant": true,
+   "headline": "Dubai property sales hit AED 31.66 billion in November",
+   "summary": "Dubai registered AED 31.66 billion in real estate transactions during November. Average home sale values also experienced an increase.",
+   "why": "Strong transaction volumes and rising prices directly indicate robust market sentiment and demand.",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Demonstrates strong market growth and rising property values."
+  },
+  "8828246c3570": {
+   "relevant": true,
+   "headline": "Etihad Rail introduces Abu Dhabi shuttle stops with discounts",
+   "summary": "Etihad Rail has launched two new shuttle bus stops in Abu Dhabi alongside a 50 percent promotional discount. These additions aim to enhance passenger transit connectivity.",
+   "why": "Transport network improvements boost regional accessibility and long-term development appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances public transit options and regional connectivity."
+  },
+  "c07d2cde73f3": {
+   "relevant": true,
+   "headline": "UAE Golden Visa 2026 application guide released",
+   "summary": "A simplified guide has been published for first-time applicants seeking the UAE Golden Visa in 2026. The residency program continues to attract international property investors.",
+   "why": "Residency rules directly influence foreign investor demand and long-term real estate commitments.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Influences foreign investor residency and property demand."
+  },
+  "c7601fc5b305": {
+   "relevant": true,
+   "headline": "Dubai records $8.6 billion in November property sales",
+   "summary": "Dubai property transactions reached $8.6 billion over the course of November. This reflects continued financial momentum in the local real estate sector.",
+   "why": "Sales volume data provides essential insights into ongoing investor confidence and market health.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights strong monthly real estate transaction volume."
+  },
+  "548a20633309": {
+   "relevant": false,
+   "headline": "Dubai RTA to showcase AI vehicle registration tool at Gitex",
+   "summary": "The RTA will present a new AI tool for fine payments and vehicle registration renewals.",
+   "why": "Government administrative tech updates do not affect property markets or investment.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Administrative service update with no property impact."
+  },
+  "36aa06e67bb8": {
+   "relevant": false,
+   "headline": "Dubai RTA unveils 13 AI initiatives for GITEX 2026",
+   "summary": "RTA is showcasing 13 artificial intelligence projects to enhance traffic management and mobility in Dubai.",
+   "why": "General municipal technology exhibitions do not directly impact real estate values or transactions.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Technology showcase without direct real estate relevance."
+  },
+  "1b121f3acc7f": {
+   "relevant": true,
+   "headline": "Dubai Introduces Monthly Rent Payment System",
+   "summary": "Tenants in Dubai can now utilize a new system for paying rent on a monthly basis. Details cover eligibility requirements and associated transaction fees.",
+   "why": "It directly alters rental payment structures and tenant affordability in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant payment methods and affordability."
+  },
+  "901b4e0f62eb": {
+   "relevant": true,
+   "headline": "Dubai Shared Housing Law Details Individual Room Rentals",
+   "summary": "Property owners are questioning the regulations surrounding renting out individual rooms in Dubai apartments. The shared housing law outlines the legal framework for this practice.",
+   "why": "It clarifies room-by-room rental rules for apartment owners.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Affects landlord leasing strategies and rental yields."
+  },
+  "59f3fb7ac63f": {
+   "relevant": true,
+   "headline": "US Federal Reserve Anticipates Interest Rate Hikes",
+   "summary": "Policymakers at the US central bank prepare to resume rate increases following a spike in October inflation. Markets are bracing for the upcoming FOMC meeting outcomes.",
+   "why": "Global interest rate changes heavily influence local mortgage costs and pegged currency borrowing.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Drives up mortgage rates and financing costs."
+  },
+  "66a532853546": {
+   "relevant": false,
+   "headline": "Karim Benzema Invests in Dubai Real Estate Project",
+   "summary": "Football star Karim Benzema reportedly puts €20m into the Mercedes-Benz Binghatti City development in Dubai.",
+   "why": "This is a celebrity lifestyle and investment piece lacking broader market policy or regulatory news.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Celebrity investment has negligible broader market impact."
   }
  }
 }
