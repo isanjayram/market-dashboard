@@ -19,30 +19,9 @@
    "headline": "Dubai Introduces Monthly Rent Payment System",
    "summary": "Tenants in Dubai can now utilize a new system for paying rent on a monthly basis. Details cover eligibility requirements and associated transaction fees.",
    "why": "It directly alters rental payment structures and tenant affordability in Dubai.",
-   "age_hours": 3.3,
+   "age_hours": 5.4,
    "topic": "rent",
    "more": 1
-  },
-  {
-   "id": "59f3fb7ac63f",
-   "title": "US Federal Reserve expected to raise rates as inflation bites",
-   "link": "https://gulfnews.com/business/economy/us-federal-reserve-expected-to-raise-rates-as-inflation-bites-2-1.500772836",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-06T08:43+04:00",
-   "tags": [
-    "economy"
-   ],
-   "teaser": "US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank's Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a rate decision to be announced at 2:00pm (1900 GMT) the following day. In October, the Fed chos",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Drives up mortgage rates and financing costs.",
-   "watch": false,
-   "headline": "US Federal Reserve Anticipates Interest Rate Hikes",
-   "summary": "Policymakers at the US central bank prepare to resume rate increases following a spike in October inflation. Markets are bracing for the upcoming FOMC meeting outcomes.",
-   "why": "Global interest rate changes heavily influence local mortgage costs and pegged currency borrowing.",
-   "age_hours": 4.1,
-   "topic": "federal reserve"
   },
   {
    "id": "cfdbaa332e88",
@@ -60,7 +39,7 @@
    "headline": "Dubai property sales hit AED 31.66 billion in November",
    "summary": "Dubai registered AED 31.66 billion in real estate transactions during November. Average home sale values also experienced an increase.",
    "why": "Strong transaction volumes and rising prices directly indicate robust market sentiment and demand.",
-   "age_hours": 12.8,
+   "age_hours": 14.9,
    "topic": "Supply & market reports"
   },
   {
@@ -79,7 +58,7 @@
    "headline": "UAE Golden Visa 2026 application guide released",
    "summary": "A simplified guide has been published for first-time applicants seeking the UAE Golden Visa in 2026. The residency program continues to attract international property investors.",
    "why": "Residency rules directly influence foreign investor demand and long-term real estate commitments.",
-   "age_hours": 13.5,
+   "age_hours": 15.6,
    "topic": "golden visa"
   },
   {
@@ -98,8 +77,47 @@
    "headline": "Personal property ownership exempt from UAE corporate tax",
    "summary": "Individual investors holding real estate personally avoid corporate taxation on rental yields and capital appreciation. This ensures personal property gains remain protected under current tax laws.",
    "why": "It directly clarifies tax exemptions for individual real estate investors in the UAE.",
-   "age_hours": 21.2,
+   "age_hours": 23.3,
    "topic": "rent"
+  },
+  {
+   "id": "8ce98fe41256",
+   "title": "Etihad Rail announces eight trains to Liwa festival from December 10",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/06/etihad-rail-announces-eight-special-trains-to-liwa-from-december-10/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-12-06T13:28+04:00",
+   "tags": [],
+   "teaser": "Etihad Rail has announced eight train services to the Liwa International Festival 2027 . The company is also offering a 50 per cent discount on shuttle bus journeys in Abu Dhabi until January 3. The train schedule will begin on December 10 with four outbound and four return trips daily between Abu Dhabi, Madinat Zayed and Liwa throughout the festival. The popular Liwa International Festival 2027 r",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances regional transport connectivity and accessibility.",
+   "watch": false,
+   "headline": "Etihad Rail launches Liwa festival train services",
+   "summary": "Etihad Rail introduces eight daily trips connecting Abu Dhabi and Liwa for the festival. Discounts on local shuttle buses are also available until January 3.",
+   "why": "New transport links improve regional connectivity and accessibility for Abu Dhabi residents and visitors.",
+   "age_hours": 1.5,
+   "topic": "etihad rail"
+  },
+  {
+   "id": "8db544000922",
+   "title": "Etihad Rail to run 8 daily Abu Dhabi\u2013Liwa train trips for festival until Jan 3",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3I1RGJ2c0hhSXhSWU5MTTRKTnhQRnhIalMzSk4wYkJsWDNJMlBDMFJSd0ZLN3hQakJaSWZFZ2lPZlJuSHJieGh1SjRnWmtkVW12ajRlSmg1ZUtqUkI0VFgxbXdpalgzclAtd1RGdmItZUljdzRvang5S0xNWXA1cHotekFiS3RRVW5aNUFIeGNRUVNrcmtsZ3l5bU5FODAwWlNCdWIwZ9IBpwFBVV95cUxPX3I1RGJ2c0hhSXhSWU5MTTRKTnhQRnhIalMzSk4wYkJsWDNJMlBDMFJSd0ZLN3hQakJaSWZFZ2lPZlJuSHJieGh1SjRnWmtkVW12ajRlSmg1ZUtqUkI0VFgxbXdpalgzclAtd1RGdmItZUljdzRvang5S0xNWXA1cHotekFiS3RRVW5aNUFIeGNRUVNrcmtsZ3l5bU5FODAwWlNCdWIwZw?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-06T12:15+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Boosts regional connectivity and public transit options.",
+   "watch": false,
+   "headline": "Etihad Rail schedules daily Abu Dhabi to Liwa trains",
+   "summary": "Eight daily train trips will run between Abu Dhabi and Liwa for the festival until January 3.",
+   "why": "Improved railway connectivity supports regional mobility and tourism in Abu Dhabi.",
+   "age_hours": 2.7,
+   "topic": "abu dhabi",
+   "more": 1
   },
   {
    "id": "c87844ab310d",
@@ -119,29 +137,13 @@
    "impact": "Medium",
    "impact_reason": "Improves regional transport connectivity and festival access.",
    "watch": false,
+   "also": [
+    "Gulf News"
+   ],
    "headline": "Etihad Rail sets Abu Dhabi to Liwa train schedule for 2027",
    "summary": "Etihad Rail will operate eight daily trips for the Liwa International Festival starting December 2027. This dedicated passenger service offers families and visitors convenient travel options.",
    "why": "Transport expansions improve regional connectivity and accessibility, indirectly supporting property attractiveness.",
-   "age_hours": 0.6,
-   "topic": "abu dhabi"
-  },
-  {
-   "id": "8828246c3570",
-   "title": "Etihad Rail adds two new shuttle bus stops in Abu Dhabi, offers 50% discount",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzYtNWY1TE5MN1U1NGIxUkk1aUszMjNBYkVmM1NKTXpqQUNZczJ5MTFWLWFvbFdubWh2TnNuZEQ5N3JxV3d5bzdoWGdpTlpBV29hY0RtendtVDlMVmlPdWRTNm5pSG1ET1VqSFhZLU1KYlRuYlBHWnRvaldxMzhmYW9VbGp6Nnh3NFlKbGxLeVY5ZTFxTUI3NlJCRlBucG1aOUFlXzl5VFhaTTJDV2pGQldtdDg2REc2WExsNUt6bGstWUJiV0FpcFRGOEpmZWtP0gHQAUFVX3lxTFBPNi01ZjVMTkw3VTU0YjFSSTVpSzMyM0FiRWYzU0pNempBQ1lzMnkxMVYtYW9sV25taHZOc25kRDk3cnFXd3lvN2hYZ2lOWkFXb2FjRG16d21UOUxWaU91ZFM2bmlIbURPVWpIWFktTUpiVG5iUEdadG9qV3EzOGZhb1Vsano2eHc0WUpsbEt5VjllMXFNQjc2UkJGUG5wbVo5QWVfOXlUWFpNMkNXakZCV210ODZERzZYTGw1S3psay1ZQmJXQWlwVEY4SmZla08?oc=5",
-   "source": "Gulf News",
-   "kind": "search",
-   "published": "2026-12-05T22:24+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances public transit options and regional connectivity.",
-   "watch": false,
-   "headline": "Etihad Rail introduces Abu Dhabi shuttle stops with discounts",
-   "summary": "Etihad Rail has launched two new shuttle bus stops in Abu Dhabi alongside a 50 percent promotional discount. These additions aim to enhance passenger transit connectivity.",
-   "why": "Transport network improvements boost regional accessibility and long-term development appeal.",
-   "age_hours": 14.4,
+   "age_hours": 2.7,
    "topic": "abu dhabi"
   },
   {
@@ -160,17 +162,17 @@
    "headline": "Dubai records $8.6 billion in November property sales",
    "summary": "Dubai property transactions reached $8.6 billion over the course of November. This reflects continued financial momentum in the local real estate sector.",
    "why": "Sales volume data provides essential insights into ongoing investor confidence and market health.",
-   "age_hours": 15.8,
+   "age_hours": 17.8,
    "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
- "count_relevant": 11,
- "count_fetched": 320,
+ "count_relevant": 12,
+ "count_fetched": 327,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-06T12:50+04:00",
- "saved_at": "2026-12-06T12:51+04:00"
+ "as_of": "2026-12-06T14:55+04:00",
+ "saved_at": "2026-12-06T14:55+04:00"
 }

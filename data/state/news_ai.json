@@ -280,6 +280,42 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Celebrity investment has negligible broader market impact."
+  },
+  "8ce98fe41256": {
+   "relevant": true,
+   "headline": "Etihad Rail launches Liwa festival train services",
+   "summary": "Etihad Rail introduces eight daily trips connecting Abu Dhabi and Liwa for the festival. Discounts on local shuttle buses are also available until January 3.",
+   "why": "New transport links improve regional connectivity and accessibility for Abu Dhabi residents and visitors.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances regional transport connectivity and accessibility."
+  },
+  "8db544000922": {
+   "relevant": true,
+   "headline": "Etihad Rail schedules daily Abu Dhabi to Liwa trains",
+   "summary": "Eight daily train trips will run between Abu Dhabi and Liwa for the festival until January 3.",
+   "why": "Improved railway connectivity supports regional mobility and tourism in Abu Dhabi.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Boosts regional connectivity and public transit options."
+  },
+  "9c969d7cd13b": {
+   "relevant": false,
+   "headline": "Formula One extends Abu Dhabi contract",
+   "summary": "",
+   "why": "",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": ""
+  },
+  "84586ff579dc": {
+   "relevant": false,
+   "headline": "British developer released in Dubai",
+   "summary": "",
+   "why": "",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": ""
   }
  }
 }

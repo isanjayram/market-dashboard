@@ -3612,5 +3612,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"8ce98fe41256": {
+"id": "8ce98fe41256",
+"title": "Etihad Rail launches Liwa festival train services",
+"link": "https://www.thenationalnews.com/news/uae/2026/12/06/etihad-rail-announces-eight-special-trains-to-liwa-from-december-10/",
+"source": "The National",
+"category": "Infrastructure",
+"published": "2026-12-06T13:28+04:00",
+"first_seen": "2026-12-06",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
