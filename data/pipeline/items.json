@@ -3634,5 +3634,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"a6a4f36b11e4": {
+"id": "a6a4f36b11e4",
+"title": "Mubadala and Aldar launch Al Maryah Island expansion in 2027",
+"link": "https://economymiddleeast.com/news/mubadala-aldar-to-begin-16-3-billion-al-maryah-island-expansion-in-2027-strengthening-abu-dhabis-financial-district/?utm_source=rss&utm_medium=rss&utm_campaign=mubadala-aldar-to-begin-16-3-billion-al-maryah-island-expansion-in-2027-strengthening-abu-dhabis-financial-district",
+"source": "Economy Middle East",
+"category": "Developer news",
+"published": "2026-12-07T12:37+04:00",
+"first_seen": "2026-12-07",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Al Maryah Island expansion",
+"developer": "Mubadala Investment Company and Aldar",
+"location": "Abu Dhabi",
+"type": "mixed-use",
+"launch_date": null,
+"handover": "2027",
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

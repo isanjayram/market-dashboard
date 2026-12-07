@@ -1,177 +1,4 @@
 {
- "2026-12-05": {
-  "1a83eb24453c": {
-   "relevant": true,
-   "headline": "Personal real estate ownership exempt from UAE corporate tax",
-   "summary": "Individuals owning property personally will not face corporate tax on rental or sale profits. This policy protects individual property investors from new corporate tax burdens.",
-   "why": "It clarifies tax exemptions for individual property owners.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Protects individual investor returns from corporate taxation."
-  },
-  "ca42b6549e6c": {
-   "relevant": false,
-   "headline": "Personal finance interview with Dubai interior design founder",
-   "summary": "An interior design founder shares her personal views on money management and past family losses. She expresses skepticism about property safety following wartime land loss in Iraq.",
-   "why": "This is a personal lifestyle and opinion profile lacking concrete property news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Personal interview without actionable market news."
-  },
-  "6f10977b8b23": {
-   "relevant": false,
-   "headline": "Transport plans announced for GITEX 2026 across two venues",
-   "summary": "Dubai outlines transport and parking arrangements for GITEX 2026, utilizing two venues with thousands of parking spaces and metro links.",
-   "why": "This is a temporary event logistics update rather than permanent real estate infrastructure.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Temporary event logistics do not affect property values."
-  },
-  "c75da2367e90": {
-   "relevant": true,
-   "headline": "Al Maktoum International Airport expansion targets 260 million passengers",
-   "summary": "Dubai's Al Maktoum International Airport will eventually handle 260 million passengers annually following its massive expansion. The initial phase will bring capacity up to 150 million passengers.",
-   "why": "Major airport expansions boost surrounding real estate demand and long-term values.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Mega airport expansion drives nearby residential and commercial demand."
-  },
-  "d3a62c0b4f75": {
-   "relevant": true,
-   "headline": "Dubai November transactions hit $14.8bn with surging mortgages",
-   "summary": "Dubai property transactions reached $14.8 billion in November, accompanied by a 19 percent increase in mortgage values. This highlights sustained financial activity and buyer confidence in the market.",
-   "why": "It reports strong monthly transaction volumes and financing growth.",
-   "category": "Supply & market reports",
-   "impact": "High",
-   "impact_reason": "Demonstrates robust market liquidity and strong buyer demand."
-  },
-  "a794d1d5d939": {
-   "relevant": true,
-   "headline": "US Federal Reserve expected to raise interest rates",
-   "summary": "The US central bank is anticipated to implement a rate hike despite recent job market softening. Investors are evaluating how further tightening might influence monetary policy.",
-   "why": "Global interest rate changes directly influence UAE mortgage costs due to the currency peg.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Higher US rates typically increase local borrowing costs."
-  },
-  "6f84d4939de3": {
-   "relevant": false,
-   "headline": "Official's relative purchases international property during wartime",
-   "summary": "Reports note foreign property acquisitions made by a public official's family member in the US and Dubai.",
-   "why": "This is an investigative political news piece rather than general market data.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Individual political report with no market-wide impact."
-  },
-  "7e61a721dc19": {
-   "relevant": true,
-   "headline": "Dubai property sector stabilizes while attracting Indian investors",
-   "summary": "The Dubai real estate market is stabilizing and maintaining steady appeal among buyers from India. Demand remains resilient across key residential segments.",
-   "why": "It tracks ongoing buyer demand trends from a major international source market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General trend commentary without new market data."
-  },
-  "35444704f2a0": {
-   "relevant": false,
-   "headline": "RTA Announces Al Mamzar Traffic Changes for Triathlon",
-   "summary": "Dubai's RTA has scheduled temporary traffic modifications in Al Mamzar for the upcoming Women's Triathlon World Cup. Motorists should expect brief disruptions on December 6, 2026.",
-   "why": "This is a temporary sporting event traffic advisory rather than real estate news.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Temporary traffic restrictions do not affect property markets."
-  },
-  "7ce7c2f18680": {
-   "relevant": false,
-   "headline": "Advice on Buying Dubai Real Estate Amid Regional Tensions",
-   "summary": "An industry expert addresses buyer hesitation regarding whether to purchase Dubai property now or wait out geopolitical uncertainties. The piece weighs potential price drops against missing current market opportunities.",
-   "why": "This is an agent opinion and advice piece with no hard news.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Opinion piece offering no new market data or regulations."
-  },
-  "200d874d9a42": {
-   "relevant": false,
-   "headline": "UAE Central Bank and World Bank Discuss Financial Nexus",
-   "summary": "The CBUAE and the World Bank Group are exploring a partnership to establish a Global Financial Health Nexus in Abu Dhabi. Discussions focus on enhancing consumer protection and financial initiatives.",
-   "why": "This concerns general banking cooperation rather than direct property or mortgage rules.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Institutional financial talks have no immediate impact on mortgages."
-  },
-  "4e9dea999bb6": {
-   "relevant": false,
-   "headline": "Dubai Police Impound Vehicle After Reckless Stunt",
-   "summary": "Dubai Police confiscated a vehicle and took legal action against a driver performing noisy stunts in a residential neighborhood. Footage of the burnout was shared on social media.",
-   "why": "This is a local police enforcement story unrelated to real estate.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Traffic law enforcement does not affect property values or demand."
-  },
-  "f33cd8a661d9": {
-   "relevant": true,
-   "headline": "Dubai Holding Acquires Full Ownership of Tabreed Parks",
-   "summary": "Dubai Holding has secured complete ownership of Tabreed Parks through a $39 million transaction. The deal consolidates the entity's asset portfolio.",
-   "why": "It involves a major Dubai master developer executing a financial acquisition.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Corporate buyout has no direct effect on residential buyers."
-  },
-  "2f40c680f4c3": {
-   "relevant": false,
-   "headline": "Marriott Appoints New Multi-Property Marketing Director in Dubai",
-   "summary": "Marriott International has named Sonia Parmar as its Multi-Property Director of Marketing in Dubai.",
-   "why": "This is a corporate hospitality personnel appointment.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Personnel changes do not impact real estate market fundamentals."
-  },
-  "0e9b94b28222": {
-   "relevant": false,
-   "headline": "Emirae.Pro Expands Business Setup and Real Estate Hub",
-   "summary": "Emirae.Pro has broadened its corporate services to cover business setup, real estate, and gold investments across all seven emirates.",
-   "why": "This is a company promotional announcement rather than a market news item.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Corporate expansion announcements do not change broader market conditions."
-  },
-  "73f80085738d": {
-   "relevant": false,
-   "headline": "Judge's Husband Purchases Overseas Luxury Real Estate",
-   "summary": "Investigative reports reveal that the husband of a judge acquired luxury property assets in the United States and Dubai.",
-   "why": "This is an investigative lifestyle and political piece.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Individual private purchases do not impact industry trends."
-  },
-  "46ac2c625955": {
-   "relevant": true,
-   "headline": "Personal property ownership exempt from UAE corporate tax",
-   "summary": "Individual investors holding real estate personally avoid corporate taxation on rental yields and capital appreciation. This ensures personal property gains remain protected under current tax laws.",
-   "why": "It directly clarifies tax exemptions for individual real estate investors in the UAE.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Protects investor profits from corporate tax liabilities."
-  },
-  "99c68937e44c": {
-   "relevant": true,
-   "headline": "Dubai plans transit and parking upgrades for GITEX 2026",
-   "summary": "Authorities reveal 16,000 new parking spaces alongside expanded Metro and shuttle services. These additions aim to streamline movement across both event locations.",
-   "why": "Transport improvements enhance accessibility and property appeal in surrounding areas.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Boosts accessibility and convenience around the venues."
-  },
-  "a71b4f085f8d": {
-   "relevant": true,
-   "headline": "Al Maktoum International Airport expansion targets 260 million passengers",
-   "summary": "Dubai's mega-airport project is designed to massively scale up annual passenger capacity. This expansion supports long-term economic growth and population influx.",
-   "why": "Massive aviation growth drives demand for housing and commercial property nearby.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Drives long-term real estate demand through massive capacity expansion."
-  }
- },
  "2026-12-06": {
   "c87844ab310d": {
    "relevant": true,
@@ -361,6 +188,116 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Celebrity purchase has minimal market impact"
+  }
+ },
+ "2026-12-07": {
+  "a6a4f36b11e4": {
+   "relevant": true,
+   "headline": "Mubadala and Aldar launch Al Maryah Island expansion in 2027",
+   "summary": "Mubadala and Aldar are initiating a massive $16.3 billion expansion of Al Maryah Island in 2027. This project aims to further enhance Abu Dhabi's status as a major global financial hub.",
+   "why": "This massive mixed-use development will significantly boost Abu Dhabi's commercial and residential supply.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Boosts long-term regional real estate supply."
+  },
+  "ee23ae19ba2b": {
+   "relevant": false,
+   "headline": "Art reshaping Dubai luxury property market",
+   "summary": "An article discussing how art influences Dubai's luxury real estate sector.",
+   "why": "This is a lifestyle piece lacking hard property market data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle content with no direct market impact."
+  },
+  "22d9d2e32122": {
+   "relevant": true,
+   "headline": "Dubai Holding acquires full ownership of Tabreed Parks",
+   "summary": "Dubai Holding has taken complete ownership of Tabreed Parks through a $39 million transaction.",
+   "why": "Corporate acquisitions in the real estate sector impact major developer portfolios.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Corporate transaction with minimal immediate buyer effect."
+  },
+  "57721698352c": {
+   "relevant": true,
+   "headline": "Dubai registers $8.62 billion in November property transactions",
+   "summary": "Dubai achieved a total of $8.62 billion in property transactions during the month of November.",
+   "why": "Monthly sales volumes provide a clear indicator of overall market health and buyer sentiment.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing market strength and buyer demand."
+  },
+  "d245722b4af6": {
+   "relevant": true,
+   "headline": "US Federal Reserve rate expectations and market impact",
+   "summary": "Traders anticipate a quarter-point rate increase following the upcoming US Federal Reserve meeting. The focus remains on the central bank's future policy direction.",
+   "why": "Global interest rate decisions directly influence regional mortgage costs and borrowing rates.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Shifts mortgage rates and buyer financing costs."
+  },
+  "6c5b2cb7a0d5": {
+   "relevant": false,
+   "headline": "Stingrays filmed gliding by Emaar Beachfront",
+   "summary": "A Dubai resident filmed hundreds of stingrays near Emaar Beachfront.",
+   "why": "This is a viral social media video rather than real estate news.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Viral social media content."
+  },
+  "0a015092182f": {
+   "relevant": false,
+   "headline": "Free Dubai training for OFWs on becoming landlords",
+   "summary": "A training session teaches overseas Filipino workers how to invest in Dubai property starting from AED 3,995 monthly.",
+   "why": "This is an introductory promotional event rather than regulatory or market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional seminar targeting retail investors."
+  },
+  "c098efc7d997": {
+   "relevant": false,
+   "headline": "Free Dubai real estate agent orientation",
+   "summary": "An upcoming orientation session offers guidance on becoming a Dubai real estate agent without prior experience.",
+   "why": "This is an agent recruitment advertisement rather than industry news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Recruitment advertisement for agents."
+  },
+  "e58cc849797a": {
+   "relevant": false,
+   "headline": "Stingrays spotted near Dubai beachfront",
+   "summary": "A viral video shows numerous stingrays swimming along a Dubai beach.",
+   "why": "This is a viral nature video with no property market relevance.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "No property impact."
+  },
+  "13addb0ae5bb": {
+   "relevant": true,
+   "headline": "Understanding Dubai's shared housing regulations",
+   "summary": "An overview details whether apartment owners in Dubai can legally rent out rooms individually.",
+   "why": "Knowing room rental rules affects landlord yields and compliance strategies.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Clarifies existing rental compliance."
+  },
+  "884260441509": {
+   "relevant": true,
+   "headline": "Dubai tenants gain monthly rent payment option",
+   "summary": "Qualifying tenants in Dubai now have the flexibility to settle their rent in monthly installments.",
+   "why": "Monthly rent options improve tenant cash flow and shift market payment norms.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Changes tenant cash flow dynamics."
+  },
+  "dbf40d5f3969": {
+   "relevant": true,
+   "headline": "Benzema invests millions in Dubai property",
+   "summary": "Football star Karim Benzema has put twenty million euros into a Dubai real estate project.",
+   "why": "High-profile investments boost market confidence and attract international wealth.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Celebrity investment boosts market sentiment."
   }
  }
 }
