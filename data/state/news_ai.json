@@ -298,6 +298,78 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Celebrity investment boosts market sentiment."
+  },
+  "f5252f88982a": {
+   "relevant": true,
+   "headline": "Al Maktoum Bridge raising schedule changes from December 14",
+   "summary": "Dubai is shifting the Al Maktoum Bridge opening days to Mondays and Fridays starting mid-December. This adjustment aims to better accommodate marine vessels navigating through Dubai Creek.",
+   "why": "It affects local transport routes and infrastructure planning in Dubai.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Alters local traffic and marine navigation schedules."
+  },
+  "0d91de8990e5": {
+   "relevant": true,
+   "headline": "RTA updates Al Maktoum Bridge schedule starting December 14",
+   "summary": "The RTA announced a new weekly timetable for raising Al Maktoum Bridge to support maritime operations. The bridge will now lift on Mondays and Fridays instead of previous days.",
+   "why": "This update impacts daily commuting and waterway logistics near the creek.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Modifies local transport and waterway access timings."
+  },
+  "4ef7140b1dc1": {
+   "relevant": true,
+   "headline": "Mnuchin advises Federal Reserve to pause interest rate hikes",
+   "summary": "Former US Treasury Secretary Steven Mnuchin suggests the Fed delay further rate increases as markets react strongly to inflation. He advises waiting to assess economic conditions before making moves.",
+   "why": "Global interest rates influence UAE mortgage costs and borrowing sentiment.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Speculative commentary on global interest rates."
+  },
+  "b16033fd9304": {
+   "relevant": false,
+   "headline": "Hub71 startup eVoost AI launches land intelligence in Abu Dhabi",
+   "summary": "Hub71 startup eVoost AI launches land intelligence to advance AI-driven real estate investment and development in Abu Dhabi.",
+   "why": "It is a company promotional launch with no significant market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Startup product launch lacking broader market impact."
+  },
+  "2db2861a37bc": {
+   "relevant": false,
+   "headline": "Palmon Group opens its property platform to the UAE market",
+   "summary": "From owner to partner: Palmon Group opens its property platform to the UAE market",
+   "why": "This is a company promotional announcement rather than a market-moving event.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Corporate platform launch with minor market significance."
+  },
+  "b4de5baaae97": {
+   "relevant": false,
+   "headline": "4Direction builds on two decades of UAE real estate experience",
+   "summary": "4Direction builds on two decades of UAE real estate experience with a vision for lasting trust",
+   "why": "This is a promotional corporate piece without actionable real estate news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional company overview with no market data."
+  },
+  "5fb59a0a041e": {
+   "relevant": false,
+   "headline": "Emaar founder Alabbar warns employees who resist AI",
+   "summary": "Gitex 2026: Employees who resist AI face greater risks, Emaar's Alabbar warns",
+   "why": "It is executive commentary on general technology adoption rather than real estate news.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "General tech commentary without property market impact."
+  },
+  "a1fecb3fc1aa": {
+   "relevant": false,
+   "headline": "Developers say Dubai’s property boom is far from finished",
+   "summary": "Dubai’s property boom is far from finished, say developers",
+   "why": "This is general agent and developer opinion without specific factual updates.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece lacking concrete market data."
   }
  }
 }

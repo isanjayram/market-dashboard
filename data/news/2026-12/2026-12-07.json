@@ -138,5 +138,61 @@
 "impact_reason": "Clarifies existing rental compliance.",
 "watch": false,
 "topic": "rent"
+},
+{
+"id": "f5252f88982a",
+"headline": "Al Maktoum Bridge raising schedule changes from December 14",
+"summary": "Dubai is shifting the Al Maktoum Bridge opening days to Mondays and Fridays starting mid-December. This adjustment aims to better accommodate marine vessels navigating through Dubai Creek.",
+"why": "It affects local transport routes and infrastructure planning in Dubai.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/news/uae/2026/12/07/dubai-to-change-al-maktoum-bridge-timings-from-december-14-to-support-marine-traffic/",
+"published": "2026-12-07T15:32+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Alters local traffic and marine navigation schedules.",
+"watch": false,
+"topic": "al maktoum"
+},
+{
+"id": "0d91de8990e5",
+"headline": "RTA updates Al Maktoum Bridge schedule starting December 14",
+"summary": "The RTA announced a new weekly timetable for raising Al Maktoum Bridge to support maritime operations. The bridge will now lift on Mondays and Fridays instead of previous days.",
+"why": "This update impacts daily commuting and waterway logistics near the creek.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/transport/dubai-changes-al-maktoum-bridge-opening-schedule-from-december-14-1.500774160",
+"published": "2026-12-07T14:48+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Modifies local transport and waterway access timings.",
+"watch": false,
+"topic": "al maktoum"
+},
+{
+"id": "4ef7140b1dc1",
+"headline": "Mnuchin advises Federal Reserve to pause interest rate hikes",
+"summary": "Former US Treasury Secretary Steven Mnuchin suggests the Fed delay further rate increases as markets react strongly to inflation. He advises waiting to assess economic conditions before making moves.",
+"why": "Global interest rates influence UAE mortgage costs and borrowing sentiment.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/news/uae/2026/12/07/mnuchin-urges-fed-to-hold-fire-as-markets-bet-on-another-rate-rise/",
+"published": "2026-12-07T16:04+04:00",
+"category": "Rates & mortgages",
+"impact": "Low",
+"impact_reason": "Speculative commentary on global interest rates.",
+"watch": false,
+"topic": "Rates & mortgages"
+},
+{
+"id": "0650e5329873",
+"headline": "Benzema Invests €20 Million in Dubai Apartments",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "Wisevoter",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzJaSmRIQWdkMUprazlUbHpwN1l2TXcwRDVwOTNQSHljMjQ3THpwalgtaUsyWDdNNmtkeGg3N0J4QmZxSnRlM0pHLV9VUC1YdDFlQ2VrVWJwUTg2N2FKR2t5bTNqTVp0Nzk3VjVnRW5GR1h4VmpRNS1nb2J1ckdUempVcnQ?oc=5",
+"published": "2026-12-06T17:34+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"topic": "Macro & geopolitics"
 }
 ]

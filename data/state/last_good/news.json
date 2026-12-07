@@ -16,8 +16,49 @@
    "headline": "US Federal Reserve rate expectations and market impact",
    "summary": "Traders anticipate a quarter-point rate increase following the upcoming US Federal Reserve meeting. The focus remains on the central bank's future policy direction.",
    "why": "Global interest rate decisions directly influence regional mortgage costs and borrowing rates.",
-   "age_hours": 5.3,
+   "age_hours": 7.7,
    "topic": "federal reserve"
+  },
+  {
+   "id": "f5252f88982a",
+   "title": "Dubai to change Al Maktoum Bridge timings from December 14 to support marine traffic",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/07/dubai-to-change-al-maktoum-bridge-timings-from-december-14-to-support-marine-traffic/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-12-07T15:32+04:00",
+   "tags": [],
+   "teaser": "Dubai will change the schedule for the raising of Al Maktoum Bridge from next week in an effort to support maritime operations. The bridge, which spans Dubai Creek, is currently raised on Sundays and Thursdays to allow marine vessels to pass through the navigation channel. Dubai's Roads and Transport Authority (RTA) said the bridge would be raised on Mondays and Fridays, with the changes coming in",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Alters local traffic and marine navigation schedules.",
+   "watch": false,
+   "headline": "Al Maktoum Bridge raising schedule changes from December 14",
+   "summary": "Dubai is shifting the Al Maktoum Bridge opening days to Mondays and Fridays starting mid-December. This adjustment aims to better accommodate marine vessels navigating through Dubai Creek.",
+   "why": "It affects local transport routes and infrastructure planning in Dubai.",
+   "age_hours": 0.6,
+   "topic": "al maktoum"
+  },
+  {
+   "id": "0d91de8990e5",
+   "title": "Dubai changes Al Maktoum Bridge opening schedule from December 14",
+   "link": "https://gulfnews.com/uae/transport/dubai-changes-al-maktoum-bridge-opening-schedule-from-december-14-1.500774160",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-07T14:48+04:00",
+   "tags": [
+    "Transport",
+    "Dubai"
+   ],
+   "teaser": "Dubai: Dubai's Roads and Transport Authority (RTA) has announced a change to the weekly schedule for raising Al Maktoum Bridge to allow marine traffic through Dubai Creek. Under the revised schedule, which comes into effect on Monday, December 14, 2026, the bridge will be raised on Mondays and Fridays instead of Sundays and Thursdays . The move aims to support maritime activities and trade in Duba",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Modifies local transport and waterway access timings.",
+   "watch": false,
+   "headline": "RTA updates Al Maktoum Bridge schedule starting December 14",
+   "summary": "The RTA announced a new weekly timetable for raising Al Maktoum Bridge to support maritime operations. The bridge will now lift on Mondays and Fridays instead of previous days.",
+   "why": "This update impacts daily commuting and waterway logistics near the creek.",
+   "age_hours": 1.4,
+   "topic": "al maktoum"
   },
   {
    "id": "a6a4f36b11e4",
@@ -43,7 +84,7 @@
    "headline": "Mubadala and Aldar launch Al Maryah Island expansion in 2027",
    "summary": "Mubadala and Aldar are initiating a massive $16.3 billion expansion of Al Maryah Island in 2027. This project aims to further enhance Abu Dhabi's status as a major global financial hub.",
    "why": "This massive mixed-use development will significantly boost Abu Dhabi's commercial and residential supply.",
-   "age_hours": 1.2,
+   "age_hours": 3.6,
    "topic": "abu dhabi"
   },
   {
@@ -59,10 +100,13 @@
    "impact": "Medium",
    "impact_reason": "Reflects ongoing market strength and buyer demand.",
    "watch": false,
+   "also": [
+    "Zawya"
+   ],
    "headline": "Dubai registers $8.62 billion in November property transactions",
    "summary": "Dubai achieved a total of $8.62 billion in property transactions during the month of November.",
    "why": "Monthly sales volumes provide a clear indicator of overall market health and buyer sentiment.",
-   "age_hours": 3.7,
+   "age_hours": 6.1,
    "topic": "Supply & market reports"
   },
   {
@@ -81,27 +125,27 @@
    "headline": "Dubai tenants gain monthly rent payment option",
    "summary": "Qualifying tenants in Dubai now have the flexibility to settle their rent in monthly installments.",
    "why": "Monthly rent options improve tenant cash flow and shift market payment norms.",
-   "age_hours": 18.3,
+   "age_hours": 20.7,
    "topic": "rent"
   },
   {
-   "id": "dbf40d5f3969",
-   "title": "Benzema invests \u20ac20 million in ambitious Dubai real estate project",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTBGdUxjSk1QbEtEVGFTdk5pc3plbHdKM2I3cDRsSFRNY2ZQYWRhOUpjLUpLaXhCOEYtLXExcjlBRmpPbGZhS2NqV0E0cmc4WkxzY0VCVUNVSEUydkIwSkpKS2hKSzI2YlR5ckp6ZzNxZ2ZlaUhXVlRhWDlmUFVmN293RnNRY2RHZVM3LVlybXBMWGVuaGwwT2FsQWlhNUNWMmhLVW5mcVLSAa4BQVVfeXFMUFRsbDVmcHpQb19hTnJKeTRTZWxiTDVQbWRfbnFpUzJ2bGRxSG1XMVpWZWRGZXh1c3RLM0VYTTlWbmFWYktUZ01ZNjlDemZVcW5pMkN4blBDRzFkVWxma1V3ZHJoeENHbmJ1T1N2eGd3a0oxSDdIWnNRaUc3Z2xIU001Ykk3Y0RoMTlzODdYVG9SU2o2b0lGZGd3ZWRfTHR1bVdrV3FFRjFqMWtWa2Z3?oc=5",
-   "source": "Tribuna.com",
-   "kind": "search",
-   "published": "2026-12-06T17:46+04:00",
+   "id": "4ef7140b1dc1",
+   "title": "Mnuchin urges Fed to hold fire as markets bet on another rate rise",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/07/mnuchin-urges-fed-to-hold-fire-as-markets-bet-on-another-rate-rise/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-12-07T16:04+04:00",
    "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Celebrity investment boosts market sentiment.",
+   "teaser": "Former US Treasury Secretary Steven Mnuchin has urged the Federal Reserve to hold off raising interest rates again, saying markets are overreacting to the inflation threat on the eve of the central bank's final meeting of the year. \"If I were the Fed, I would wait and see at this point and see how the inflation numbers are over time,\" Mr Mnuchin told On the Record with Hadley Gamble at Abu Dhabi F",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Speculative commentary on global interest rates.",
    "watch": false,
-   "headline": "Benzema invests millions in Dubai property",
-   "summary": "Football star Karim Benzema has put twenty million euros into a Dubai real estate project.",
-   "why": "High-profile investments boost market confidence and attract international wealth.",
-   "age_hours": 20.1,
-   "topic": "Developer news"
+   "headline": "Mnuchin advises Federal Reserve to pause interest rate hikes",
+   "summary": "Former US Treasury Secretary Steven Mnuchin suggests the Fed delay further rate increases as markets react strongly to inflation. He advises waiting to assess economic conditions before making moves.",
+   "why": "Global interest rates influence UAE mortgage costs and borrowing sentiment.",
+   "age_hours": 0.1,
+   "topic": "Rates & mortgages"
   },
   {
    "id": "22d9d2e32122",
@@ -119,7 +163,7 @@
    "headline": "Dubai Holding acquires full ownership of Tabreed Parks",
    "summary": "Dubai Holding has taken complete ownership of Tabreed Parks through a $39 million transaction.",
    "why": "Corporate acquisitions in the real estate sector impact major developer portfolios.",
-   "age_hours": 3.2,
+   "age_hours": 5.6,
    "topic": "Developer news"
   },
   {
@@ -138,17 +182,36 @@
    "headline": "Understanding Dubai's shared housing regulations",
    "summary": "An overview details whether apartment owners in Dubai can legally rent out rooms individually.",
    "why": "Knowing room rental rules affects landlord yields and compliance strategies.",
-   "age_hours": 16.5,
+   "age_hours": 18.8,
    "topic": "rent"
+  },
+  {
+   "id": "dbf40d5f3969",
+   "title": "Benzema invests \u20ac20 million in ambitious Dubai real estate project",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTBGdUxjSk1QbEtEVGFTdk5pc3plbHdKM2I3cDRsSFRNY2ZQYWRhOUpjLUpLaXhCOEYtLXExcjlBRmpPbGZhS2NqV0E0cmc4WkxzY0VCVUNVSEUydkIwSkpKS2hKSzI2YlR5ckp6ZzNxZ2ZlaUhXVlRhWDlmUFVmN293RnNRY2RHZVM3LVlybXBMWGVuaGwwT2FsQWlhNUNWMmhLVW5mcVLSAa4BQVVfeXFMUFRsbDVmcHpQb19hTnJKeTRTZWxiTDVQbWRfbnFpUzJ2bGRxSG1XMVpWZWRGZXh1c3RLM0VYTTlWbmFWYktUZ01ZNjlDemZVcW5pMkN4blBDRzFkVWxma1V3ZHJoeENHbmJ1T1N2eGd3a0oxSDdIWnNRaUc3Z2xIU001Ykk3Y0RoMTlzODdYVG9SU2o2b0lGZGd3ZWRfTHR1bVdrV3FFRjFqMWtWa2Z3?oc=5",
+   "source": "Tribuna.com",
+   "kind": "search",
+   "published": "2026-12-06T17:46+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market context",
+   "watch": false,
+   "headline": "Benzema invests \u20ac20 million in ambitious Dubai real estate project",
+   "summary": "",
+   "why": "can move investor sentiment; expect questions about where the market is heading.",
+   "age_hours": 22.4,
+   "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
- "count_relevant": 10,
- "count_fetched": 382,
+ "count_relevant": 14,
+ "count_fetched": 368,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-07T13:49+04:00",
- "saved_at": "2026-12-07T13:49+04:00"
+ "as_of": "2026-12-07T16:10+04:00",
+ "saved_at": "2026-12-07T16:10+04:00"
 }

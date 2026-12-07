@@ -3656,5 +3656,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"f5252f88982a": {
+"id": "f5252f88982a",
+"title": "Al Maktoum Bridge raising schedule changes from December 14",
+"link": "https://www.thenationalnews.com/news/uae/2026/12/07/dubai-to-change-al-maktoum-bridge-timings-from-december-14-to-support-marine-traffic/",
+"source": "The National",
+"category": "Infrastructure",
+"published": "2026-12-07T15:32+04:00",
+"first_seen": "2026-12-07",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
