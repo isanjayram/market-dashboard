@@ -370,6 +370,60 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Opinion piece lacking concrete market data."
+  },
+  "5e95fc61dd00": {
+   "relevant": false,
+   "headline": "Sharjah Ruler orders home handover for Emirati family",
+   "summary": "The Sharjah Ruler expedited a housing handover for a local citizen in Kalba.",
+   "why": "This is a social welfare grant rather than a market-moving real estate news item.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Private welfare action with no broader market effect."
+  },
+  "d2574ad77cc7": {
+   "relevant": true,
+   "headline": "Sharjah opens access roads to Etihad Rail station",
+   "summary": "New access roads to the University City Etihad Rail station have partially opened in Sharjah. This transport milestone supports preparations for the upcoming national railway network.",
+   "why": "Transport infrastructure developments directly influence regional accessibility and property values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves local connectivity and long-term asset appeal."
+  },
+  "bc123cd5ca2c": {
+   "relevant": true,
+   "headline": "Sneak peek at Dubai Metro Blue Line train designs",
+   "summary": "Dubai Metro Blue Line trains will feature star-lit ceilings in Gold Class and wider aisles in Silver Class. These redesigned interiors aim to optimize passenger boarding and capacity.",
+   "why": "Major transit expansions impact neighborhood desirability and commuting patterns.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances public transit connectivity across targeted districts."
+  },
+  "b8c4a5200108": {
+   "relevant": true,
+   "headline": "Dubai property sales hit $8.62 billion in November",
+   "summary": "Dubai registered AED31.66 billion in real estate transactions across 10,470 deals during November. Average home sale values experienced a five percent increase.",
+   "why": "Monthly sales figures and pricing trends reflect the health of the property market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates ongoing market liquidity and rising values."
+  },
+  "63115671cdfd": {
+   "relevant": true,
+   "headline": "Dubai records $8.6 billion in November property sales",
+   "summary": "Dubai's property market achieved $8.6 billion in sales transactions during November.",
+   "why": "Sales volume data indicates strong buyer demand and overall market performance.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Confirms steady transaction volumes in the emirate."
+  },
+  "5a3cf22c45a3": {
+   "relevant": true,
+   "headline": "Fitch adopts neutral outlook for Middle East banks",
+   "summary": "Fitch Ratings shifted to a neutral stance on Middle East banks while noting UAE leadership in lending growth. This trend points to sustained banking sector activity through 2027.",
+   "why": "Banking sector health and lending growth directly affect mortgage availability and buyer financing.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Signals steady liquidity and lending conditions for borrowers."
   }
  }
 }

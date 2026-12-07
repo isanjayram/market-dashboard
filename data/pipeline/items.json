@@ -3678,5 +3678,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"d2574ad77cc7": {
+"id": "d2574ad77cc7",
+"title": "Sharjah opens access roads to Etihad Rail station",
+"link": "https://gulfnews.com/uae/transport/sharjah-partially-opens-access-roads-to-etihad-rail-station-in-university-city-1.500774383",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-07T17:16+04:00",
+"first_seen": "2026-12-07",
+"kind": "Infrastructure",
+"region": "Sharjah",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"bc123cd5ca2c": {
+"id": "bc123cd5ca2c",
+"title": "Sneak peek at Dubai Metro Blue Line train designs",
+"link": "https://gulfnews.com/uae/dubai/first-look-inside-dubai-metros-blue-line-trains-emirates-inspired-gold-class-and-more-room-in-silver-1.500774416",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-07T17:29+04:00",
+"first_seen": "2026-12-07",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
