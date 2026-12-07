@@ -424,6 +424,51 @@
    "category": "Rates & mortgages",
    "impact": "Medium",
    "impact_reason": "Signals steady liquidity and lending conditions for borrowers."
+  },
+  "bccaffbf4bed": {
+   "relevant": true,
+   "headline": "Developers offer waivers and gifts in Dubai property sales event",
+   "summary": "Property developers recently attracted buyers by providing full DLD fee waivers, extended payment plans, and holiday packages. The promotional push was modelled after traditional Black Friday sales events.",
+   "why": "It directly impacts buyer acquisition costs and developer sales incentives.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Lowers buying costs and boosts sales incentives."
+  },
+  "b547c0181ec4": {
+   "relevant": true,
+   "headline": "Dubai reveals interior designs for upcoming Metro Blue Line",
+   "summary": "The upcoming Metro Blue Line will feature upgraded interiors, including luxury ceilings in Gold Class and wider aisles in Silver Class. These changes aim to improve the overall passenger transit experience.",
+   "why": "Transport infrastructure developments directly influence nearby community desirability and property values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances connectivity and boosts local area appeal."
+  },
+  "1f75c39fe90c": {
+   "relevant": true,
+   "headline": "Al Maktoum Bridge opening schedule changes starting December 14",
+   "summary": "Authorities have announced a schedule adjustment for the opening of Al Maktoum Bridge beginning mid-December.",
+   "why": "Bridge schedule alterations impact local commuting and area accessibility for residents.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Minor adjustment to local traffic schedules."
+  },
+  "61d6c8bc26a1": {
+   "relevant": true,
+   "headline": "Emaar partners with Alibaba Cloud to integrate AI",
+   "summary": "Emaar Properties has signed a multiyear agreement with Alibaba Cloud to boost artificial intelligence integration and modernize digital operations. This collaboration aims to increase overall corporate productivity.",
+   "why": "Corporate technology upgrades do not directly or immediately alter property prices, financing, or regulations.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Internal corporate tech update with no immediate market shift."
+  },
+  "fc06bec86c1d": {
+   "relevant": false,
+   "headline": "Tehran Property Prices Top Dubai’s Burj Khalifa",
+   "summary": "Tehran property prices have reportedly exceeded those found at the Burj Khalifa.",
+   "why": "This is an international real estate comparison with no direct relevance to Dubai market conditions.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Foreign market comparison irrelevant to Dubai property."
   }
  }
 }
