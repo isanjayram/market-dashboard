@@ -568,6 +568,24 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Accelerates legal processes and improves rental market transparency."
+  },
+  "173ac2990ab5": {
+   "relevant": true,
+   "headline": "Dubai Municipality Introduces AI-Powered Villa Building Permits",
+   "summary": "Dubai Municipality utilizes artificial intelligence to process villa permits within minutes. Residents can also select pre-approved online designs to receive keys in roughly six months.",
+   "why": "It streamlines construction approvals and shortens timelines for residential villa projects.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Speeds up villa approvals and construction timelines."
+  },
+  "e2e070c2b266": {
+   "relevant": false,
+   "headline": "Tycoon's Spouse Acquires Dubai Apartments",
+   "summary": "The wife of Zimbabwean businessman Kudakwashe Tagwirei invested fifteen million dollars purchasing twenty-two Dubai residential units.",
+   "why": "This is a private luxury purchase without broader market implications.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Single private transaction with no market impact."
   }
  }
 }

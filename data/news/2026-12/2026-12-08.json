@@ -372,5 +372,47 @@
 "impact_reason": "Improves community connectivity and boosts nearby property values.",
 "watch": false,
 "topic": "blue line"
+},
+{
+"id": "173ac2990ab5",
+"headline": "Dubai Municipality Introduces AI-Powered Villa Building Permits",
+"summary": "Dubai Municipality utilizes artificial intelligence to process villa permits within minutes. Residents can also select pre-approved online designs to receive keys in roughly six months.",
+"why": "It streamlines construction approvals and shortens timelines for residential villa projects.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/business/gitex-2026-no-consultant-no-contractor-now-get-dubai-villa-permits-in-minutes-1.500775970",
+"published": "2026-12-08T19:51+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Speeds up villa approvals and construction timelines.",
+"watch": false,
+"topic": "Infrastructure"
+},
+{
+"id": "dde7c6578bbe",
+"headline": "‘Dubai Meets Mangalore: Property & Investment Summit’ to bring top UAE developers to city on Dec 18",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "Daijiworld",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UUzlnRWFHb2pXazd2bDJwNGFBZ0RSLUlBN0hTaWd4MGtmM3NpZHV2OEU5dEd0RUFvT0l3UjNPT2c0Vzl1Z2dFRmlDbU1USHp3YnZTS29WQWFhQmFFOVZ0QkFHZlpNUU1tZ0E?oc=5",
+"published": "2026-12-08T10:53+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"topic": "Macro & geopolitics"
+},
+{
+"id": "413f6630fd17",
+"headline": "UAE Business: Canopy Dubai The Greens opens in established residential neighbourhood",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "Gulf Daily News (Bahrain)",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NUVBlSl9MZWI3TnJKdWc5LW5BWFlyX2NlS3ZRNzNTZTFuc2RNV2kteHQwZ0o3UFFfV1NJbWZTTXVUYUxuUFg4OHRKelNZdGhIYjVJ?oc=5",
+"published": "2026-12-08T10:36+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"topic": "Macro & geopolitics"
 }
 ]

@@ -16,7 +16,7 @@
    "headline": "Etihad Rail to cut Abu Dhabi-Dubai travel to 30 minutes",
    "summary": "The upcoming Etihad Rail link will reduce travel time between Abu Dhabi and Dubai to just half an hour. The project benefits from the AlMarkaz ADGM megaproject development.",
    "why": "Faster transit times between major emirates will significantly impact commuter housing demand and regional property appeal.",
-   "age_hours": 10.0,
+   "age_hours": 10.4,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -36,7 +36,7 @@
    "headline": "Abu Dhabi safe from property oversupply for five years",
    "summary": "Modon CEO states that Abu Dhabi faces no danger of residential oversupply over the next half decade. Balanced supply dynamics support long-term market stability in the capital.",
    "why": "It reassures investors about the long-term stability and health of the Abu Dhabi property market.",
-   "age_hours": 13.7,
+   "age_hours": 14.1,
    "topic": "abu dhabi"
   },
   {
@@ -55,7 +55,7 @@
    "headline": "Sharjah property deals reach $1.3bn in November",
    "summary": "Sharjah achieved $1.3bn in property transactions during November. The figures highlight ongoing activity in the emirate's property sector.",
    "why": "Provides market performance metrics for Sharjah property.",
-   "age_hours": 2.1,
+   "age_hours": 2.5,
    "topic": "sharjah",
    "more": 2
   },
@@ -73,14 +73,35 @@
    "impact_reason": "Demonstrates robust demand and transaction scale.",
    "watch": true,
    "also": [
-    "Gulf News",
     "Gulf News"
    ],
    "headline": "Sharjah November real estate trading hits Dh5 billion",
    "summary": "Sharjah recorded Dh5 billion across 7,421 property deals in November. This indicates strong buyer engagement in the local market.",
    "why": "Reports monthly transaction values and deal volumes.",
-   "age_hours": 2.3,
+   "age_hours": 2.7,
    "topic": "sharjah"
+  },
+  {
+   "id": "173ac2990ab5",
+   "title": "Gitex 2026: No consultant, no contractor, now get Dubai villa permits in minutes",
+   "link": "https://gulfnews.com/business/gitex-2026-no-consultant-no-contractor-now-get-dubai-villa-permits-in-minutes-1.500775970",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-08T19:51+04:00",
+   "tags": [
+    "Business",
+    "Property"
+   ],
+   "teaser": "Dubai: The city Municipality is using AI to review villa building permits in minutes. It also plans to let residents pick a pre-approved home online and receive the keys in about six months. The authority showcased 2 projects at Gitex Global 2026, which runs at Expo City Dubai from December 8 to 11. Permits in minutes The Building Licensing Smart Audit (BLSA) reviews villa permit applications with",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Speeds up villa approvals and construction timelines.",
+   "watch": false,
+   "headline": "Dubai Municipality Introduces AI-Powered Villa Building Permits",
+   "summary": "Dubai Municipality utilizes artificial intelligence to process villa permits within minutes. Residents can also select pre-approved online designs to receive keys in roughly six months.",
+   "why": "It streamlines construction approvals and shortens timelines for residential villa projects.",
+   "age_hours": 0.2,
+   "topic": "Infrastructure"
   },
   {
    "id": "e9e2ac4d1bc2",
@@ -101,7 +122,7 @@
    "headline": "Dubai debuts eight new AI tools for monthly rent and online sales",
    "summary": "Gitex 2026 featured eight new artificial intelligence services aimed at streamlining monthly rental payments and digital property transactions.",
    "why": "Digital tools and monthly payment structures directly impact tenant convenience and transaction volumes.",
-   "age_hours": 0.4,
+   "age_hours": 0.8,
    "topic": "rent"
   },
   {
@@ -123,7 +144,7 @@
    "headline": "Rental Disputes Centre introduces AI legal assistant 'Fateen'",
    "summary": "The RDC rolled out Fateen to handle case research and cut processing times by roughly 90 percent.",
    "why": "Faster dispute resolution improves transparency and confidence within the rental market.",
-   "age_hours": 0.5,
+   "age_hours": 0.9,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -146,7 +167,7 @@
    "headline": "Buy Dubai homes remotely without office visits",
    "summary": "Dubai buyers can sign documents, pay fees, and get title deeds remotely. The DLD initiative simplifies the acquisition process.",
    "why": "Streamlines property purchasing procedures for investors.",
-   "age_hours": 3.4,
+   "age_hours": 3.8,
    "topic": "Regulation & fees"
   },
   {
@@ -169,7 +190,7 @@
    "headline": "Aldar Capital secures $400m for new UAE real estate fund",
    "summary": "The investment platform raised $400 million in initial commitments. It aims to build a $1 billion portfolio targeting UAE offices and corporate housing.",
    "why": "It shows strong institutional capital flowing into UAE commercial real estate.",
-   "age_hours": 5.6,
+   "age_hours": 6.0,
    "topic": "aldar"
   },
   {
@@ -188,36 +209,17 @@
    "headline": "Dubai Metro Blue Line set for 2029 launch with new trains",
    "summary": "Design details for the upcoming Dubai Metro Blue Line trains have been revealed ahead of the scheduled 2029 opening.",
    "why": "New transit lines typically boost property values and demand in connected communities.",
-   "age_hours": 6.1,
+   "age_hours": 6.5,
    "topic": "blue line"
-  },
-  {
-   "id": "458cd2e03fc2",
-   "title": "Dubai property prices: Townhouses rise 6.3% as villa prices fall and off-plan demand dominates",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2xURHpoR1hMdUtkelZOdUQ4TVJaUktUTmxWTjJCVFpOcUZLZ2lDTlFoeTc4d2xCNHdBRkhTNnFUQzdvZUFTQ3Z0c0JTRURGQUtZS19rZlh4bkRHeUVvaEdLdVRkY1M4VWZpRU0xZ3lJVkppZG16LWhJdTc5Uldfb3BuSDhjTlA3QUVGTld6MGNUcURYTVB5TlRvYy0zNGE1aWZKM2IzcjVVQU4xRHc2WHhIdzh3N3ZqdkJ2Y19YdndxMjN5dWY0dVJVZW51Qy10eEE?oc=5",
-   "source": "Arabian Business",
-   "kind": "search",
-   "published": "2026-12-07T22:32+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides vital valuation trends for residential property segments.",
-   "watch": false,
-   "headline": "Dubai townhouses rise 6.3% as villa prices dip",
-   "summary": "Townhouse prices increased by 6.3 percent while villa prices experienced a decline. Off-plan properties continue to drive strong market demand.",
-   "why": "It provides critical valuation shifts and demand trends for residential segments.",
-   "age_hours": 21.1,
-   "topic": "Supply & market reports"
   }
  ],
  "window_hours": 24,
- "count_relevant": 19,
- "count_fetched": 395,
+ "count_relevant": 21,
+ "count_fetched": 392,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-08T19:36+04:00",
- "saved_at": "2026-12-08T19:36+04:00"
+ "as_of": "2026-12-08T20:00+04:00",
+ "saved_at": "2026-12-08T20:00+04:00"
 }
