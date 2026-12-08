@@ -523,6 +523,24 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Encourages foreign investment without altering local market fundamentals."
+  },
+  "470d09a6b064": {
+   "relevant": true,
+   "headline": "Sharjah Unveils New Access Roads to Etihad Rail Station",
+   "summary": "New roadways leading to the University City railway station are now open in Sharjah. This transport upgrade improves regional connectivity for residents.",
+   "why": "Transport links directly impact property accessibility and neighborhood appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves local transport connectivity and accessibility."
+  },
+  "4c772c61e7c7": {
+   "relevant": false,
+   "headline": "Sanctioned Individual's Real Estate Purchases Investigated",
+   "summary": "Reports detail property acquisitions in Dubai linked to foreign sanctions.",
+   "why": "This is an investigative report on specific individuals rather than general market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Involves individual legal investigations rather than market-wide changes."
   }
  }
 }

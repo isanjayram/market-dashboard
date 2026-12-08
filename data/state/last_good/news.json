@@ -16,7 +16,7 @@
    "headline": "Etihad Rail to cut Abu Dhabi-Dubai travel to 30 minutes",
    "summary": "The upcoming Etihad Rail link will reduce travel time between Abu Dhabi and Dubai to just half an hour. The project benefits from the AlMarkaz ADGM megaproject development.",
    "why": "Faster transit times between major emirates will significantly impact commuter housing demand and regional property appeal.",
-   "age_hours": 8.1,
+   "age_hours": 9.3,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -36,7 +36,7 @@
    "headline": "Abu Dhabi safe from property oversupply for five years",
    "summary": "Modon CEO states that Abu Dhabi faces no danger of residential oversupply over the next half decade. Balanced supply dynamics support long-term market stability in the capital.",
    "why": "It reassures investors about the long-term stability and health of the Abu Dhabi property market.",
-   "age_hours": 11.8,
+   "age_hours": 13.0,
    "topic": "abu dhabi"
   },
   {
@@ -55,9 +55,9 @@
    "headline": "Sharjah property deals reach $1.3bn in November",
    "summary": "Sharjah achieved $1.3bn in property transactions during November. The figures highlight ongoing activity in the emirate's property sector.",
    "why": "Provides market performance metrics for Sharjah property.",
-   "age_hours": 0.2,
+   "age_hours": 1.4,
    "topic": "sharjah",
-   "more": 1
+   "more": 2
   },
   {
    "id": "caf01ff41b89",
@@ -79,7 +79,7 @@
    "headline": "Sharjah November real estate trading hits Dh5 billion",
    "summary": "Sharjah recorded Dh5 billion across 7,421 property deals in November. This indicates strong buyer engagement in the local market.",
    "why": "Reports monthly transaction values and deal volumes.",
-   "age_hours": 0.5,
+   "age_hours": 1.7,
    "topic": "sharjah"
   },
   {
@@ -101,30 +101,8 @@
    "headline": "Buy Dubai homes remotely without office visits",
    "summary": "Dubai buyers can sign documents, pay fees, and get title deeds remotely. The DLD initiative simplifies the acquisition process.",
    "why": "Streamlines property purchasing procedures for investors.",
-   "age_hours": 1.6,
+   "age_hours": 2.8,
    "topic": "Regulation & fees"
-  },
-  {
-   "id": "dbcd5f46ede1",
-   "title": "Etihad Rail to introduce facial recognition at station gates",
-   "link": "https://gulfnews.com/uae/dubai/etihad-rail-to-introduce-facial-recognition-at-station-gates-1.500775621-1.500775621",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-08T16:02+04:00",
-   "tags": [
-    "Dubai",
-    "Transport"
-   ],
-   "teaser": "Dubai: Etihad Rail passengers could soon enter railway stations without having to take out their phones or scan their tickets, with the introduction of facial recognition technology at entry gates. Developed in collaboration between Etihad Rail and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), the technology is expected to be rolled out across all Etihad Rail pa",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves regional transport infrastructure and accessibility.",
-   "watch": false,
-   "headline": "Etihad Rail to add facial recognition at gates",
-   "summary": "Etihad Rail plans to introduce facial recognition for station entry. The system removes the need for physical tickets or phones.",
-   "why": "Enhances transport connectivity and passenger convenience.",
-   "age_hours": 1.7,
-   "topic": "etihad rail"
   },
   {
    "id": "7dd65853747a",
@@ -146,7 +124,7 @@
    "headline": "Aldar Capital secures $400m for new UAE real estate fund",
    "summary": "The investment platform raised $400 million in initial commitments. It aims to build a $1 billion portfolio targeting UAE offices and corporate housing.",
    "why": "It shows strong institutional capital flowing into UAE commercial real estate.",
-   "age_hours": 3.7,
+   "age_hours": 4.9,
    "topic": "aldar"
   },
   {
@@ -165,7 +143,7 @@
    "headline": "Dubai townhouses rise 6.3% as villa prices dip",
    "summary": "Townhouse prices increased by 6.3 percent while villa prices experienced a decline. Off-plan properties continue to drive strong market demand.",
    "why": "It provides critical valuation shifts and demand trends for residential segments.",
-   "age_hours": 19.2,
+   "age_hours": 20.4,
    "topic": "Supply & market reports"
   },
   {
@@ -184,7 +162,7 @@
    "headline": "Hong Kong surpasses Dubai in super-prime residential sales volume",
    "summary": "Hong Kong has overtaken Dubai in terms of total sales value for super-prime residential properties. The shift highlights changing capital flows in the global luxury property segment.",
    "why": "It offers competitive benchmark data for ultra-luxury property performance in global financial hubs.",
-   "age_hours": 8.1,
+   "age_hours": 9.3,
    "topic": "Supply & market reports"
   },
   {
@@ -207,17 +185,40 @@
    "headline": "RTA launches Dubai transport app on ChatGPT",
    "summary": "Commuters can plan trips and check bus times via ChatGPT. The RTA integrated the official tool for better transit access.",
    "why": "Updates public transport accessibility across the city.",
-   "age_hours": 0.5,
+   "age_hours": 1.7,
    "topic": "Infrastructure"
+  },
+  {
+   "id": "e67dd5b695f8",
+   "title": "Dubai Land Department showcases eight smart initiatives and services at GITEX GLOBAL 2026",
+   "link": "https://economymiddleeast.com/news/dubai-land-department-gitex-global-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-land-department-gitex-global-2026",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-08T16:27+04:00",
+   "tags": [
+    "artificial intelligence",
+    "dubai real estate",
+    "economy"
+   ],
+   "teaser": "Dubai Land Department (DLD) has commenced its participation in the 46th edition of GITEX GLOBAL 2026, showcasing eight digital initiatives and services that leverage artificial intelligence (AI) and official real estate data to streamline transactions, elevate the customer experience, enhance service efficiency, and promote market transparency, further strengthening Dubai\u2019s competitiveness and app",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Focuses on technological showcases rather than immediate policy changes.",
+   "watch": false,
+   "headline": "Dubai Land Department displays smart initiatives at GITEX",
+   "summary": "The DLD is showcasing eight digital initiatives at GITEX GLOBAL. These services use AI and official data to streamline transactions.",
+   "why": "Highlights digital transformation in government real estate services.",
+   "age_hours": 2.5,
+   "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 18,
- "count_fetched": 385,
+ "count_relevant": 16,
+ "count_fetched": 390,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-08T17:43+04:00",
- "saved_at": "2026-12-08T17:43+04:00"
+ "as_of": "2026-12-08T18:55+04:00",
+ "saved_at": "2026-12-08T18:55+04:00"
 }
