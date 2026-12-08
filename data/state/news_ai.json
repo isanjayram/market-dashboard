@@ -1,195 +1,4 @@
 {
- "2026-12-06": {
-  "c87844ab310d": {
-   "relevant": true,
-   "headline": "Etihad Rail sets Abu Dhabi to Liwa train schedule for 2027",
-   "summary": "Etihad Rail will operate eight daily trips for the Liwa International Festival starting December 2027. This dedicated passenger service offers families and visitors convenient travel options.",
-   "why": "Transport expansions improve regional connectivity and accessibility, indirectly supporting property attractiveness.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves regional transport connectivity and festival access."
-  },
-  "4553eb57a328": {
-   "relevant": false,
-   "headline": "Dubai GITEX 2026: Full guide to Metro and venues",
-   "summary": "A guide covering transport and parking for GITEX 2026 in Dubai.",
-   "why": "This is an event guide rather than real estate or economic news.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Event logistics do not impact property markets."
-  },
-  "cfdbaa332e88": {
-   "relevant": true,
-   "headline": "Dubai property sales hit AED 31.66 billion in November",
-   "summary": "Dubai registered AED 31.66 billion in real estate transactions during November. Average home sale values also experienced an increase.",
-   "why": "Strong transaction volumes and rising prices directly indicate robust market sentiment and demand.",
-   "category": "Supply & market reports",
-   "impact": "High",
-   "impact_reason": "Demonstrates strong market growth and rising property values."
-  },
-  "8828246c3570": {
-   "relevant": true,
-   "headline": "Etihad Rail introduces Abu Dhabi shuttle stops with discounts",
-   "summary": "Etihad Rail has launched two new shuttle bus stops in Abu Dhabi alongside a 50 percent promotional discount. These additions aim to enhance passenger transit connectivity.",
-   "why": "Transport network improvements boost regional accessibility and long-term development appeal.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances public transit options and regional connectivity."
-  },
-  "c07d2cde73f3": {
-   "relevant": true,
-   "headline": "UAE Golden Visa 2026 application guide released",
-   "summary": "A simplified guide has been published for first-time applicants seeking the UAE Golden Visa in 2026. The residency program continues to attract international property investors.",
-   "why": "Residency rules directly influence foreign investor demand and long-term real estate commitments.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Influences foreign investor residency and property demand."
-  },
-  "c7601fc5b305": {
-   "relevant": true,
-   "headline": "Dubai records $8.6 billion in November property sales",
-   "summary": "Dubai property transactions reached $8.6 billion over the course of November. This reflects continued financial momentum in the local real estate sector.",
-   "why": "Sales volume data provides essential insights into ongoing investor confidence and market health.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Highlights strong monthly real estate transaction volume."
-  },
-  "548a20633309": {
-   "relevant": false,
-   "headline": "Dubai RTA to showcase AI vehicle registration tool at Gitex",
-   "summary": "The RTA will present a new AI tool for fine payments and vehicle registration renewals.",
-   "why": "Government administrative tech updates do not affect property markets or investment.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Administrative service update with no property impact."
-  },
-  "36aa06e67bb8": {
-   "relevant": false,
-   "headline": "Dubai RTA unveils 13 AI initiatives for GITEX 2026",
-   "summary": "RTA is showcasing 13 artificial intelligence projects to enhance traffic management and mobility in Dubai.",
-   "why": "General municipal technology exhibitions do not directly impact real estate values or transactions.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Technology showcase without direct real estate relevance."
-  },
-  "1b121f3acc7f": {
-   "relevant": true,
-   "headline": "Dubai Introduces Monthly Rent Payment System",
-   "summary": "Tenants in Dubai can now utilize a new system for paying rent on a monthly basis. Details cover eligibility requirements and associated transaction fees.",
-   "why": "It directly alters rental payment structures and tenant affordability in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes tenant payment methods and affordability."
-  },
-  "901b4e0f62eb": {
-   "relevant": true,
-   "headline": "Dubai Shared Housing Law Details Individual Room Rentals",
-   "summary": "Property owners are questioning the regulations surrounding renting out individual rooms in Dubai apartments. The shared housing law outlines the legal framework for this practice.",
-   "why": "It clarifies room-by-room rental rules for apartment owners.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Affects landlord leasing strategies and rental yields."
-  },
-  "59f3fb7ac63f": {
-   "relevant": true,
-   "headline": "US Federal Reserve Anticipates Interest Rate Hikes",
-   "summary": "Policymakers at the US central bank prepare to resume rate increases following a spike in October inflation. Markets are bracing for the upcoming FOMC meeting outcomes.",
-   "why": "Global interest rate changes heavily influence local mortgage costs and pegged currency borrowing.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Drives up mortgage rates and financing costs."
-  },
-  "66a532853546": {
-   "relevant": false,
-   "headline": "Karim Benzema Invests in Dubai Real Estate Project",
-   "summary": "Football star Karim Benzema reportedly puts €20m into the Mercedes-Benz Binghatti City development in Dubai.",
-   "why": "This is a celebrity lifestyle and investment piece lacking broader market policy or regulatory news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Celebrity investment has negligible broader market impact."
-  },
-  "8ce98fe41256": {
-   "relevant": true,
-   "headline": "Etihad Rail launches Liwa festival train services",
-   "summary": "Etihad Rail introduces eight daily trips connecting Abu Dhabi and Liwa for the festival. Discounts on local shuttle buses are also available until January 3.",
-   "why": "New transport links improve regional connectivity and accessibility for Abu Dhabi residents and visitors.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances regional transport connectivity and accessibility."
-  },
-  "8db544000922": {
-   "relevant": true,
-   "headline": "Etihad Rail schedules daily Abu Dhabi to Liwa trains",
-   "summary": "Eight daily train trips will run between Abu Dhabi and Liwa for the festival until January 3.",
-   "why": "Improved railway connectivity supports regional mobility and tourism in Abu Dhabi.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Boosts regional connectivity and public transit options."
-  },
-  "9c969d7cd13b": {
-   "relevant": false,
-   "headline": "Formula One extends Abu Dhabi contract",
-   "summary": "",
-   "why": "",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": ""
-  },
-  "84586ff579dc": {
-   "relevant": false,
-   "headline": "British developer released in Dubai",
-   "summary": "",
-   "why": "",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": ""
-  },
-  "c4222f85f53f": {
-   "relevant": true,
-   "headline": "Etihad Rail sets Abu Dhabi-Liwa train schedule for 2027 festival",
-   "summary": "Etihad Rail will operate passenger services to Liwa for the upcoming international festival. The schedule supports transport access for the 2027 event.",
-   "why": "Transport links can improve regional accessibility and real estate appeal.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves regional connectivity and accessibility."
-  },
-  "b94a73fb3801": {
-   "relevant": true,
-   "headline": "RTA reveals 13 AI transport initiatives at GITEX GLOBAL 2026",
-   "summary": "Dubai's RTA introduced thirteen artificial intelligence projects to upgrade the emirate's transport network. These measures aim to streamline mobility and urban transit efficiency.",
-   "why": "Smart city upgrades directly influence urban living standards and property attractiveness.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Enhances long-term smart city mobility."
-  },
-  "ec5136061f2a": {
-   "relevant": false,
-   "headline": "British developer Ryan Cornelius released from Dubai prison after 18 years",
-   "summary": "Ryan Cornelius has been freed and returned to the UK following diplomatic efforts. He spent nearly two decades imprisoned in Dubai.",
-   "why": "This is a personal legal case and diplomatic release rather than property market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Personal legal case with no market impact."
-  },
-  "557d1bb6dc95": {
-   "relevant": false,
-   "headline": "Odisha artist shares UAE Golden Visa experience",
-   "summary": "An Odisha-born artist discusses receiving her UAE Golden Visa and her career journey.",
-   "why": "This is a personal lifestyle and achievement story rather than significant real estate or economic news.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Personal profile with no broader market impact."
-  },
-  "0650e5329873": {
-   "relevant": false,
-   "headline": "Karim Benzema invests in Dubai real estate",
-   "summary": "Football star Karim Benzema has put €20 million into Dubai residential apartments.",
-   "why": "Celebrity property investments do not constitute market-moving news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Celebrity purchase has minimal market impact"
-  }
- },
  "2026-12-07": {
   "a6a4f36b11e4": {
    "relevant": true,
@@ -469,6 +278,170 @@
    "category": "Supply & market reports",
    "impact": "Low",
    "impact_reason": "Foreign market comparison irrelevant to Dubai property."
+  }
+ },
+ "2026-12-08": {
+  "87609d4aa4b8": {
+   "relevant": true,
+   "headline": "Abu Dhabi safe from property oversupply for five years",
+   "summary": "Modon CEO states that Abu Dhabi faces no danger of residential oversupply over the next half decade. Balanced supply dynamics support long-term market stability in the capital.",
+   "why": "It reassures investors about the long-term stability and health of the Abu Dhabi property market.",
+   "category": "Macro & geopolitics",
+   "impact": "High",
+   "impact_reason": "Protects investor sentiment and validates long-term capital allocation."
+  },
+  "6881ea154049": {
+   "relevant": true,
+   "headline": "Sharjah hits Dh5 billion in November real estate transactions",
+   "summary": "Sharjah's property sector maintained strong momentum last month with 7,421 deals worth Dh5 billion. Diverse offerings and steady demand for high-value assets drove the strong monthly performance.",
+   "why": "It highlights robust trading volumes and ongoing investor interest in the Sharjah property market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong regional market activity and high transaction values."
+  },
+  "aa5ee8f8a773": {
+   "relevant": false,
+   "headline": "Sharjah Ruler orders immediate handover of ready-built home",
+   "summary": "Sharjah Ruler orders immediate handover of ready-built home to Emirati family in Kalba.",
+   "why": "It is a localized welfare allocation rather than a general market or developer news item.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Individual welfare grant with no broader market impact."
+  },
+  "232ee0ebc88d": {
+   "relevant": true,
+   "headline": "Sharjah partially opens access roads to Etihad Rail station",
+   "summary": "New access roads leading to the University City Etihad Rail station in Sharjah are now partially open. This marks progress in connecting the emirate to the upcoming national rail network.",
+   "why": "Improved transport links enhance connectivity and can positively influence nearby property values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Boosts regional connectivity and enhances local real estate appeal."
+  },
+  "4cbc046d78b9": {
+   "relevant": false,
+   "headline": "Global stock markets mixed amid AI fears and Fed decision",
+   "summary": "Global stock markets traded mixed on Tuesday as Asian and European equities recovered from a tech selloff. Investors are reassessing AI investments ahead of the final U.S. Federal Reserve meeting.",
+   "why": "It covers international stock market movements rather than local property or mortgage news.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "General global equity news with no direct local property link."
+  },
+  "76ca1755b437": {
+   "relevant": true,
+   "headline": "Etihad Rail to cut Abu Dhabi-Dubai travel to 30 minutes",
+   "summary": "The upcoming Etihad Rail link will reduce travel time between Abu Dhabi and Dubai to just half an hour. The project benefits from the AlMarkaz ADGM megaproject development.",
+   "why": "Faster transit times between major emirates will significantly impact commuter housing demand and regional property appeal.",
+   "category": "Infrastructure",
+   "impact": "High",
+   "impact_reason": "Major transport milestone that will reshape regional real estate demand."
+  },
+  "a490a3ad9831": {
+   "relevant": true,
+   "headline": "Hong Kong surpasses Dubai in super-prime residential sales volume",
+   "summary": "Hong Kong has overtaken Dubai in terms of total sales value for super-prime residential properties. The shift highlights changing capital flows in the global luxury property segment.",
+   "why": "It offers competitive benchmark data for ultra-luxury property performance in global financial hubs.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides valuable comparative intelligence on global luxury property sales."
+  },
+  "51e081399d87": {
+   "relevant": true,
+   "headline": "November Sharjah real estate trading hits Dhs5b",
+   "summary": "Sharjah real estate trading reaches Dhs5b in November.",
+   "why": "It confirms strong monthly liquidity and trading volume within the emirate's property sector.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Reiterates existing transaction data without altering market conditions."
+  },
+  "7dd65853747a": {
+   "relevant": true,
+   "headline": "Aldar Capital secures $400m for new UAE real estate fund",
+   "summary": "The investment platform raised $400 million in initial commitments. It aims to build a $1 billion portfolio targeting UAE offices and corporate housing.",
+   "why": "It shows strong institutional capital flowing into UAE commercial real estate.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Boosts commercial property investments and portfolio expansion."
+  },
+  "ed35037c83a9": {
+   "relevant": true,
+   "headline": "Azizi's Dubai Creek luxury development nearing completion",
+   "summary": "Azizi's luxury project located in Dubai Creek is close to being finished. This brings new high-end units near delivery.",
+   "why": "It highlights upcoming luxury supply deliveries in a key area.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Signals impending delivery of luxury inventory."
+  },
+  "1a0c306baf73": {
+   "relevant": true,
+   "headline": "Abu Dhabi emerges as a new hub for property investment",
+   "summary": "The capital is shifting the geography of property investments in the Emirates. Investors are increasingly looking at new areas across Abu Dhabi.",
+   "why": "It highlights shifting buyer geographic focus within the UAE market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Identifies emerging geographic investment trends."
+  },
+  "e47c261abb6f": {
+   "relevant": false,
+   "headline": "Experts warn sensational social media property marketing hurts trust",
+   "summary": "Industry experts warn that over-the-top social media advertising damages credibility and investor trust in Dubai. Sensationalized promotions could harm market perception.",
+   "why": "It is an opinion piece about marketing tactics rather than hard market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Purely opinionated marketing commentary with no direct market shift."
+  },
+  "458cd2e03fc2": {
+   "relevant": true,
+   "headline": "Dubai townhouses rise 6.3% as villa prices dip",
+   "summary": "Townhouse prices increased by 6.3 percent while villa prices experienced a decline. Off-plan properties continue to drive strong market demand.",
+   "why": "It provides critical valuation shifts and demand trends for residential segments.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides vital valuation trends for residential property segments."
+  },
+  "5b5fcd5c7371": {
+   "relevant": true,
+   "headline": "Dubai developers offer Black Friday perks like zero DLD fees",
+   "summary": "Homebuyers are receiving promotional incentives such as gold bars, holidays, and waived DLD fees. Developers are utilizing aggressive campaigns to attract buyers.",
+   "why": "It reflects current developer promotional strategies and buying incentives.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Demonstrates temporary promotional incentives rather than structural changes."
+  },
+  "88597357745b": {
+   "relevant": false,
+   "headline": "Sanctioned Zimbabwean tycoon's wife bought Dubai apartments",
+   "summary": "The wife of a sanctioned Zimbabwean tycoon purchased 22 Dubai apartments shortly before facing US sanctions herself. The report highlights historical property acquisitions by foreign figures.",
+   "why": "It is a crime and investigative report rather than relevant market or economic news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Crime reporting without direct impact on standard property transactions."
+  },
+  "2cba0d80f1a6": {
+   "relevant": false,
+   "headline": "Immersive tech reshapes UAE real estate with AR and VR",
+   "summary": "The UAE property sector is increasingly adopting augmented and virtual reality technologies. AR and VR markets are surging toward major financial milestones.",
+   "why": "It is a technology trend piece rather than a primary real estate market update.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Focuses on tech adoption trends rather than core market drivers."
+  },
+  "dde7c6578bbe": {
+   "relevant": false,
+   "headline": "Mangalore Property Summit",
+   "summary": "Dubai developers are heading to Mangalore for an investment event on December 18.",
+   "why": "This is an overseas promotional event rather than core local property news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Overseas promotional event with no local market impact."
+  },
+  "413f6630fd17": {
+   "relevant": false,
+   "headline": "Canopy Dubai The Greens Opens",
+   "summary": "A new Canopy hotel has opened within The Greens neighborhood in the UAE.",
+   "why": "This reports on hospitality development rather than residential real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Hospitality opening does not directly affect residential property."
   }
  }
 }

@@ -3722,5 +3722,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"76ca1755b437": {
+"id": "76ca1755b437",
+"title": "Etihad Rail to cut Abu Dhabi-Dubai travel to 30 minutes",
+"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaUV4QjVPQVFFN2g2clRvcWJ4b1otNzJvSnY4YjY2N2hWUGh3T2V4UWd3VnNCYnA0QTZVb193R1E0UUphYXVWMGFuUEh3eEdsX21jTlJCeXR2cXRKZlB5UTNwN0stRUJPRG1VbWYwMHByRDFaMVhfNTdKUEN3T3NmUjQwREZXRlJBV05na3ZxWnhWWEJmcmlaOWN1X01aUk93bElNdmRSdV9OaTJTamY4WXdiRTdhMC0yQ29lSmU1empDMmtxWU1SaUdqX1ZYQnNWcHpTNmtFX2pXNzVlazFESmRsWW5nOU9kVXlNV2ZIaXFDNmdYcDNDVklmZ9IB-wFBVV95cUxQaUV4QjVPQVFFN2g2clRvcWJ4b1otNzJvSnY4YjY2N2hWUGh3T2V4UWd3VnNCYnA0QTZVb193R1E0UUphYXVWMGFuUEh3eEdsX21jTlJCeXR2cXRKZlB5UTNwN0stRUJPRG1VbWYwMHByRDFaMVhfNTdKUEN3T3NmUjQwREZXRlJBV05na3ZxWnhWWEJmcmlaOWN1X01aUk93bElNdmRSdV9OaTJTamY4WXdiRTdhMC0yQ29lSmU1empDMmtxWU1SaUdqX1ZYQnNWcHpTNmtFX2pXNzVlazFESmRsWW5nOU9kVXlNV2ZIaXFDNmdYcDNDVklmZw?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-08T09:38+04:00",
+"first_seen": "2026-12-08",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"232ee0ebc88d": {
+"id": "232ee0ebc88d",
+"title": "Sharjah partially opens access roads to Etihad Rail station",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUtuZG14WUhVdFpfc3BqdGNROWFYWGZCdUtEOXlHNUhxaFJfMnlmN0tUX0tEbi1HeThVMEh3dnl0VHViWmUxU0w0X0hJdkFSX0MzS0ZkeXpYZ2FGM2dKNzNZaG9OLVFfaTBZeVdXN255by04cm91cTAtRVgtRFBLTkxQblNWbnRpUlF0b3VfUEFqQzUtUzZiOVNRMHlFUTRNdk1UVGtEMUM3WEVlZl9WWk5MNms2TEtuOVhPVExROEhCRVloNUdsOGxVemE0OHdaTTVUaGl30gHWAUFVX3lxTE11S25kbXhZSFV0Wl9zcGp0Y1E5YVhYZkJ1S0Q5eUc1SHFoUl8yeWY3S1RfS0RuLUd5OFUwSHd2eXRUdWJaZTFTTDRfSEl2QVJfQzNLRmR5elhnYUYzZ0o3M1lob04tUV9pMFl5V1c3bnlvLThyb3VxMC1FWC1EUEtOTFBuU1ZudGlSUXRvdV9QQWpDNS1TNmI5U1EweUVRNE12TVRUa0QxQzdYRWVmX1ZaTkw2azZMS245WE9UTFE4SEJFWWg1R2w4bFV6YTQ4d1pNNVRoaXc?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-07T17:16+04:00",
+"first_seen": "2026-12-08",
+"kind": "Infrastructure",
+"region": "Sharjah",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
