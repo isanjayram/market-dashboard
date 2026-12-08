@@ -442,6 +442,87 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Hospitality opening does not directly affect residential property."
+  },
+  "b0a6966ce06f": {
+   "relevant": true,
+   "headline": "Sharjah property deals reach $1.3bn in November",
+   "summary": "Sharjah achieved $1.3bn in property transactions during November. The figures highlight ongoing activity in the emirate's property sector.",
+   "why": "Provides market performance metrics for Sharjah property.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects regional market activity and investment volume."
+  },
+  "caf01ff41b89": {
+   "relevant": true,
+   "headline": "Sharjah November real estate trading hits Dh5 billion",
+   "summary": "Sharjah recorded Dh5 billion across 7,421 property deals in November. This indicates strong buyer engagement in the local market.",
+   "why": "Reports monthly transaction values and deal volumes.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates robust demand and transaction scale."
+  },
+  "fc27cb176dc2": {
+   "relevant": true,
+   "headline": "Buy Dubai homes remotely without office visits",
+   "summary": "Dubai buyers can sign documents, pay fees, and get title deeds remotely. The DLD initiative simplifies the acquisition process.",
+   "why": "Streamlines property purchasing procedures for investors.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves transaction efficiency and buyer convenience."
+  },
+  "dbcd5f46ede1": {
+   "relevant": true,
+   "headline": "Etihad Rail to add facial recognition at gates",
+   "summary": "Etihad Rail plans to introduce facial recognition for station entry. The system removes the need for physical tickets or phones.",
+   "why": "Enhances transport connectivity and passenger convenience.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves regional transport infrastructure and accessibility."
+  },
+  "b229b5e4a19e": {
+   "relevant": true,
+   "headline": "Sharjah November property trading totals AED 5 billion",
+   "summary": "Sharjah real estate trading reached AED 5 billion in November. The figures emphasize steady activity within the emirate.",
+   "why": "Tracks aggregate trading volume in the local market.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Supplies routine market performance data."
+  },
+  "aa4a564b433f": {
+   "relevant": true,
+   "headline": "RTA launches Dubai transport app on ChatGPT",
+   "summary": "Commuters can plan trips and check bus times via ChatGPT. The RTA integrated the official tool for better transit access.",
+   "why": "Updates public transport accessibility across the city.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Enhances transit convenience without directly altering property values."
+  },
+  "e67dd5b695f8": {
+   "relevant": true,
+   "headline": "Dubai Land Department displays smart initiatives at GITEX",
+   "summary": "The DLD is showcasing eight digital initiatives at GITEX GLOBAL. These services use AI and official data to streamline transactions.",
+   "why": "Highlights digital transformation in government real estate services.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Focuses on technological showcases rather than immediate policy changes."
+  },
+  "e359c398ff78": {
+   "relevant": false,
+   "headline": "Immersive tech reshapes UAE real estate",
+   "summary": "AR and VR markets are surging toward multi-billion-dollar milestones. Immersive technology is increasingly influencing property presentation.",
+   "why": "Discusses broad technology trends rather than concrete market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General industry trend without direct market impact."
+  },
+  "fff588783c6f": {
+   "relevant": true,
+   "headline": "Dubai Developers Head to Mangaluru for Investment Summit",
+   "summary": "Top UAE real estate developers will showcase properties in Mangaluru on December 18. The event aims to connect overseas buyers with Dubai property opportunities.",
+   "why": "This event targets nonresident Indian investors looking to purchase real estate in Dubai.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Encourages foreign investment without altering local market fundamentals."
   }
  }
 }

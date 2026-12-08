@@ -3766,5 +3766,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"dbcd5f46ede1": {
+"id": "dbcd5f46ede1",
+"title": "Etihad Rail to add facial recognition at gates",
+"link": "https://gulfnews.com/uae/dubai/etihad-rail-to-introduce-facial-recognition-at-station-gates-1.500775621-1.500775621",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-08T16:02+04:00",
+"first_seen": "2026-12-08",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
