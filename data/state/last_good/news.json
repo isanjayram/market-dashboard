@@ -16,7 +16,7 @@
    "headline": "Etihad Rail to cut Abu Dhabi-Dubai travel to 30 minutes",
    "summary": "The upcoming Etihad Rail link will reduce travel time between Abu Dhabi and Dubai to just half an hour. The project benefits from the AlMarkaz ADGM megaproject development.",
    "why": "Faster transit times between major emirates will significantly impact commuter housing demand and regional property appeal.",
-   "age_hours": 9.3,
+   "age_hours": 10.0,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -36,7 +36,7 @@
    "headline": "Abu Dhabi safe from property oversupply for five years",
    "summary": "Modon CEO states that Abu Dhabi faces no danger of residential oversupply over the next half decade. Balanced supply dynamics support long-term market stability in the capital.",
    "why": "It reassures investors about the long-term stability and health of the Abu Dhabi property market.",
-   "age_hours": 13.0,
+   "age_hours": 13.7,
    "topic": "abu dhabi"
   },
   {
@@ -55,7 +55,7 @@
    "headline": "Sharjah property deals reach $1.3bn in November",
    "summary": "Sharjah achieved $1.3bn in property transactions during November. The figures highlight ongoing activity in the emirate's property sector.",
    "why": "Provides market performance metrics for Sharjah property.",
-   "age_hours": 1.4,
+   "age_hours": 2.1,
    "topic": "sharjah",
    "more": 2
   },
@@ -79,8 +79,53 @@
    "headline": "Sharjah November real estate trading hits Dh5 billion",
    "summary": "Sharjah recorded Dh5 billion across 7,421 property deals in November. This indicates strong buyer engagement in the local market.",
    "why": "Reports monthly transaction values and deal volumes.",
-   "age_hours": 1.7,
+   "age_hours": 2.3,
    "topic": "sharjah"
+  },
+  {
+   "id": "e9e2ac4d1bc2",
+   "title": "Pay monthly rent, sell property online: Dubai launches 8 new AI services at Gitex 2026",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDdBOGw2V093SkpZandlYmt2bGxLaVRBeEZ2UGdkQjNhTGFGR0Nma3FNUTVvb3ExVW1yVU0xUlVYbFJqdkp0bWNzYlR2OTNnOF9Hb3pxYWxfN3FXMFJxQ2hsTTJOWEtGaXBwaXNQOUJhc3NTNWZtaGFuUVJ5dWR5bllyRTJCY2puemFLcHB4TTE5cjRWcFByOFFsU25UbW1rZUtFd9IBrAFBVV95cUxOY2VUSktweVBGNGVuZktRSkdxcnlidFNkWEJuM283Uk9LaDVjUXlLV1g0LVU0cmRHVU9NUmJLcEptbFZlVGVMbFBVaTIzeHlHWXZoNklmdWRjaUJNT0Z3YmZJTDVYSFhSbEJkZG44b1k2RHI1UTVPZ2U2dmUxRmJSaG45YzZHdjE3eWtFVlJLRGZES2lYOHl6VWY0OWxsd211SWpuX3dNVlhzX0pp?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-08T19:11+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Streamlines transactions and enhances overall tenant convenience.",
+   "watch": false,
+   "also": [
+    "Khaleej Times"
+   ],
+   "headline": "Dubai debuts eight new AI tools for monthly rent and online sales",
+   "summary": "Gitex 2026 featured eight new artificial intelligence services aimed at streamlining monthly rental payments and digital property transactions.",
+   "why": "Digital tools and monthly payment structures directly impact tenant convenience and transaction volumes.",
+   "age_hours": 0.4,
+   "topic": "rent"
+  },
+  {
+   "id": "4a9c8b06cabc",
+   "title": "Gitex 2026: Dubai's rental court gets an AI assistant called 'Fateen'",
+   "link": "https://gulfnews.com/business/gitex-2026-dubais-rental-court-gets-an-ai-assistant-called-fateen-1.500775881",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-08T19:06+04:00",
+   "tags": [
+    "Business",
+    "Dubai"
+   ],
+   "teaser": "Dubai's Rental Disputes Centre (RDC) has launched Fateen, an AI assistant that prepares case summaries and legal research for judges. Judge Yousef Al Mansouri, Senior First Instance Judge at the centre, told Gulf News the tool could cut processing time by about 90 percent. The RDC launched the system at Gitex Global 2026 on December 8. Fateen means clever or perceptive in Arabic. The RDC built it ",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Accelerates legal processes and improves rental market transparency.",
+   "watch": false,
+   "headline": "Rental Disputes Centre introduces AI legal assistant 'Fateen'",
+   "summary": "The RDC rolled out Fateen to handle case research and cut processing times by roughly 90 percent.",
+   "why": "Faster dispute resolution improves transparency and confidence within the rental market.",
+   "age_hours": 0.5,
+   "topic": "Regulation & fees",
+   "more": 1
   },
   {
    "id": "fc27cb176dc2",
@@ -101,7 +146,7 @@
    "headline": "Buy Dubai homes remotely without office visits",
    "summary": "Dubai buyers can sign documents, pay fees, and get title deeds remotely. The DLD initiative simplifies the acquisition process.",
    "why": "Streamlines property purchasing procedures for investors.",
-   "age_hours": 2.8,
+   "age_hours": 3.4,
    "topic": "Regulation & fees"
   },
   {
@@ -124,8 +169,27 @@
    "headline": "Aldar Capital secures $400m for new UAE real estate fund",
    "summary": "The investment platform raised $400 million in initial commitments. It aims to build a $1 billion portfolio targeting UAE offices and corporate housing.",
    "why": "It shows strong institutional capital flowing into UAE commercial real estate.",
-   "age_hours": 4.9,
+   "age_hours": 5.6,
    "topic": "aldar"
+  },
+  {
+   "id": "d8e9746e4ad1",
+   "title": "Dubai Metro Blue Line: What the new trains will look like ahead of 2029 opening",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVBsc1lZcEU5d3BJUHU3d1pkaGUtR3RvNGFiMkpJWmdxdGhFbGhvRXptTmF1a1VXLTF5R3kyX1VSdGpZRW9UM3Q0ei14WEg5MkMxd054TG9hV2ozR2FoeU9UV1dCUXJUbUw3OTAwNjRfRkVEMWVIQ3NlYjE2VzM3YXY1TW5SREF0VEFuSDFaSUE4NkhfUGg3czZfb2VDUTU0aVB1NDUtdW8taV9wX3l1NExRRHhsamh1LXhrSHJxSQ?oc=5",
+   "source": "Construction Week Online",
+   "kind": "search",
+   "published": "2026-12-08T13:29+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves community connectivity and boosts nearby property values.",
+   "watch": false,
+   "headline": "Dubai Metro Blue Line set for 2029 launch with new trains",
+   "summary": "Design details for the upcoming Dubai Metro Blue Line trains have been revealed ahead of the scheduled 2029 opening.",
+   "why": "New transit lines typically boost property values and demand in connected communities.",
+   "age_hours": 6.1,
+   "topic": "blue line"
   },
   {
    "id": "458cd2e03fc2",
@@ -143,82 +207,17 @@
    "headline": "Dubai townhouses rise 6.3% as villa prices dip",
    "summary": "Townhouse prices increased by 6.3 percent while villa prices experienced a decline. Off-plan properties continue to drive strong market demand.",
    "why": "It provides critical valuation shifts and demand trends for residential segments.",
-   "age_hours": 20.4,
+   "age_hours": 21.1,
    "topic": "Supply & market reports"
-  },
-  {
-   "id": "a490a3ad9831",
-   "title": "Hong Kong overtakes Dubai in super-prime residential sales value",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSEZnSzAzM21NTjl6LWFSRmtlUVI2TldSbHlGTEhjRlo3dXpZMWlyLVNEd0xpWmhNVXVSTkotQUt0VE5paVN2UXl4bTRjNmVoY2pmVmZZNTM0UXFNRFBPcEx0OWVIbnNwUjZ5VjlzV3c5a2g2N0pUSFF4Y3JLNlBVMTlpY0xkY2oxSnV0M1VFQTJFUW9iSHV0YnZsRlhFekJvWXNhUWNwQTZERmZN?oc=5",
-   "source": "Real Estate Asia",
-   "kind": "search",
-   "published": "2026-12-08T09:36+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides valuable comparative intelligence on global luxury property sales.",
-   "watch": false,
-   "headline": "Hong Kong surpasses Dubai in super-prime residential sales volume",
-   "summary": "Hong Kong has overtaken Dubai in terms of total sales value for super-prime residential properties. The shift highlights changing capital flows in the global luxury property segment.",
-   "why": "It offers competitive benchmark data for ultra-luxury property performance in global financial hubs.",
-   "age_hours": 9.3,
-   "topic": "Supply & market reports"
-  },
-  {
-   "id": "aa4a564b433f",
-   "title": "RTA Dubai App launches on ChatGPT for bus times, journeys",
-   "link": "https://gulfnews.com/uae/dubai/rta-dubai-app-launches-on-chatgpt-for-bus-times-journeys-1.500775733",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-08T17:16+04:00",
-   "tags": [
-    "Dubai",
-    "Transport",
-    "Technology"
-   ],
-   "teaser": "Dubai commuters can now plan public transport journeys, check bus arrival times and find nearby transport facilities through ChatGPT, after the Roads and Transport Authority (RTA) launched an official app on the platform. The RTA said on Tuesday, December 8 that it is the first transport authority in the world to launch an official app on ChatGPT. The authority said the move advances its efforts t",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Enhances transit convenience without directly altering property values.",
-   "watch": false,
-   "headline": "RTA launches Dubai transport app on ChatGPT",
-   "summary": "Commuters can plan trips and check bus times via ChatGPT. The RTA integrated the official tool for better transit access.",
-   "why": "Updates public transport accessibility across the city.",
-   "age_hours": 1.7,
-   "topic": "Infrastructure"
-  },
-  {
-   "id": "e67dd5b695f8",
-   "title": "Dubai Land Department showcases eight smart initiatives and services at GITEX GLOBAL 2026",
-   "link": "https://economymiddleeast.com/news/dubai-land-department-gitex-global-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-land-department-gitex-global-2026",
-   "source": "Economy Middle East",
-   "kind": "outlet",
-   "published": "2026-12-08T16:27+04:00",
-   "tags": [
-    "artificial intelligence",
-    "dubai real estate",
-    "economy"
-   ],
-   "teaser": "Dubai Land Department (DLD) has commenced its participation in the 46th edition of GITEX GLOBAL 2026, showcasing eight digital initiatives and services that leverage artificial intelligence (AI) and official real estate data to streamline transactions, elevate the customer experience, enhance service efficiency, and promote market transparency, further strengthening Dubai\u2019s competitiveness and app",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Focuses on technological showcases rather than immediate policy changes.",
-   "watch": false,
-   "headline": "Dubai Land Department displays smart initiatives at GITEX",
-   "summary": "The DLD is showcasing eight digital initiatives at GITEX GLOBAL. These services use AI and official data to streamline transactions.",
-   "why": "Highlights digital transformation in government real estate services.",
-   "age_hours": 2.5,
-   "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 16,
- "count_fetched": 390,
+ "count_relevant": 19,
+ "count_fetched": 395,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-08T18:55+04:00",
- "saved_at": "2026-12-08T18:55+04:00"
+ "as_of": "2026-12-08T19:36+04:00",
+ "saved_at": "2026-12-08T19:36+04:00"
 }

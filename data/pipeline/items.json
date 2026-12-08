@@ -3788,5 +3788,32 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"d8e9746e4ad1": {
+"id": "d8e9746e4ad1",
+"title": "Dubai Metro Blue Line set for 2029 launch with new trains",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVBsc1lZcEU5d3BJUHU3d1pkaGUtR3RvNGFiMkpJWmdxdGhFbGhvRXptTmF1a1VXLTF5R3kyX1VSdGpZRW9UM3Q0ei14WEg5MkMxd054TG9hV2ozR2FoeU9UV1dCUXJUbUw3OTAwNjRfRkVEMWVIQ3NlYjE2VzM3YXY1TW5SREF0VEFuSDFaSUE4NkhfUGg3czZfb2VDUTU0aVB1NDUtdW8taV9wX3l1NExRRHhsamh1LXhrSHJxSQ?oc=5",
+"source": "Construction Week Online",
+"category": "Infrastructure",
+"published": "2026-12-08T13:29+04:00",
+"first_seen": "2026-12-08",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Blue Line",
+"status": "under construction; opens 9 Sep 2029 (14 stations)",
+"source": "Khaleej Times",
+"url": "https://www.khaleejtimes.com/uae/transport/dubai-metro-blue-line-to-be-completed-september-9-2029-rta-announces"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": "Dubai",
+"type": null,
+"launch_date": "2029",
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

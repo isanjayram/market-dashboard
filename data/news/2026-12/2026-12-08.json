@@ -326,5 +326,51 @@
 "impact_reason": "Improves local transport connectivity and accessibility.",
 "watch": true,
 "topic": "sharjah"
+},
+{
+"id": "e9e2ac4d1bc2",
+"headline": "Dubai debuts eight new AI tools for monthly rent and online sales",
+"summary": "Gitex 2026 featured eight new artificial intelligence services aimed at streamlining monthly rental payments and digital property transactions.",
+"why": "Digital tools and monthly payment structures directly impact tenant convenience and transaction volumes.",
+"source": "Khaleej Times",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDdBOGw2V093SkpZandlYmt2bGxLaVRBeEZ2UGdkQjNhTGFGR0Nma3FNUTVvb3ExVW1yVU0xUlVYbFJqdkp0bWNzYlR2OTNnOF9Hb3pxYWxfN3FXMFJxQ2hsTTJOWEtGaXBwaXNQOUJhc3NTNWZtaGFuUVJ5dWR5bllyRTJCY2puemFLcHB4TTE5cjRWcFByOFFsU25UbW1rZUtFd9IBrAFBVV95cUxOY2VUSktweVBGNGVuZktRSkdxcnlidFNkWEJuM283Uk9LaDVjUXlLV1g0LVU0cmRHVU9NUmJLcEptbFZlVGVMbFBVaTIzeHlHWXZoNklmdWRjaUJNT0Z3YmZJTDVYSFhSbEJkZG44b1k2RHI1UTVPZ2U2dmUxRmJSaG45YzZHdjE3eWtFVlJLRGZES2lYOHl6VWY0OWxsd211SWpuX3dNVlhzX0pp?oc=5",
+"published": "2026-12-08T19:11+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Streamlines transactions and enhances overall tenant convenience.",
+"watch": false,
+"also": [
+"Khaleej Times"
+],
+"topic": "rent"
+},
+{
+"id": "4a9c8b06cabc",
+"headline": "Rental Disputes Centre introduces AI legal assistant 'Fateen'",
+"summary": "The RDC rolled out Fateen to handle case research and cut processing times by roughly 90 percent.",
+"why": "Faster dispute resolution improves transparency and confidence within the rental market.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/business/gitex-2026-dubais-rental-court-gets-an-ai-assistant-called-fateen-1.500775881",
+"published": "2026-12-08T19:06+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Accelerates legal processes and improves rental market transparency.",
+"watch": false,
+"more": 1,
+"topic": "Regulation & fees"
+},
+{
+"id": "d8e9746e4ad1",
+"headline": "Dubai Metro Blue Line set for 2029 launch with new trains",
+"summary": "Design details for the upcoming Dubai Metro Blue Line trains have been revealed ahead of the scheduled 2029 opening.",
+"why": "New transit lines typically boost property values and demand in connected communities.",
+"source": "Construction Week Online",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVBsc1lZcEU5d3BJUHU3d1pkaGUtR3RvNGFiMkpJWmdxdGhFbGhvRXptTmF1a1VXLTF5R3kyX1VSdGpZRW9UM3Q0ei14WEg5MkMxd054TG9hV2ozR2FoeU9UV1dCUXJUbUw3OTAwNjRfRkVEMWVIQ3NlYjE2VzM3YXY1TW5SREF0VEFuSDFaSUE4NkhfUGg3czZfb2VDUTU0aVB1NDUtdW8taV9wX3l1NExRRHhsamh1LXhrSHJxSQ?oc=5",
+"published": "2026-12-08T13:29+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Improves community connectivity and boosts nearby property values.",
+"watch": false,
+"topic": "blue line"
 }
 ]

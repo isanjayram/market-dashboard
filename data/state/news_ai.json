@@ -541,6 +541,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Involves individual legal investigations rather than market-wide changes."
+  },
+  "d8e9746e4ad1": {
+   "relevant": true,
+   "headline": "Dubai Metro Blue Line set for 2029 launch with new trains",
+   "summary": "Design details for the upcoming Dubai Metro Blue Line trains have been revealed ahead of the scheduled 2029 opening.",
+   "why": "New transit lines typically boost property values and demand in connected communities.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves community connectivity and boosts nearby property values."
+  },
+  "e9e2ac4d1bc2": {
+   "relevant": true,
+   "headline": "Dubai debuts eight new AI tools for monthly rent and online sales",
+   "summary": "Gitex 2026 featured eight new artificial intelligence services aimed at streamlining monthly rental payments and digital property transactions.",
+   "why": "Digital tools and monthly payment structures directly impact tenant convenience and transaction volumes.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Streamlines transactions and enhances overall tenant convenience."
+  },
+  "4a9c8b06cabc": {
+   "relevant": true,
+   "headline": "Rental Disputes Centre introduces AI legal assistant 'Fateen'",
+   "summary": "The RDC rolled out Fateen to handle case research and cut processing times by roughly 90 percent.",
+   "why": "Faster dispute resolution improves transparency and confidence within the rental market.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Accelerates legal processes and improves rental market transparency."
   }
  }
 }
