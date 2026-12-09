@@ -523,6 +523,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Award announcements do not affect market fundamentals or buyer costs."
+  },
+  "5f79df7e0857": {
+   "relevant": true,
+   "headline": "Zimbabwean Tycoon's Wife Invests Millions in Dubai Real Estate",
+   "summary": "A Zimbabwean tycoon's spouse reportedly purchased apartments in Dubai valued at fifteen million US dollars. The transaction highlights continued high-net-worth capital inflows into the local market.",
+   "why": "It highlights significant foreign investment from high-net-worth individuals into local real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Single luxury purchase with minimal wider market effect."
+  },
+  "67afbc9298ce": {
+   "relevant": true,
+   "headline": "Abu Dhabi Plans Massive Robot Deployment in Residential Areas",
+   "summary": "Abu Dhabi will introduce 330 robots across various residential communities by the year 2027. This initiative aims to enhance neighborhood services and technological integration.",
+   "why": "It shows regional infrastructure and community management technology advancements.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Community tech upgrade with limited direct property impact."
+  },
+  "fbdabdf16e81": {
+   "relevant": true,
+   "headline": "Scrutiny Surrounds Dubai Property Purchases Linked to Sanctioned Tycoon",
+   "summary": "Questions have emerged regarding the funding sources behind a fifteen million dollar Dubai property acquisition. The investments are tied to a sanctioned Zimbabwean businessman and his family.",
+   "why": "It addresses compliance and background scrutiny on foreign capital entering the market.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Highlights regulatory scrutiny on foreign buyer fund sources."
   }
  }
 }

@@ -1,27 +1,6 @@
 {
  "top": [
   {
-   "id": "96e0c5d6ed0e",
-   "title": "Corporate Housing providers expand searches amid falling rents and record supply",
-   "link": "https://gulfnews.com/gn-focus/company-news/corporate-housing-providers-expand-searches-amid-falling-rents-and-record-supply-1.500777062",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-09T15:41+04:00",
-   "tags": [
-    "Company News"
-   ],
-   "teaser": "Dubai\u2019s rental market has moved in tenants\u2019 favour for the first time in several years, and corporate housing providers that source accommodation for employers and universities are widening their property searches in response. Average rents across the emirate fell 5.2 per cent in the 12 months to September 2026, with apartment rents down 5.3 per cent, according to JLL\u2019s Living Market Dynamics repo",
-   "category": "Supply & market reports",
-   "impact": "High",
-   "impact_reason": "Reflects shifting rental trends and rising housing supply.",
-   "watch": false,
-   "headline": "Corporate housing providers expand searches as Dubai rents drop",
-   "summary": "Tenant conditions improve as average Dubai rents decline by 5.2 percent annually. Corporate providers are now broadening their property searches across the emirate.",
-   "why": "It shows a significant shift in market dynamics and rental pricing.",
-   "age_hours": 3.9,
-   "topic": "rents"
-  },
-  {
    "id": "acf13d6d982f",
    "title": "$1.36bln in Sharjah real estate trading in November",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUNXa3Z5Qk5LcVJxYzAwUEEyNXNIdW50RF9BVGNDVWMzbWVlSm5UdFdvVnVNc3BBTXJDdU56dGpkX3ZmMEJCeTdDSWk5N0RvNlpWVHlNSDJhLVh3aDF6U2hESlc0LXR6dEpHaGtENnQ0V1FYQ01mUG5DT1RYZFB6TzlFYjFXRlI0VVVLeVRrRE5kbUJNODZHLVdmek5rb1k2cUZwdElSNkNRSXF2NDNj?oc=5",
@@ -41,7 +20,7 @@
    "headline": "Sharjah Property Trading Reaches $1.36 Billion in November",
    "summary": "Sharjah recorded $1.36 billion worth of property transactions during November. The figures highlight ongoing activity in the emirate's real estate sector.",
    "why": "It provides valuable data on regional property market performance.",
-   "age_hours": 11.2,
+   "age_hours": 13.0,
    "topic": "sharjah",
    "more": 1
   },
@@ -61,27 +40,8 @@
    "headline": "Sharjah property transactions hit $1.36bn in November",
    "summary": "Sharjah's real estate sector recorded $1.36 billion in transactions during November. Key performing areas within the emirate were also highlighted.",
    "why": "It provides valuable data on regional property market performance.",
-   "age_hours": 19.3,
+   "age_hours": 21.1,
    "topic": "sharjah"
-  },
-  {
-   "id": "de21c975f4f4",
-   "title": "Dubai South and Palm Jumeirah villas lead resale price growth in 2026",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHdwVnpMWTVKWWpFQUdFbzQtSDFJSU55X0xxRTZWbkhSMlJqSGRwTUlKYkhtMmF3RmJRNXRGcjFvU3Vpb3Z2U3dtTW14Wk1vYThiQ1VPcnFxck85ZWV4VzBsandCWFRvdGdUNDBzOHJfV3V3b1hHQ3RMZkVxSTFRZkNXdWlTSGhmN3ZOeTJqcWZYekJkazdDYV9KVVFpb19NYUVYSWc2ZDUxc242bUtlRHdhX3M?oc=5",
-   "source": "Gulf Today",
-   "kind": "search",
-   "published": "2026-12-08T21:19+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Highlights key growth areas for property investors.",
-   "watch": true,
-   "headline": "Dubai South and Palm Jumeirah Villas Drive 2026 Resale Growth",
-   "summary": "Villas in Dubai South and Palm Jumeirah are projected to lead resale price growth by 2026. These locations remain key hotspots for capital appreciation.",
-   "why": "It identifies specific areas driving capital growth for investors.",
-   "age_hours": 22.2,
-   "topic": "Supply & market reports"
   },
   {
    "id": "3a63222579ad",
@@ -99,7 +59,7 @@
    "headline": "Dubai rental courts introduce multilingual AI service supporting over 80 languages.",
    "summary": "Dubai rental dispute courts have launched a new artificial intelligence service that operates in more than 80 languages. This tool aims to improve accessibility and communication for international litigants.",
    "why": "It streamlines legal processes and improves accessibility for foreign property owners and tenants.",
-   "age_hours": 2.2,
+   "age_hours": 4.1,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -122,7 +82,7 @@
    "headline": "Dubai Tenants Gain Instalment Options and WhatsApp Ejari Renewals",
    "summary": "Dubai tenants now enjoy greater flexibility with rental instalment options and WhatsApp-based Ejari renewals. These updates simplify the rental management process for residents.",
    "why": "It improves rental processes and payment flexibility for tenants.",
-   "age_hours": 3.5,
+   "age_hours": 5.3,
    "topic": "ejari"
   },
   {
@@ -144,7 +104,7 @@
    "headline": "Etihad Rail links ADGM and DIFC business districts",
    "summary": "Construction has begun on a new Etihad Railway link connecting Abu Dhabi's ADGM to Dubai's DIFC. This transport project aims to improve business connectivity between the two emirates.",
    "why": "Infrastructure improvements between financial hubs heavily influence regional commercial property demand.",
-   "age_hours": 4.0,
+   "age_hours": 5.8,
    "topic": "etihad rail"
   },
   {
@@ -165,33 +125,14 @@
    "headline": "H&H launches Sunrise Valley residential community in Nad Al Sheba",
    "summary": "Developer H&H unveiled Sunrise Valley, a new residential master community in Nad Al Sheba. The project features 690 villas and residential plots.",
    "why": "New master community launches directly impact local inventory and buyer choices.",
-   "age_hours": 6.2,
+   "age_hours": 8.0,
    "topic": "Developer news"
-  },
-  {
-   "id": "78f7c9364dba",
-   "title": "Gitex 2026: No consultant, no contractor, now get Dubai villa permits in minutes",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTE1mOEx4NFM2X0lLbVJ2eG5QWVhyTlltcFZRZTdQNmFSSGo2bm9xdXZCektxWjlaV3MzTXBJb2xSU1VFY0ZrV1Y2SmlpMXhDRkY1WmVCQkszdl9ta2RUWVp4UnBlLU4yUGM3d05nVjY2TzB1MFRzb2RMMWl4ZEJUU3JJWlo1ckE1UUZRdW04WEVZcE1zZklPZG5ONW9hOTMzODlVa0JqTlpjTEIyQ2NQaVJxaXdabkFSNzRITkNxUGNUVTFGc0VFREZiRdIBywFBVV95cUxNTE1mOEx4NFM2X0lLbVJ2eG5QWVhyTlltcFZRZTdQNmFSSGo2bm9xdXZCektxWjlaV3MzTXBJb2xSU1VFY0ZrV1Y2SmlpMXhDRkY1WmVCQkszdl9ta2RUWVp4UnBlLU4yUGM3d05nVjY2TzB1MFRzb2RMMWl4ZEJUU3JJWlo1ckE1UUZRdW04WEVZcE1zZklPZG5ONW9hOTMzODlVa0JqTlpjTEIyQ2NQaVJxaXdabkFSNzRITkNxUGNUVTFGc0VFREZiRQ?oc=5",
-   "source": "Gulf News",
-   "kind": "search",
-   "published": "2026-12-08T19:51+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Speeds up villa construction timelines.",
-   "watch": false,
-   "headline": "Dubai Villa Permits Issued in Minutes Without Consultants",
-   "summary": "Dubai is streamlining villa permitting processes by eliminating the need for consultants and contractors. Approvals can now be secured in just minutes.",
-   "why": "It significantly accelerates residential construction timelines and reduces bureaucratic hurdles for homeowners and developers.",
-   "age_hours": 23.7,
-   "topic": "Regulation & fees"
   },
   {
    "id": "35f72a0a0acb",
    "title": "Rent in 12 Lets Dubai Tenants Pay Monthly by Card",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JbmdHd1RoOUV3SnphMTY1TlFGYW9OWnpnNW9qSlA2LWF4TlNQcnI1enN2d3dDeGRoekdQR0dLeW95ZFZzTjlDcDd1czNrZEt6NHBKQXNCTzhtYnJkTHIwb1YwV1VoMDFCZkhhLTNNVm5RTmRF?oc=5",
-   "source": "tbreak.com",
+   "source": "Tbreak UAE",
    "kind": "search",
    "published": "2026-12-09T14:44+04:00",
    "tags": [],
@@ -203,17 +144,78 @@
    "headline": "Rent in 12 Enables Monthly Card Payments for Tenants",
    "summary": "A new platform allows Dubai renters to pay their annual rent in monthly installments using credit cards. This offers greater financial flexibility for tenants.",
    "why": "Flexible payment methods alter rental market dynamics and ease cash flow constraints for renters.",
-   "age_hours": 4.8,
+   "age_hours": 6.6,
    "topic": "rent"
+  },
+  {
+   "id": "8404f39cd419",
+   "title": "The UAE\u2019s next real estate advantage comes after handover",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm1HWFBfVm15eUxXOWZPdEFwRFBQU3M4aG5vTjJPU1FxanU4aFVQaHVyNUVsYlJNWGlfb09oeVdNUWpzWUczek5uNUt2cXJUVUw0MlhIMlM4eUk0UEpCNFhEUTNabnVlcGxxWEJCd2dwMkhfTDhDeWJMYloycUZWaC1KNnBZX2V2N0h2cjE2TDM3RmRnZ292YUg2WF9udDRNSUFn?oc=5",
+   "source": "Gulf Today",
+   "kind": "search",
+   "published": "2026-12-09T12:35+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Shifts focus to long-term property value and management.",
+   "watch": false,
+   "headline": "UAE real estate focus shifts to post-handover advantages",
+   "summary": "The UAE property sector is increasingly emphasizing value delivered after project handovers. This highlights a growing focus on long-term property management and community upkeep.",
+   "why": "Post-handover asset management affects investor returns and buyer sentiment.",
+   "age_hours": 8.8,
+   "topic": "Developer news"
+  },
+  {
+   "id": "a930db269378",
+   "title": "UAE Business: Dubai Land Department unveils eight digital initiatives, inks AI deals at GITEX",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRVVQOS12S0l3RDFrQmpxdnl0eWxmdkttZEIxbnd1TzVFSkJUSzJPbjg5b0V5M25OV085Rnh4VUZnZnJzU05yZEcyRUkzYkZGZ3k3SjZUQi1tcGVMOWpUcUlla3VkejEzeS0yeUdfLTluZlZFM2w4OE1jLU1MallUQ1ZjRVZwaUZyZnFKZGlkY1V1ckJsczZHZXYzNlpwOEhFNW5nUHRfcTdZZTNfRUpJMDBaT012bG0zXzJYaHF3?oc=5",
+   "source": "Gulf Daily News (Bahrain)",
+   "kind": "search",
+   "published": "2026-12-09T10:08+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances digital efficiency and transparency in property administration.",
+   "watch": false,
+   "also": [
+    "Gulf Daily News (Bahrain)"
+   ],
+   "headline": "Dubai Land Department launches eight digital initiatives and AI partnerships at GITEX.",
+   "summary": "The Dubai Land Department revealed eight new digital initiatives and signed multiple artificial intelligence agreements during the GITEX technology event. These advancements aim to further digitize property administration.",
+   "why": "It showcases ongoing technological upgrades in property governance and registry services.",
+   "age_hours": 11.2,
+   "topic": "Regulation & fees"
+  },
+  {
+   "id": "968296258889",
+   "title": "\u2018No risk of Abu Dhabi property oversupply\u2019 | Khaleej Times - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUFYR0dLMlNacm1LN3o3T2FFWDNNbDlXQTlTWGt5OWsxcXpzRGY2NWF6alRvT1JtdU9MZnhqanktR1REc3Y2WGJMQTJHNjBNLVlOSTlJeG1VY2d0MjBmQlp4ZGV1OFdQR2UyVzR4WXR6YmNLSzBDakJHT3dfRUlVWHZES2VYU3R6MVBUVzVsckk4dUt1WFVYVzdDUTA?oc=5",
+   "source": "Magzter",
+   "kind": "search",
+   "published": "2026-12-09T09:39+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Assures investors of stable market conditions and healthy demand.",
+   "watch": false,
+   "headline": "Abu Dhabi property market faces no oversupply risk",
+   "summary": "Industry reports indicate that Abu Dhabi's real estate sector is safe from oversupply issues. This points to a balanced market equilibrium between demand and new inventory.",
+   "why": "Market stability assessments influence investor confidence and capital allocation.",
+   "age_hours": 11.7,
+   "topic": "abu dhabi",
+   "more": 2
   }
  ],
  "window_hours": 24,
- "count_relevant": 21,
- "count_fetched": 374,
+ "count_relevant": 19,
+ "count_fetched": 353,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-09T19:33+04:00",
- "saved_at": "2026-12-09T19:33+04:00"
+ "as_of": "2026-12-09T21:22+04:00",
+ "saved_at": "2026-12-09T21:22+04:00"
 }
