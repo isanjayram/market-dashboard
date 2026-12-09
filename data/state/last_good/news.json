@@ -18,28 +18,8 @@
    "headline": "Corporate housing providers expand searches as Dubai rents drop",
    "summary": "Tenant conditions improve as average Dubai rents decline by 5.2 percent annually. Corporate providers are now broadening their property searches across the emirate.",
    "why": "It shows a significant shift in market dynamics and rental pricing.",
-   "age_hours": 1.1,
+   "age_hours": 3.9,
    "topic": "rents"
-  },
-  {
-   "id": "4a915c41cda3",
-   "title": "Exclusive / Abu Dhabi\u2019s new real estate fund aims to hit $10 billion in five years",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUptbXBMOTJhbW5BTkJqdU5adHRxcmJzalAxVzdVUnJzRzNCa3I5OE5FblNtWTd0eXB5TkZka085ZTgxS3ZQaHp5V1dHUGljbld5cERKeGQyMDZfWmNadHUtUlU2ejJIU21JQlJ3SmF3Q1lCRTc5SEIyTXJ1azcwOFZiNm5vUnJxSHZGWFFaMjdIRjlDWDUzQ3FvRXYwZ3Z0V0UteHJUMHZjZXNYWFRlVg?oc=5",
-   "source": "Semafor",
-   "kind": "search",
-   "published": "2026-12-09T16:18+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "High",
-   "impact_reason": "Massive capital boost for the real estate sector.",
-   "watch": false,
-   "headline": "Abu Dhabi Launches $10 Billion Real Estate Fund",
-   "summary": "Abu Dhabi has introduced a new property fund with the goal of reaching $10 billion within five years. This initiative aims to boost sector investment.",
-   "why": "Large-scale capital influx directly influences market liquidity and developer activity in the region.",
-   "age_hours": 0.4,
-   "topic": "abu dhabi",
-   "more": 2
   },
   {
    "id": "acf13d6d982f",
@@ -61,9 +41,9 @@
    "headline": "Sharjah Property Trading Reaches $1.36 Billion in November",
    "summary": "Sharjah recorded $1.36 billion worth of property transactions during November. The figures highlight ongoing activity in the emirate's real estate sector.",
    "why": "It provides valuable data on regional property market performance.",
-   "age_hours": 8.4,
+   "age_hours": 11.2,
    "topic": "sharjah",
-   "more": 2
+   "more": 1
   },
   {
    "id": "3a0e06fa67e8",
@@ -78,13 +58,10 @@
    "impact": "Medium",
    "impact_reason": "Highlights robust transactional volume in a key emirate.",
    "watch": true,
-   "also": [
-    "Arabian Business"
-   ],
    "headline": "Sharjah property transactions hit $1.36bn in November",
    "summary": "Sharjah's real estate sector recorded $1.36 billion in transactions during November. Key performing areas within the emirate were also highlighted.",
    "why": "It provides valuable data on regional property market performance.",
-   "age_hours": 16.5,
+   "age_hours": 19.3,
    "topic": "sharjah"
   },
   {
@@ -103,8 +80,28 @@
    "headline": "Dubai South and Palm Jumeirah Villas Drive 2026 Resale Growth",
    "summary": "Villas in Dubai South and Palm Jumeirah are projected to lead resale price growth by 2026. These locations remain key hotspots for capital appreciation.",
    "why": "It identifies specific areas driving capital growth for investors.",
-   "age_hours": 19.4,
+   "age_hours": 22.2,
    "topic": "Supply & market reports"
+  },
+  {
+   "id": "3a63222579ad",
+   "title": "Hindi, French or Russian? Dubai rental courts launch AI service in over 80 languages",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObGpQV255cG9WSlg0TFYtc3U2LUpKMTd3c09CbThkSlRQelBYRUJCaTRKRWItM0N6V0JmQm4tSHUtbDZSa244bko2M3d4d0FicEZSZEJ2dlRRQjVmY25WeGpjMTd4cWpBbjZXc2hMOHFQT1loUUVUMlUwbTBEY0Rva1p3Y05wZ0Z1UnJSMHNaONIBjwFBVV95cUxObGpQV255cG9WSlg0TFYtc3U2LUpKMTd3c09CbThkSlRQelBYRUJCaTRKRWItM0N6V0JmQm4tSHUtbDZSa244bko2M3d4d0FicEZSZEJ2dlRRQjVmY25WeGpjMTd4cWpBbjZXc2hMOHFQT1loUUVUMlUwbTBEY0Rva1p3Y05wZ0Z1UnJSMHNaOA?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-09T17:19+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves dispute resolution efficiency for international landlords and tenants.",
+   "watch": false,
+   "headline": "Dubai rental courts introduce multilingual AI service supporting over 80 languages.",
+   "summary": "Dubai rental dispute courts have launched a new artificial intelligence service that operates in more than 80 languages. This tool aims to improve accessibility and communication for international litigants.",
+   "why": "It streamlines legal processes and improves accessibility for foreign property owners and tenants.",
+   "age_hours": 2.2,
+   "topic": "Regulation & fees",
+   "more": 1
   },
   {
    "id": "29cf9206bb5b",
@@ -125,7 +122,7 @@
    "headline": "Dubai Tenants Gain Instalment Options and WhatsApp Ejari Renewals",
    "summary": "Dubai tenants now enjoy greater flexibility with rental instalment options and WhatsApp-based Ejari renewals. These updates simplify the rental management process for residents.",
    "why": "It improves rental processes and payment flexibility for tenants.",
-   "age_hours": 0.7,
+   "age_hours": 3.5,
    "topic": "ejari"
   },
   {
@@ -141,10 +138,13 @@
    "impact": "Medium",
    "impact_reason": "Enhances connectivity between major UAE business hubs.",
    "watch": false,
+   "also": [
+    "The National"
+   ],
    "headline": "Etihad Rail links ADGM and DIFC business districts",
    "summary": "Construction has begun on a new Etihad Railway link connecting Abu Dhabi's ADGM to Dubai's DIFC. This transport project aims to improve business connectivity between the two emirates.",
    "why": "Infrastructure improvements between financial hubs heavily influence regional commercial property demand.",
-   "age_hours": 1.2,
+   "age_hours": 4.0,
    "topic": "etihad rail"
   },
   {
@@ -165,7 +165,7 @@
    "headline": "H&H launches Sunrise Valley residential community in Nad Al Sheba",
    "summary": "Developer H&H unveiled Sunrise Valley, a new residential master community in Nad Al Sheba. The project features 690 villas and residential plots.",
    "why": "New master community launches directly impact local inventory and buyer choices.",
-   "age_hours": 3.4,
+   "age_hours": 6.2,
    "topic": "Developer news"
   },
   {
@@ -184,41 +184,36 @@
    "headline": "Dubai Villa Permits Issued in Minutes Without Consultants",
    "summary": "Dubai is streamlining villa permitting processes by eliminating the need for consultants and contractors. Approvals can now be secured in just minutes.",
    "why": "It significantly accelerates residential construction timelines and reduces bureaucratic hurdles for homeowners and developers.",
-   "age_hours": 20.9,
+   "age_hours": 23.7,
    "topic": "Regulation & fees"
   },
   {
-   "id": "e9e2ac4d1bc2",
-   "title": "Pay monthly rent, sell property online: Dubai launches 8 new AI services at Gitex 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDdBOGw2V093SkpZandlYmt2bGxLaVRBeEZ2UGdkQjNhTGFGR0Nma3FNUTVvb3ExVW1yVU0xUlVYbFJqdkp0bWNzYlR2OTNnOF9Hb3pxYWxfN3FXMFJxQ2hsTTJOWEtGaXBwaXNQOUJhc3NTNWZtaGFuUVJ5dWR5bllyRTJCY2puemFLcHB4TTE5cjRWcFByOFFsU25UbW1rZUtFd9IBrAFBVV95cUxOY2VUSktweVBGNGVuZktRSkdxcnlidFNkWEJuM283Uk9LaDVjUXlLV1g0LVU0cmRHVU9NUmJLcEptbFZlVGVMbFBVaTIzeHlHWXZoNklmdWRjaUJNT0Z3YmZJTDVYSFhSbEJkZG44b1k2RHI1UTVPZ2U2dmUxRmJSaG45YzZHdjE3eWtFVlJLRGZES2lYOHl6VWY0OWxsd211SWpuX3dNVlhzX0pp?oc=5",
-   "source": "Khaleej Times",
+   "id": "35f72a0a0acb",
+   "title": "Rent in 12 Lets Dubai Tenants Pay Monthly by Card",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JbmdHd1RoOUV3SnphMTY1TlFGYW9OWnpnNW9qSlA2LWF4TlNQcnI1enN2d3dDeGRoekdQR0dLeW95ZFZzTjlDcDd1czNrZEt6NHBKQXNCTzhtYnJkTHIwb1YwV1VoMDFCZkhhLTNNVm5RTmRF?oc=5",
+   "source": "tbreak.com",
    "kind": "search",
-   "published": "2026-12-08T19:11+04:00",
+   "published": "2026-12-09T14:44+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Regulation & fees",
+   "category": "Rates & mortgages",
    "impact": "Medium",
-   "impact_reason": "Streamlines transactions and enhances overall tenant convenience.",
+   "impact_reason": "Improves rental affordability and cash flow.",
    "watch": false,
-   "also": [
-    "Khaleej Times",
-    "Magzter"
-   ],
-   "headline": "Dubai debuts eight new AI tools for monthly rent and online sales",
-   "summary": "Gitex 2026 featured eight new artificial intelligence services aimed at streamlining monthly rental payments and digital property transactions.",
-   "why": "Digital tools and monthly payment structures directly impact tenant convenience and transaction volumes.",
-   "age_hours": 21.6,
-   "topic": "rent",
-   "more": 1
+   "headline": "Rent in 12 Enables Monthly Card Payments for Tenants",
+   "summary": "A new platform allows Dubai renters to pay their annual rent in monthly installments using credit cards. This offers greater financial flexibility for tenants.",
+   "why": "Flexible payment methods alter rental market dynamics and ease cash flow constraints for renters.",
+   "age_hours": 4.8,
+   "topic": "rent"
   }
  ],
  "window_hours": 24,
- "count_relevant": 27,
- "count_fetched": 380,
+ "count_relevant": 21,
+ "count_fetched": 374,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-09T16:44+04:00",
- "saved_at": "2026-12-09T16:45+04:00"
+ "as_of": "2026-12-09T19:33+04:00",
+ "saved_at": "2026-12-09T19:33+04:00"
 }

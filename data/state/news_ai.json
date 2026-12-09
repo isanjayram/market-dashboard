@@ -487,6 +487,42 @@
    "category": "Rates & mortgages",
    "impact": "Medium",
    "impact_reason": "Improves rental affordability and cash flow."
+  },
+  "3a63222579ad": {
+   "relevant": true,
+   "headline": "Dubai rental courts introduce multilingual AI service supporting over 80 languages.",
+   "summary": "Dubai rental dispute courts have launched a new artificial intelligence service that operates in more than 80 languages. This tool aims to improve accessibility and communication for international litigants.",
+   "why": "It streamlines legal processes and improves accessibility for foreign property owners and tenants.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves dispute resolution efficiency for international landlords and tenants."
+  },
+  "0229e1421b6e": {
+   "relevant": false,
+   "headline": "Robotic submarine and lost-property recovery among seven new Sharjah initiatives.",
+   "summary": "Sharjah has announced seven new initiatives, including robotic submarines and lost-property recovery systems.",
+   "why": "The announcement is unrelated to real estate markets, property, or economic policies.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "No direct connection to real estate or property markets."
+  },
+  "a930db269378": {
+   "relevant": true,
+   "headline": "Dubai Land Department launches eight digital initiatives and AI partnerships at GITEX.",
+   "summary": "The Dubai Land Department revealed eight new digital initiatives and signed multiple artificial intelligence agreements during the GITEX technology event. These advancements aim to further digitize property administration.",
+   "why": "It showcases ongoing technological upgrades in property governance and registry services.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances digital efficiency and transparency in property administration."
+  },
+  "d9dbd7a23b3a": {
+   "relevant": false,
+   "headline": "Philippine real estate leader wins CEO of the Year in Dubai.",
+   "summary": "A Philippine real estate executive received the CEO of the Year award at an event held in Dubai.",
+   "why": "Awards and personal recognitions carry no market-moving news for the property sector.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Award announcements do not affect market fundamentals or buyer costs."
   }
  }
 }
