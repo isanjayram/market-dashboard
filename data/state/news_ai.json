@@ -550,6 +550,33 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Highlights regulatory scrutiny on foreign buyer fund sources."
+  },
+  "98f15e22f03d": {
+   "relevant": true,
+   "headline": "Property Finder introduces twelve monthly rent payment instalments in UAE",
+   "summary": "Tenants across the UAE can now split their annual rental payments into twelve monthly instalments. This new platform feature aims to ease cash flow management for renters.",
+   "why": "It directly affects tenant payment structures and rental accessibility.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Improves tenant cash flow and payment flexibility."
+  },
+  "5cd2109e73d7": {
+   "relevant": true,
+   "headline": "Dubai rental market heading for record performance with top areas revealed",
+   "summary": "Dubai's rental sector is projected to break previous records this year. The report highlights the ten most sought-after neighborhoods for renters.",
+   "why": "It provides critical leasing trends and neighborhood demand insights for agents.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights key demand areas and rental market trends."
+  },
+  "0fe3adad0921": {
+   "relevant": false,
+   "headline": "Ukrainian fugitives invest forty four million dollars in Dubai property",
+   "summary": "Former Ukrainian officials and businessmen reportedly channeled millions into Dubai real estate. Investigations reveal suspicious capital placement in the local market.",
+   "why": "It focuses on international criminal investigations rather than general market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Involves individual legal cases without broad market impact."
   }
  }
 }
