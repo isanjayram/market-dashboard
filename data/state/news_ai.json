@@ -1,285 +1,4 @@
 {
- "2026-12-07": {
-  "a6a4f36b11e4": {
-   "relevant": true,
-   "headline": "Mubadala and Aldar launch Al Maryah Island expansion in 2027",
-   "summary": "Mubadala and Aldar are initiating a massive $16.3 billion expansion of Al Maryah Island in 2027. This project aims to further enhance Abu Dhabi's status as a major global financial hub.",
-   "why": "This massive mixed-use development will significantly boost Abu Dhabi's commercial and residential supply.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Boosts long-term regional real estate supply."
-  },
-  "ee23ae19ba2b": {
-   "relevant": false,
-   "headline": "Art reshaping Dubai luxury property market",
-   "summary": "An article discussing how art influences Dubai's luxury real estate sector.",
-   "why": "This is a lifestyle piece lacking hard property market data.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Lifestyle content with no direct market impact."
-  },
-  "22d9d2e32122": {
-   "relevant": true,
-   "headline": "Dubai Holding acquires full ownership of Tabreed Parks",
-   "summary": "Dubai Holding has taken complete ownership of Tabreed Parks through a $39 million transaction.",
-   "why": "Corporate acquisitions in the real estate sector impact major developer portfolios.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Corporate transaction with minimal immediate buyer effect."
-  },
-  "57721698352c": {
-   "relevant": true,
-   "headline": "Dubai registers $8.62 billion in November property transactions",
-   "summary": "Dubai achieved a total of $8.62 billion in property transactions during the month of November.",
-   "why": "Monthly sales volumes provide a clear indicator of overall market health and buyer sentiment.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Reflects ongoing market strength and buyer demand."
-  },
-  "d245722b4af6": {
-   "relevant": true,
-   "headline": "US Federal Reserve rate expectations and market impact",
-   "summary": "Traders anticipate a quarter-point rate increase following the upcoming US Federal Reserve meeting. The focus remains on the central bank's future policy direction.",
-   "why": "Global interest rate decisions directly influence regional mortgage costs and borrowing rates.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Shifts mortgage rates and buyer financing costs."
-  },
-  "6c5b2cb7a0d5": {
-   "relevant": false,
-   "headline": "Stingrays filmed gliding by Emaar Beachfront",
-   "summary": "A Dubai resident filmed hundreds of stingrays near Emaar Beachfront.",
-   "why": "This is a viral social media video rather than real estate news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Viral social media content."
-  },
-  "0a015092182f": {
-   "relevant": false,
-   "headline": "Free Dubai training for OFWs on becoming landlords",
-   "summary": "A training session teaches overseas Filipino workers how to invest in Dubai property starting from AED 3,995 monthly.",
-   "why": "This is an introductory promotional event rather than regulatory or market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Promotional seminar targeting retail investors."
-  },
-  "c098efc7d997": {
-   "relevant": false,
-   "headline": "Free Dubai real estate agent orientation",
-   "summary": "An upcoming orientation session offers guidance on becoming a Dubai real estate agent without prior experience.",
-   "why": "This is an agent recruitment advertisement rather than industry news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Recruitment advertisement for agents."
-  },
-  "e58cc849797a": {
-   "relevant": false,
-   "headline": "Stingrays spotted near Dubai beachfront",
-   "summary": "A viral video shows numerous stingrays swimming along a Dubai beach.",
-   "why": "This is a viral nature video with no property market relevance.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "No property impact."
-  },
-  "13addb0ae5bb": {
-   "relevant": true,
-   "headline": "Understanding Dubai's shared housing regulations",
-   "summary": "An overview details whether apartment owners in Dubai can legally rent out rooms individually.",
-   "why": "Knowing room rental rules affects landlord yields and compliance strategies.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Clarifies existing rental compliance."
-  },
-  "884260441509": {
-   "relevant": true,
-   "headline": "Dubai tenants gain monthly rent payment option",
-   "summary": "Qualifying tenants in Dubai now have the flexibility to settle their rent in monthly installments.",
-   "why": "Monthly rent options improve tenant cash flow and shift market payment norms.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Changes tenant cash flow dynamics."
-  },
-  "dbf40d5f3969": {
-   "relevant": true,
-   "headline": "Benzema invests millions in Dubai property",
-   "summary": "Football star Karim Benzema has put twenty million euros into a Dubai real estate project.",
-   "why": "High-profile investments boost market confidence and attract international wealth.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Celebrity investment boosts market sentiment."
-  },
-  "f5252f88982a": {
-   "relevant": true,
-   "headline": "Al Maktoum Bridge raising schedule changes from December 14",
-   "summary": "Dubai is shifting the Al Maktoum Bridge opening days to Mondays and Fridays starting mid-December. This adjustment aims to better accommodate marine vessels navigating through Dubai Creek.",
-   "why": "It affects local transport routes and infrastructure planning in Dubai.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Alters local traffic and marine navigation schedules."
-  },
-  "0d91de8990e5": {
-   "relevant": true,
-   "headline": "RTA updates Al Maktoum Bridge schedule starting December 14",
-   "summary": "The RTA announced a new weekly timetable for raising Al Maktoum Bridge to support maritime operations. The bridge will now lift on Mondays and Fridays instead of previous days.",
-   "why": "This update impacts daily commuting and waterway logistics near the creek.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Modifies local transport and waterway access timings."
-  },
-  "4ef7140b1dc1": {
-   "relevant": true,
-   "headline": "Mnuchin advises Federal Reserve to pause interest rate hikes",
-   "summary": "Former US Treasury Secretary Steven Mnuchin suggests the Fed delay further rate increases as markets react strongly to inflation. He advises waiting to assess economic conditions before making moves.",
-   "why": "Global interest rates influence UAE mortgage costs and borrowing sentiment.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Speculative commentary on global interest rates."
-  },
-  "b16033fd9304": {
-   "relevant": false,
-   "headline": "Hub71 startup eVoost AI launches land intelligence in Abu Dhabi",
-   "summary": "Hub71 startup eVoost AI launches land intelligence to advance AI-driven real estate investment and development in Abu Dhabi.",
-   "why": "It is a company promotional launch with no significant market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Startup product launch lacking broader market impact."
-  },
-  "2db2861a37bc": {
-   "relevant": false,
-   "headline": "Palmon Group opens its property platform to the UAE market",
-   "summary": "From owner to partner: Palmon Group opens its property platform to the UAE market",
-   "why": "This is a company promotional announcement rather than a market-moving event.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Corporate platform launch with minor market significance."
-  },
-  "b4de5baaae97": {
-   "relevant": false,
-   "headline": "4Direction builds on two decades of UAE real estate experience",
-   "summary": "4Direction builds on two decades of UAE real estate experience with a vision for lasting trust",
-   "why": "This is a promotional corporate piece without actionable real estate news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Promotional company overview with no market data."
-  },
-  "5fb59a0a041e": {
-   "relevant": false,
-   "headline": "Emaar founder Alabbar warns employees who resist AI",
-   "summary": "Gitex 2026: Employees who resist AI face greater risks, Emaar's Alabbar warns",
-   "why": "It is executive commentary on general technology adoption rather than real estate news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "General tech commentary without property market impact."
-  },
-  "a1fecb3fc1aa": {
-   "relevant": false,
-   "headline": "Developers say Dubai’s property boom is far from finished",
-   "summary": "Dubai’s property boom is far from finished, say developers",
-   "why": "This is general agent and developer opinion without specific factual updates.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Opinion piece lacking concrete market data."
-  },
-  "5e95fc61dd00": {
-   "relevant": false,
-   "headline": "Sharjah Ruler orders home handover for Emirati family",
-   "summary": "The Sharjah Ruler expedited a housing handover for a local citizen in Kalba.",
-   "why": "This is a social welfare grant rather than a market-moving real estate news item.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Private welfare action with no broader market effect."
-  },
-  "d2574ad77cc7": {
-   "relevant": true,
-   "headline": "Sharjah opens access roads to Etihad Rail station",
-   "summary": "New access roads to the University City Etihad Rail station have partially opened in Sharjah. This transport milestone supports preparations for the upcoming national railway network.",
-   "why": "Transport infrastructure developments directly influence regional accessibility and property values.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves local connectivity and long-term asset appeal."
-  },
-  "bc123cd5ca2c": {
-   "relevant": true,
-   "headline": "Sneak peek at Dubai Metro Blue Line train designs",
-   "summary": "Dubai Metro Blue Line trains will feature star-lit ceilings in Gold Class and wider aisles in Silver Class. These redesigned interiors aim to optimize passenger boarding and capacity.",
-   "why": "Major transit expansions impact neighborhood desirability and commuting patterns.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances public transit connectivity across targeted districts."
-  },
-  "b8c4a5200108": {
-   "relevant": true,
-   "headline": "Dubai property sales hit $8.62 billion in November",
-   "summary": "Dubai registered AED31.66 billion in real estate transactions across 10,470 deals during November. Average home sale values experienced a five percent increase.",
-   "why": "Monthly sales figures and pricing trends reflect the health of the property market.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates ongoing market liquidity and rising values."
-  },
-  "63115671cdfd": {
-   "relevant": true,
-   "headline": "Dubai records $8.6 billion in November property sales",
-   "summary": "Dubai's property market achieved $8.6 billion in sales transactions during November.",
-   "why": "Sales volume data indicates strong buyer demand and overall market performance.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Confirms steady transaction volumes in the emirate."
-  },
-  "5a3cf22c45a3": {
-   "relevant": true,
-   "headline": "Fitch adopts neutral outlook for Middle East banks",
-   "summary": "Fitch Ratings shifted to a neutral stance on Middle East banks while noting UAE leadership in lending growth. This trend points to sustained banking sector activity through 2027.",
-   "why": "Banking sector health and lending growth directly affect mortgage availability and buyer financing.",
-   "category": "Rates & mortgages",
-   "impact": "Medium",
-   "impact_reason": "Signals steady liquidity and lending conditions for borrowers."
-  },
-  "bccaffbf4bed": {
-   "relevant": true,
-   "headline": "Developers offer waivers and gifts in Dubai property sales event",
-   "summary": "Property developers recently attracted buyers by providing full DLD fee waivers, extended payment plans, and holiday packages. The promotional push was modelled after traditional Black Friday sales events.",
-   "why": "It directly impacts buyer acquisition costs and developer sales incentives.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Lowers buying costs and boosts sales incentives."
-  },
-  "b547c0181ec4": {
-   "relevant": true,
-   "headline": "Dubai reveals interior designs for upcoming Metro Blue Line",
-   "summary": "The upcoming Metro Blue Line will feature upgraded interiors, including luxury ceilings in Gold Class and wider aisles in Silver Class. These changes aim to improve the overall passenger transit experience.",
-   "why": "Transport infrastructure developments directly influence nearby community desirability and property values.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances connectivity and boosts local area appeal."
-  },
-  "1f75c39fe90c": {
-   "relevant": true,
-   "headline": "Al Maktoum Bridge opening schedule changes starting December 14",
-   "summary": "Authorities have announced a schedule adjustment for the opening of Al Maktoum Bridge beginning mid-December.",
-   "why": "Bridge schedule alterations impact local commuting and area accessibility for residents.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Minor adjustment to local traffic schedules."
-  },
-  "61d6c8bc26a1": {
-   "relevant": true,
-   "headline": "Emaar partners with Alibaba Cloud to integrate AI",
-   "summary": "Emaar Properties has signed a multiyear agreement with Alibaba Cloud to boost artificial intelligence integration and modernize digital operations. This collaboration aims to increase overall corporate productivity.",
-   "why": "Corporate technology upgrades do not directly or immediately alter property prices, financing, or regulations.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Internal corporate tech update with no immediate market shift."
-  },
-  "fc06bec86c1d": {
-   "relevant": false,
-   "headline": "Tehran Property Prices Top Dubai’s Burj Khalifa",
-   "summary": "Tehran property prices have reportedly exceeded those found at the Burj Khalifa.",
-   "why": "This is an international real estate comparison with no direct relevance to Dubai market conditions.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Foreign market comparison irrelevant to Dubai property."
-  }
- },
  "2026-12-08": {
   "87609d4aa4b8": {
    "relevant": true,
@@ -586,6 +305,188 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Single private transaction with no market impact."
+  }
+ },
+ "2026-12-09": {
+  "96e0c5d6ed0e": {
+   "relevant": true,
+   "headline": "Corporate housing providers expand searches as Dubai rents drop",
+   "summary": "Tenant conditions improve as average Dubai rents decline by 5.2 percent annually. Corporate providers are now broadening their property searches across the emirate.",
+   "why": "It shows a significant shift in market dynamics and rental pricing.",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Reflects shifting rental trends and rising housing supply."
+  },
+  "3a0e06fa67e8": {
+   "relevant": true,
+   "headline": "Sharjah property transactions hit $1.36bn in November",
+   "summary": "Sharjah's real estate sector recorded $1.36 billion in transactions during November. Key performing areas within the emirate were also highlighted.",
+   "why": "It provides valuable data on regional property market performance.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights robust transactional volume in a key emirate."
+  },
+  "9bb06ba2795d": {
+   "relevant": true,
+   "headline": "Etihad Rail links ADGM and DIFC business districts",
+   "summary": "Construction has begun on a new Etihad Railway link connecting Abu Dhabi's ADGM to Dubai's DIFC. This transport project aims to improve business connectivity between the two emirates.",
+   "why": "Infrastructure improvements between financial hubs heavily influence regional commercial property demand.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances connectivity between major UAE business hubs."
+  },
+  "9212f13982f5": {
+   "relevant": true,
+   "headline": "H&H launches Sunrise Valley residential community in Nad Al Sheba",
+   "summary": "Developer H&H unveiled Sunrise Valley, a new residential master community in Nad Al Sheba. The project features 690 villas and residential plots.",
+   "why": "New master community launches directly impact local inventory and buyer choices.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds new residential inventory to the market."
+  },
+  "8404f39cd419": {
+   "relevant": true,
+   "headline": "UAE real estate focus shifts to post-handover advantages",
+   "summary": "The UAE property sector is increasingly emphasizing value delivered after project handovers. This highlights a growing focus on long-term property management and community upkeep.",
+   "why": "Post-handover asset management affects investor returns and buyer sentiment.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Shifts focus to long-term property value and management."
+  },
+  "968296258889": {
+   "relevant": true,
+   "headline": "Abu Dhabi property market faces no oversupply risk",
+   "summary": "Industry reports indicate that Abu Dhabi's real estate sector is safe from oversupply issues. This points to a balanced market equilibrium between demand and new inventory.",
+   "why": "Market stability assessments influence investor confidence and capital allocation.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Assures investors of stable market conditions and healthy demand."
+  },
+  "07c9144d4730": {
+   "relevant": true,
+   "headline": "Dubai Land Department introduces monthly rent and digital sales",
+   "summary": "The Dubai Land Department has added options for monthly rent payments and digital sales transactions. These updates aim to streamline leasing and property purchases.",
+   "why": "Regulatory and procedural changes directly affect rental practices and transaction ease.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves transaction flexibility and leasing processes."
+  },
+  "61459f067720": {
+   "relevant": false,
+   "headline": "Sharjah Ruler issues guidance on post-divorce housing rent",
+   "summary": "Sharjah Ruler issues new guidance on housing rent payments after divorce.",
+   "why": "It is a domestic personal status matter rather than a general property market news item.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Relates to personal family law rather than commercial real estate."
+  },
+  "acf13d6d982f": {
+   "relevant": true,
+   "headline": "Sharjah Property Trading Reaches $1.36 Billion in November",
+   "summary": "Sharjah recorded $1.36 billion worth of property transactions during November. The figures highlight ongoing activity in the emirate's real estate sector.",
+   "why": "It provides valuable data on regional property market performance.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Shows strong regional investment activity."
+  },
+  "022ba4042383": {
+   "relevant": false,
+   "headline": "University Agreement Signed",
+   "summary": "A cooperation agreement was signed between the University of Sharjah and the Dubai Land Department.",
+   "why": "This is an institutional partnership without direct real estate market impact.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "No direct effect on property transactions."
+  },
+  "1d4d71e021fe": {
+   "relevant": true,
+   "headline": "Sharjah Real Estate Records Dh5 Billion Across 127 Areas",
+   "summary": "Property transactions in Sharjah hit Dh5 billion spanning 127 different zones. The widespread activity indicates broad buyer interest across the emirate.",
+   "why": "It reflects transaction volumes in the broader UAE property market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights robust transaction volumes across multiple areas."
+  },
+  "de21c975f4f4": {
+   "relevant": true,
+   "headline": "Dubai South and Palm Jumeirah Villas Drive 2026 Resale Growth",
+   "summary": "Villas in Dubai South and Palm Jumeirah are projected to lead resale price growth by 2026. These locations remain key hotspots for capital appreciation.",
+   "why": "It identifies specific areas driving capital growth for investors.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights key growth areas for property investors."
+  },
+  "29cf9206bb5b": {
+   "relevant": true,
+   "headline": "Dubai Tenants Gain Instalment Options and WhatsApp Ejari Renewals",
+   "summary": "Dubai tenants now enjoy greater flexibility with rental instalment options and WhatsApp-based Ejari renewals. These updates simplify the rental management process for residents.",
+   "why": "It improves rental processes and payment flexibility for tenants.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances tenant payment flexibility and administrative ease."
+  },
+  "8027f226eea7": {
+   "relevant": false,
+   "headline": "Dubai Holiday Homes Investment Potential Explored",
+   "summary": "An analysis compares the annual returns of long-term rentals versus holiday homes in Dubai.",
+   "why": "This is an opinion and lifestyle piece with no new market data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece offering no new hard data."
+  },
+  "34c2dd8d6d2b": {
+   "relevant": true,
+   "headline": "Aldar to Deploy 330 Robots Across Abu Dhabi Properties",
+   "summary": "Aldar is rolling out a fleet of 330 robots across various homes, malls, schools, and offices in Abu Dhabi. The initiative aims to enhance property management and services.",
+   "why": "It shows technological upgrades in major UAE property developments.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Operational upgrade with minimal immediate market impact."
+  },
+  "54be54686ef6": {
+   "relevant": true,
+   "headline": "Aldar Estates Rolls Out 330-Robot Fleet in Abu Dhabi",
+   "summary": "Aldar Estates is introducing 330 robots to service its portfolio of properties across Abu Dhabi. This deployment focuses on integrating advanced tech into community management.",
+   "why": "It highlights property management innovations by a major developer.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Developer service enhancement with limited direct market impact."
+  },
+  "78f7c9364dba": {
+   "relevant": true,
+   "headline": "Dubai Villa Permits Issued in Minutes Without Consultants",
+   "summary": "Dubai is streamlining villa permitting processes by eliminating the need for consultants and contractors. Approvals can now be secured in just minutes.",
+   "why": "It significantly accelerates residential construction timelines and reduces bureaucratic hurdles for homeowners and developers.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Speeds up villa construction timelines."
+  },
+  "5334483c9b8b": {
+   "relevant": true,
+   "headline": "RTA Dubai App Integrates ChatGPT for Transit Information",
+   "summary": "The RTA Dubai application has launched on ChatGPT to help users quickly check bus times and plan journeys. This integration improves public transport accessibility.",
+   "why": "Better public transit access influences neighborhood desirability and commuting convenience for residents.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Enhances public transit convenience."
+  },
+  "4a915c41cda3": {
+   "relevant": true,
+   "headline": "Abu Dhabi Launches $10 Billion Real Estate Fund",
+   "summary": "Abu Dhabi has introduced a new property fund with the goal of reaching $10 billion within five years. This initiative aims to boost sector investment.",
+   "why": "Large-scale capital influx directly influences market liquidity and developer activity in the region.",
+   "category": "Developer news",
+   "impact": "High",
+   "impact_reason": "Massive capital boost for the real estate sector."
+  },
+  "35f72a0a0acb": {
+   "relevant": true,
+   "headline": "Rent in 12 Enables Monthly Card Payments for Tenants",
+   "summary": "A new platform allows Dubai renters to pay their annual rent in monthly installments using credit cards. This offers greater financial flexibility for tenants.",
+   "why": "Flexible payment methods alter rental market dynamics and ease cash flow constraints for renters.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Improves rental affordability and cash flow."
   }
  }
 }

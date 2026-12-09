@@ -1,10 +1,4 @@
 {
- "2026-11-09": {
-  "calls": 13,
-  "by_provider": {
-   "gemini": 13
-  }
- },
  "2026-11-10": {
   "calls": 14,
   "by_provider": {
@@ -177,6 +171,12 @@
   "calls": 15,
   "by_provider": {
    "gemini": 15
+  }
+ },
+ "2026-12-09": {
+  "calls": 5,
+  "by_provider": {
+   "gemini": 5
   }
  }
 }
