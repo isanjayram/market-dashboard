@@ -1,6 +1,26 @@
 {
  "top": [
   {
+   "id": "7cb838b0f68d",
+   "title": "Dutco lands Dubai Peninsula waterfront hotel, residential tower contract",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT21MV0JvVW9TdnhaWGV2dFJGQ2JTWW00VHlVVnpNbDQwdTRSLXllRjhaUEpRTFdKemctT2xFd2V1eE1FYXNIdDk2N3loZVhvd2tQTXpHT3JZb2tqNXI1YmVUZ2hNN0h2OUtrT0tCOFhHNVhPZ1RITU9fVEtnYTYybW51RmdzSXdRclNURHI0cWJFaFJMTVItVE5JZFlKRXlYRGctUUFlOHBLbVE?oc=5",
+   "source": "TradeArabia",
+   "kind": "search",
+   "published": "2026-12-10T22:11+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands local residential and hospitality supply.",
+   "watch": false,
+   "headline": "Dutco secures Dubai Peninsula waterfront development contract",
+   "summary": "Dutco has won the main contract to construct a new waterfront hotel and residential tower at Dubai Peninsula. The project adds fresh inventory to the emirate's luxury property sector.",
+   "why": "It highlights major new real estate construction activity in a prime Dubai location.",
+   "age_hours": 2.2,
+   "topic": "Developer news",
+   "more": 4
+  },
+  {
    "id": "7098be08980f",
    "title": "Dubai: Meraas awards AED 510mn contract for 236-home Nourelle project",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWV3a0tKR0dPNUhLSVRlV3lFWkpLT1IzUlJfUVlTWXpJOExtdktOMkluZ0lZTVU3dWw1MEI1c0kxa19NSW9GaDlvZkFqS1VHXzRITkdDQnRoanBBTC14aW1TcFpxa0V4dEZOOFZHMzJhMnh4R0ozbXI3M1RiOXZhREp2YnpSb2xYMm4wdl9CZW9SZHp3TVVwZy1YZF9MbDE3SzkwVnoyZU9PZlBsYlBraHhR?oc=5",
@@ -16,27 +36,7 @@
    "headline": "Meraas awards AED 510 million contract for Nourelle project",
    "summary": "Meraas has awarded a major construction contract worth AED 510 million to build the 236-home Nourelle development.",
    "why": "Progress on residential builds ensures future inventory delivery for buyers.",
-   "age_hours": 6.3,
-   "topic": "Developer news",
-   "more": 4
-  },
-  {
-   "id": "0983edc9f242",
-   "title": "Dutco Construction appointed Main Contractor for Dubai Peninsula Waterfront Hotel and Residential Towers",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWWlTV2tFZldVZ3JGMXVLd3hTMlFqVV9uUk1oUV9NZHpOR2xlWkJaazRPSHJhQ2pFTlNUNXZoVGhxS2k4SE92U1ZPUktLSWR3V1RLdEtGUFBRS3JyYVRUYWFlYjJwMS1Wem9uamI2bGFWa1kyd292S25wWFB6VjFLTFYtRW5XR0R5R3JMcVFUVklqRDEyeHlsM1A2MkYxZFNsSTg5eDM1dk5XSm1WQXUwTG5MTERWcjZCSUVLcmR3aUZjWjNOcG9ObDlFYlVwSXNhYmE5NnZZZUJTMU9seDZOaDZRRU9HcXl5QjhZbnlUN1F4T2Q5NUU4VHh3?oc=5",
-   "source": "Zawya",
-   "kind": "search",
-   "published": "2026-12-10T14:16+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Moves a notable waterfront project into active construction.",
-   "watch": false,
-   "headline": "Dutco Construction appointed for Dubai Peninsula Waterfront project",
-   "summary": "Dutco Construction has been chosen as the main contractor for the Dubai Peninsula Waterfront Hotel and Residential Towers.",
-   "why": "Contractor appointments signal active progress on key waterfront developments.",
-   "age_hours": 9.5,
+   "age_hours": 6.8,
    "topic": "Developer news"
   },
   {
@@ -55,7 +55,7 @@
    "headline": "Analysts identify projected property hotspots in Dubai for 2027",
    "summary": "Market reports explore upcoming geographic areas expected to perform strongly as property hotspots by 2027.",
    "why": "Identifying future hotspots helps investors target high-growth areas early.",
-   "age_hours": 10.8,
+   "age_hours": 11.4,
    "topic": "Supply & market reports"
   },
   {
@@ -74,7 +74,7 @@
    "headline": "Tabreed and SAAS Properties partner for sustainable infrastructure",
    "summary": "Tabreed and SAAS Properties signed an agreement to boost sustainable cooling infrastructure in luxury Abu Dhabi real estate.",
    "why": "Green infrastructure partnerships influence luxury development standards and buyer preferences.",
-   "age_hours": 7.5,
+   "age_hours": 8.1,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -94,7 +94,7 @@
    "headline": "Aldar and Dubai Holding Prepare for Grounds Launch",
    "summary": "Aldar Properties and Dubai Holding are getting ready to introduce the Grounds project. This partnership highlights ongoing major developments in the region.",
    "why": "New project launches directly impact local market supply and buyer interest.",
-   "age_hours": 18.0,
+   "age_hours": 18.5,
    "topic": "aldar"
   },
   {
@@ -113,7 +113,7 @@
    "headline": "Sobha Realty prepares second phase of Abu Dhabi masterplan",
    "summary": "Sobha Realty is getting ready to launch the next phase of its Abu Dhabi masterplan development.",
    "why": "New masterplan phases expand investment options in the regional market.",
-   "age_hours": 21.7,
+   "age_hours": 22.3,
    "topic": "abu dhabi"
   },
   {
@@ -132,7 +132,7 @@
    "headline": "Dubai Municipality and Land Department partner on digital twin",
    "summary": "Dubai Municipality and the Dubai Land Department have signed a memorandum of understanding to advance digital twin technology applications.",
    "why": "Digital mapping initiatives improve urban planning and property sector transparency.",
-   "age_hours": 4.7,
+   "age_hours": 5.3,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -152,7 +152,7 @@
    "headline": "RTA partners with firms to enhance transport services",
    "summary": "Dubai's RTA has formed new partnerships incorporating AI and loyalty rewards to improve public transport.",
    "why": "Transport upgrades affect neighborhood accessibility and long-term property appeal.",
-   "age_hours": 5.8,
+   "age_hours": 6.4,
    "topic": "Infrastructure"
   },
   {
@@ -171,7 +171,7 @@
    "headline": "UAE Ministry and Ajman Land Department Sign Digital MoU",
    "summary": "The UAE Ministry of Justice and Ajman's real estate regulators have partnered to enhance digital verification for property ownership. This integration streamlines property powers of attorney and checks.",
    "why": "Digital integration improves regulatory processes and title security for transactions.",
-   "age_hours": 6.2,
+   "age_hours": 6.7,
    "topic": "Regulation & fees"
   },
   {
@@ -190,18 +190,18 @@
    "headline": "Lagos-UAE Roadshow Connects Investors to Real Estate Opportunities",
    "summary": "An upcoming roadshow links Nigerian investors with lifestyle and business options in the UAE property market.",
    "why": "This event aims to channel cross-border capital into UAE real estate.",
-   "age_hours": 10.8,
+   "age_hours": 11.3,
    "topic": "Macro & geopolitics",
    "more": 2
   }
  ],
  "window_hours": 24,
  "count_relevant": 26,
- "count_fetched": 398,
+ "count_fetched": 392,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (saved from an earlier run)",
- "as_of": "2026-12-10T23:48+04:00",
- "saved_at": "2026-12-10T23:48+04:00"
+ "mode": "AI summaries (gemini)",
+ "as_of": "2026-12-11T00:20+04:00",
+ "saved_at": "2026-12-11T00:20+04:00"
 }
