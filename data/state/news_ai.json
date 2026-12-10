@@ -442,6 +442,42 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "New market entrant has limited immediate impact."
+  },
+  "c8b9b6c40031": {
+   "relevant": false,
+   "headline": "Top UAE Golden Visa Consultants in Dubai",
+   "summary": "An article lists prominent consultants helping applicants secure UAE Golden Visas in Dubai.",
+   "why": "This is an advertorial or promotional directory listing rather than actionable property news.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Promotional directory with no direct market impact."
+  },
+  "f08ab3fc6c67": {
+   "relevant": true,
+   "headline": "RTA partners with firms to enhance transport services",
+   "summary": "Dubai's RTA has formed new partnerships incorporating AI and loyalty rewards to improve public transport.",
+   "why": "Transport upgrades affect neighborhood accessibility and long-term property appeal.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "General transit updates with minimal immediate real estate impact."
+  },
+  "eaff960d870f": {
+   "relevant": false,
+   "headline": "Rental Dispute Lawyers and Dubai Tenancy Rights",
+   "summary": "A legal overview outlines tenant rights and rental dispute lawyers operating in Dubai.",
+   "why": "This is a general legal guide rather than a new regulatory announcement or market update.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Informational legal article with no new policy changes."
+  },
+  "03f1984a2fd9": {
+   "relevant": true,
+   "headline": "Tabreed and SAAS Properties partner for sustainable infrastructure",
+   "summary": "Tabreed and SAAS Properties signed an agreement to boost sustainable cooling infrastructure in luxury Abu Dhabi real estate.",
+   "why": "Green infrastructure partnerships influence luxury development standards and buyer preferences.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Advances sustainable development standards in luxury real estate."
   }
  }
 }
