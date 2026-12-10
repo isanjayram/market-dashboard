@@ -343,6 +343,105 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Guides investor focus toward emerging high-growth locations."
+  },
+  "b1120721c170": {
+   "relevant": true,
+   "headline": "Aldar and Dubai Holding Prepare for Grounds Launch",
+   "summary": "Aldar Properties and Dubai Holding are getting ready to introduce the Grounds project. This partnership highlights ongoing major developments in the region.",
+   "why": "New project launches directly impact local market supply and buyer interest.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "New project launch increases market supply and developer activity."
+  },
+  "ecc50ceadab9": {
+   "relevant": true,
+   "headline": "Meraas Awards $139M Construction Deal to Al Ashram",
+   "summary": "Meraas has granted a significant construction contract worth $139 million to Al Ashram. The agreement supports ongoing development progress in the emirate.",
+   "why": "Construction contracts signal active progress on scheduled real estate deliveries.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Standard construction contract with minimal immediate market disruption."
+  },
+  "9a847871f9d3": {
+   "relevant": false,
+   "headline": "US Fed Watches AI Financial Risks",
+   "summary": "The US Federal Reserve is monitoring potential financial system vulnerabilities tied to artificial intelligence and cyber threats.",
+   "why": "The news focuses on US monetary policy and AI security rather than local real estate.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Lacks direct connection to local property or mortgage conditions."
+  },
+  "9780198ff958": {
+   "relevant": true,
+   "headline": "UAE Ministry and Ajman Land Department Sign Digital MoU",
+   "summary": "The UAE Ministry of Justice and Ajman's real estate regulators have partnered to enhance digital verification for property ownership. This integration streamlines property powers of attorney and checks.",
+   "why": "Digital integration improves regulatory processes and title security for transactions.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Administrative digital update with minimal immediate pricing effect."
+  },
+  "9b07f68cc752": {
+   "relevant": true,
+   "headline": "Tabreed and SAAS Partner on Sustainable Infrastructure",
+   "summary": "Tabreed and SAAS Properties have teamed up to advance sustainable infrastructure within luxury real estate in Abu Dhabi. The deal focuses on eco-friendly cooling solutions.",
+   "why": "Green infrastructure trends influence luxury development standards in the UAE.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Niche sustainability partnership with limited short-term market impact."
+  },
+  "6e772b9e0abe": {
+   "relevant": false,
+   "headline": "Best Business Centres in Dubai for Ejari",
+   "summary": "An overview highlighting top business centres in Dubai suitable for acquiring an Ejari and trade license address.",
+   "why": "This is a commercial business guide rather than direct residential real estate news.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "General business advice piece offering no new market data."
+  },
+  "6802092cf88b": {
+   "relevant": false,
+   "headline": "Best Airbnb Management Companies in Dubai",
+   "summary": "A guide listing top holiday home and Airbnb management companies for luxury apartments in Dubai.",
+   "why": "This is a promotional lifestyle and property management listicle without hard news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Informational listicle with no direct macroeconomic or policy changes."
+  },
+  "c52a6d9521b4": {
+   "relevant": true,
+   "headline": "Meraas Awards $138.9M Contract for Nourelle Development",
+   "summary": "Meraas has awarded a construction contract valued at $138.9 million for its Nourelle development in Dubai. This move advances construction timelines for the project.",
+   "why": "Contract awards reflect steady developer commitment and pipeline execution.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Routine construction update carrying low immediate market impact."
+  },
+  "e0c5be9c3d08": {
+   "relevant": true,
+   "headline": "Lagos-UAE Roadshow Connects Investors to Real Estate Opportunities",
+   "summary": "An upcoming roadshow links Nigerian investors with lifestyle and business options in the UAE property market.",
+   "why": "This event aims to channel cross-border capital into UAE real estate.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional event with minimal direct market change."
+  },
+  "e9ffbe9c9061": {
+   "relevant": true,
+   "headline": "Palmon Group Expands Access to UAE Property Platform",
+   "summary": "The property platform is now available to serve third-party clients.",
+   "why": "Opens up new technology and service channels for local property management.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Platform expansion does not significantly alter market fundamentals."
+  },
+  "5802294224de": {
+   "relevant": true,
+   "headline": "Zamelect Properties Launches with Backing from Zam Zam Brothers",
+   "summary": "A new property firm backed by the Zam Zam brothers enters the Dubai market.",
+   "why": "Represents new corporate entry into the local real estate sector.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "New market entrant has limited immediate impact."
   }
  }
 }
