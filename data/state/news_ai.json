@@ -370,6 +370,33 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Process updates do not directly alter current buyer costs."
+  },
+  "fde0450fd043": {
+   "relevant": true,
+   "headline": "RTA deploys new predictive tool for major event traffic",
+   "summary": "Dubai's RTA introduces advanced software to forecast traffic congestion ahead of large events.",
+   "why": "It improves citywide transit flow and accessibility for residents.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Minor improvement to traffic management."
+  },
+  "2f9526b654d0": {
+   "relevant": true,
+   "headline": "Dubai RTA forms councils to upgrade licensing services",
+   "summary": "Two new advisory councils are established by the RTA to enhance driving and vehicle registration procedures.",
+   "why": "It streamlines administrative processes for vehicle owners.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Administrative upgrade with minimal direct property market effect."
+  },
+  "f887f0ab3f54": {
+   "relevant": true,
+   "headline": "Aldar and Expo City form AED 1.75 billion partnership",
+   "summary": "Clifford Chance advised on a major joint real estate development venture between Aldar and Expo City Dubai.",
+   "why": "It drives significant new project supply in a key growth district.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Large-scale project boosts regional development activity."
   }
  }
 }

@@ -22,7 +22,7 @@
    "headline": "CBUAE raises base rate following US Federal Reserve decision",
    "summary": "The Central Bank of the UAE increased its base rate by 25 basis points to 4.15 percent. This adjustment mirrors the recent US Fed rate hike.",
    "why": "Higher interest rates directly impact mortgage borrowing costs for property buyers.",
-   "age_hours": 4.0,
+   "age_hours": 6.3,
    "topic": "Rates & mortgages"
   },
   {
@@ -41,7 +41,7 @@
    "headline": "Higher interest rates and project handovers pressure Dubai sellers",
    "summary": "Sellers face mounting pressure due to elevated rates and a massive wave of scheduled handovers.",
    "why": "Shifting supply dynamics and financing costs directly alter seller pricing strategies.",
-   "age_hours": 9.7,
+   "age_hours": 12.0,
    "topic": "Supply & market reports"
   },
   {
@@ -60,7 +60,7 @@
    "headline": "HRE Development names f\u00e4m Properties exclusive sales partner",
    "summary": "f\u00e4m Properties is appointed as the exclusive sales partner for Dubai's Sakura Gardens project. This follows the successful sell-out of the first phase.",
    "why": "It highlights active sales partnerships for upcoming residential inventory in Dubai.",
-   "age_hours": 4.4,
+   "age_hours": 6.8,
    "topic": "Developer news"
   },
   {
@@ -83,28 +83,9 @@
    "headline": "Dubai Land Department adopts AI to transform the property sector",
    "summary": "The Dubai Land Department is taking significant steps to integrate artificial intelligence into the local real estate market.",
    "why": "It shows how technology is starting to reshape administrative processes in the property sector.",
-   "age_hours": 11.5,
+   "age_hours": 13.9,
    "topic": "Regulation & fees",
    "more": 1
-  },
-  {
-   "id": "7cb838b0f68d",
-   "title": "Dutco lands Dubai Peninsula waterfront hotel, residential tower contract",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT21MV0JvVW9TdnhaWGV2dFJGQ2JTWW00VHlVVnpNbDQwdTRSLXllRjhaUEpRTFdKemctT2xFd2V1eE1FYXNIdDk2N3loZVhvd2tQTXpHT3JZb2tqNXI1YmVUZ2hNN0h2OUtrT0tCOFhHNVhPZ1RITU9fVEtnYTYybW51RmdzSXdRclNURHI0cWJFaFJMTVItVE5JZFlKRXlYRGctUUFlOHBLbVE?oc=5",
-   "source": "TradeArabia",
-   "kind": "search",
-   "published": "2026-12-10T22:11+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands local residential and hospitality supply.",
-   "watch": false,
-   "headline": "Dutco secures Dubai Peninsula waterfront development contract",
-   "summary": "Dutco has won the main contract to construct a new waterfront hotel and residential tower at Dubai Peninsula. The project adds fresh inventory to the emirate's luxury property sector.",
-   "why": "It highlights major new real estate construction activity in a prime Dubai location.",
-   "age_hours": 22.2,
-   "topic": "Developer news"
   },
   {
    "id": "293d5641c09c",
@@ -112,7 +93,7 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclFNSFRzREN6VTJ4cTYtOGdKUFBsWFNyUVN2aDViRE9oeG9wLUc0b2YzQVNEX2FaSkdJNFVHUHgzZURqdDJwUUlzZXhhcUxHZ01rQlhrSmZKZklDdmNVS3VycEZCQVRQd3VhVjJGU09od3MtSGhndWNiR2VkTDhmbFo3aWk2MWo5THJMakhqUVp6TW5TT3Ytd2lzVUZkcEQ2?oc=5",
    "source": "Gulf Today",
    "kind": "search",
-   "published": "2026-12-11T19:02+04:00",
+   "published": "2026-12-11T20:41+04:00",
    "tags": [],
    "teaser": "",
    "category": "Regulation & fees",
@@ -122,8 +103,27 @@
    "headline": "Dubai Court cancels an off-plan villa purchase agreement",
    "summary": "Local judicial authorities have issued a ruling to void a specific off-plan villa transaction contract.",
    "why": "Legal precedents regarding off-plan contracts affect buyer and developer obligations.",
-   "age_hours": 1.3,
+   "age_hours": 2.0,
    "topic": "Regulation & fees"
+  },
+  {
+   "id": "f887f0ab3f54",
+   "title": "Clifford Chance advises Expo City Dubai on AED1.75 billion development joint venture with Aldar",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNajZwcEhGQ2Nxc2hBaGVEbXV6Y3RCYTUxamlaMmE3WDBFWlJVQmNVQUFsUjNJRE13UlBHNGpJaWMzQVVHNV9TSXBZVUprXzJSQUtDUDdmZ3pYT0NWRWFqMnBld2hQd2Z0N2p1WDVEcWZJdWJObzVsUU9tcUtFaU1SVjNVMk1tN2gwZGMyTllTYmtNdXBGQU9hQnJHbWNWQUtLejBBc05lc0tEQUtzRkJoSHFXX1RHVFMtUjljcEk1dk03M05LTHoyejMtMktvUQ?oc=5",
+   "source": "Clifford Chance",
+   "kind": "search",
+   "published": "2026-12-11T19:07+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Large-scale project boosts regional development activity.",
+   "watch": false,
+   "headline": "Aldar and Expo City form AED 1.75 billion partnership",
+   "summary": "Clifford Chance advised on a major joint real estate development venture between Aldar and Expo City Dubai.",
+   "why": "It drives significant new project supply in a key growth district.",
+   "age_hours": 3.6,
+   "topic": "aldar"
   },
   {
    "id": "307490b61e75",
@@ -146,7 +146,7 @@
    "headline": "Emaar boosts Dubai index while Abu Dhabi declines",
    "summary": "Emaar shares drove gains on the Dubai financial index. Meanwhile, the Abu Dhabi market dropped due to weakness in IHC.",
    "why": "Market performance of major developers influences overall investor sentiment.",
-   "age_hours": 3.7,
+   "age_hours": 6.0,
    "topic": "abu dhabi"
   },
   {
@@ -168,7 +168,7 @@
    "headline": "Guide to UAE Golden Visa qualification and application",
    "summary": "Details have been outlined regarding who qualifies for the UAE Golden Visa and the application process.",
    "why": "Residency rules heavily influence long-term property investment decisions in the UAE.",
-   "age_hours": 5.1,
+   "age_hours": 7.4,
    "topic": "golden visa"
   },
   {
@@ -192,43 +192,36 @@
    "headline": "DLD concludes GITEX GLOBAL 2026 with new smart solutions",
    "summary": "The Dubai Land Department finished its participation at GITEX GLOBAL 2026 by forging strategic partnerships. It also showcased smart real estate services supporting the Dubai Cashless Strategy.",
    "why": "New digital initiatives affect how property transactions and government services are processed.",
-   "age_hours": 2.4,
+   "age_hours": 4.7,
    "topic": "dld"
   },
   {
-   "id": "47675fbf2d1c",
+   "id": "fde0450fd043",
    "title": "Can Dubai predict traffic jams before a major event? RTA\u2019s new tool puts it to the test",
-   "link": "https://gulfnews.com/uae/transport/can-dubai-predict-traffic-jams-before-a-major-event-rtas-new-tool-puts-it-to-the-test-1.500780383",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS1psYXdscFpiSl9HbHF4SnRCb0l1R2tWSUYyNlEwZUY2eGNWaXc5ZTl2NEVrYXZ6amlSNE1CZ1RLaE5wZGlzMEkxTEFHSmQ1ek85Q0Z2NDF6YlBOdEMwRG1kRkx3N2JDM0RUelhxYnFjWXEyZ3RVSjFkMl9aMXAza1luRGdEajhwWGoxWUZGQk1lSU5fUzhLZ3l2WXo5TktCYmxVeGx3WElqQUNVZWhCZGMtMXIxUjNWVXhBN2lYQzNrZ3dIenVQN1VGa1ZaQlB2VlpFVjBaaV82THVxdXRz0gHfAUFVX3lxTE9LWmxhd2xwWmJKX0dscXhKdEJvSXVHa1ZJRjI2UTBlRjZ4Y1ZpdzllOXY0RWthdnpqaVI0TUJnVEtoTnBkaXMwSTFMQUdKZDV6TzlDRnY0MXpiUE50QzBEbWRGTHc3YkMzRFR6WHFicWNZcTJndFVKMWQyX1oxcDNrWW5EZ0RqOHBYajFZRkZCTWVJTl9TOEtneXZZejlOS0JibFV4bHdYSWpBQ1VlaEJkYy0xcjFSM1ZVeEE3aVhDM2tnd0h6dVA3VUZrVlpCUHZWWkVWMFppXzZMdXF1dHM?oc=5",
    "source": "Gulf News",
-   "kind": "outlet",
+   "kind": "search",
    "published": "2026-12-11T17:49+04:00",
-   "tags": [
-    "Transport",
-    "Living-Transport",
-    "Dubai"
-   ],
-   "teaser": "Dubai: How long could taxi queues get at a major event, which roads are likely to face congestion and what happens if more visitors arrive than expected? Dubai\u2019s Roads and Transport Authority (RTA) is using artificial intelligence (AI) to anticipate these challenges before they occur. Showcased at GITEX Global 2026, the newly introduced EventLens platform uses AI, big data analytics and digital tw",
+   "tags": [],
+   "teaser": "",
    "category": "Infrastructure",
    "impact": "Low",
-   "impact_reason": "Improves local traffic forecasting.",
+   "impact_reason": "Minor improvement to traffic management.",
    "watch": false,
-   "also": [
-    "Gulf News"
-   ],
-   "headline": "RTA introduces AI tool to predict event traffic",
-   "summary": "Dubai's RTA is utilizing artificial intelligence to anticipate traffic congestion and taxi queues during major events. The technology tests various visitor influx scenarios beforehand.",
-   "why": "Better traffic management improves accessibility and appeal across different city districts.",
-   "age_hours": 2.6,
+   "headline": "RTA deploys new predictive tool for major event traffic",
+   "summary": "Dubai's RTA introduces advanced software to forecast traffic congestion ahead of large events.",
+   "why": "It improves citywide transit flow and accessibility for residents.",
+   "age_hours": 4.9,
    "topic": "Infrastructure"
   }
  ],
  "window_hours": 24,
- "count_relevant": 19,
- "count_fetched": 425,
+ "count_relevant": 18,
+ "count_fetched": 399,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-11T20:22+04:00",
- "saved_at": "2026-12-11T20:22+04:00"
+ "as_of": "2026-12-11T22:42+04:00",
+ "saved_at": "2026-12-11T22:43+04:00"
 }
