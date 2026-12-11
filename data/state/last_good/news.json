@@ -22,7 +22,7 @@
    "headline": "CBUAE raises base rate following US Federal Reserve decision",
    "summary": "The Central Bank of the UAE increased its base rate by 25 basis points to 4.15 percent. This adjustment mirrors the recent US Fed rate hike.",
    "why": "Higher interest rates directly impact mortgage borrowing costs for property buyers.",
-   "age_hours": 7.8,
+   "age_hours": 8.6,
    "topic": "Rates & mortgages"
   },
   {
@@ -41,7 +41,7 @@
    "headline": "Higher interest rates and project handovers pressure Dubai sellers",
    "summary": "Sellers face mounting pressure due to elevated rates and a massive wave of scheduled handovers.",
    "why": "Shifting supply dynamics and financing costs directly alter seller pricing strategies.",
-   "age_hours": 13.4,
+   "age_hours": 14.3,
    "topic": "Supply & market reports"
   },
   {
@@ -60,7 +60,7 @@
    "headline": "HRE Development names f\u00e4m Properties exclusive sales partner",
    "summary": "f\u00e4m Properties is appointed as the exclusive sales partner for Dubai's Sakura Gardens project. This follows the successful sell-out of the first phase.",
    "why": "It highlights active sales partnerships for upcoming residential inventory in Dubai.",
-   "age_hours": 8.2,
+   "age_hours": 9.0,
    "topic": "Developer news"
   },
   {
@@ -79,7 +79,7 @@
    "headline": "Dubai Court cancels an off-plan villa purchase agreement",
    "summary": "Local judicial authorities have issued a ruling to void a specific off-plan villa transaction contract.",
    "why": "Legal precedents regarding off-plan contracts affect buyer and developer obligations.",
-   "age_hours": 3.4,
+   "age_hours": 4.3,
    "topic": "Regulation & fees",
    "more": 1
   },
@@ -99,7 +99,7 @@
    "headline": "Aldar and Expo City form AED 1.75 billion partnership",
    "summary": "Clifford Chance advised on a major joint real estate development venture between Aldar and Expo City Dubai.",
    "why": "It drives significant new project supply in a key growth district.",
-   "age_hours": 5.0,
+   "age_hours": 5.9,
    "topic": "aldar"
   },
   {
@@ -123,7 +123,7 @@
    "headline": "Emaar boosts Dubai index while Abu Dhabi declines",
    "summary": "Emaar shares drove gains on the Dubai financial index. Meanwhile, the Abu Dhabi market dropped due to weakness in IHC.",
    "why": "Market performance of major developers influences overall investor sentiment.",
-   "age_hours": 7.4,
+   "age_hours": 8.3,
    "topic": "abu dhabi"
   },
   {
@@ -145,7 +145,7 @@
    "headline": "DLD and Digital Dubai leverage AI for real estate data",
    "summary": "Dubai Land Department and Digital Dubai are partnering to utilize artificial intelligence for property sector data.",
    "why": "Government digital initiatives streamline property data management and market insights.",
-   "age_hours": 22.7,
+   "age_hours": 23.6,
    "topic": "Regulation & fees"
   },
   {
@@ -169,7 +169,7 @@
    "headline": "DLD concludes GITEX GLOBAL 2026 with new smart solutions",
    "summary": "The Dubai Land Department finished its participation at GITEX GLOBAL 2026 by forging strategic partnerships. It also showcased smart real estate services supporting the Dubai Cashless Strategy.",
    "why": "New digital initiatives affect how property transactions and government services are processed.",
-   "age_hours": 6.1,
+   "age_hours": 7.0,
    "topic": "dld"
   },
   {
@@ -188,7 +188,7 @@
    "headline": "RTA deploys new predictive tool for major event traffic",
    "summary": "Dubai's RTA introduces advanced software to forecast traffic congestion ahead of large events.",
    "why": "It improves citywide transit flow and accessibility for residents.",
-   "age_hours": 6.3,
+   "age_hours": 7.2,
    "topic": "Infrastructure"
   },
   {
@@ -207,17 +207,17 @@
    "headline": "Dubai RTA forms councils to upgrade licensing services",
    "summary": "Two new advisory councils are established by the RTA to enhance driving and vehicle registration procedures.",
    "why": "It streamlines administrative processes for vehicle owners.",
-   "age_hours": 8.0,
+   "age_hours": 8.9,
    "topic": "Infrastructure"
   }
  ],
  "window_hours": 24,
  "count_relevant": 17,
- "count_fetched": 398,
+ "count_fetched": 394,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-12T00:07+04:00",
- "saved_at": "2026-12-12T00:07+04:00"
+ "as_of": "2026-12-12T00:59+04:00",
+ "saved_at": "2026-12-12T00:59+04:00"
 }

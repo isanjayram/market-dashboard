@@ -208,6 +208,33 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Operational automation has minimal direct effect on buyers."
+  },
+  "c8b9b6c40031": {
+   "relevant": false,
+   "headline": "Top UAE Golden Visa Consultants in Dubai",
+   "summary": "An overview of leading consultants assisting with UAE Golden Visas in Dubai.",
+   "why": "This is an advisory list rather than a regulatory update or direct news item.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Merely lists third-party advisory firms."
+  },
+  "5a8363dc17ff": {
+   "relevant": true,
+   "headline": "Dubai Land Department and Municipality Partner on Digital Twin Tech",
+   "summary": "Dubai Municipality and the DLD have signed an agreement to collaborate on digital twin applications.",
+   "why": "This technological advancement affects long-term urban planning and property administration.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances property sector infrastructure and mapping."
+  },
+  "6e772b9e0abe": {
+   "relevant": false,
+   "headline": "Best Dubai Business Centres for Ejari and Licences",
+   "summary": "A guide highlighting optimal business center locations for obtaining an Ejari and trade license.",
+   "why": "This is a commercial business services guide rather than a real estate news update.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Provides commercial setup advice rather than property news."
   }
  }
 }
