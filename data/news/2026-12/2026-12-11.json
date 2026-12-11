@@ -372,5 +372,240 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "rent"
+},
+{
+"id": "fa4d33ca6b3e",
+"headline": "CBUAE raises base rate following US Federal Reserve decision",
+"summary": "The Central Bank of the UAE increased its base rate by 25 basis points to 4.15 percent. This adjustment mirrors the recent US Fed rate hike.",
+"why": "Higher interest rates directly impact mortgage borrowing costs for property buyers.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/uae-interest-rate-hike-mortgages-businesses-2027/?utm_source=rss&utm_medium=rss&utm_campaign=uae-interest-rate-hike-mortgages-businesses-2027",
+"published": "2026-12-11T16:22+04:00",
+"category": "Rates & mortgages",
+"impact": "High",
+"impact_reason": "Increases mortgage borrowing costs for buyers.",
+"watch": false,
+"topic": "Rates & mortgages"
+},
+{
+"id": "0dbe0a7f9e3c",
+"headline": "Higher interest rates and project handovers pressure Dubai sellers",
+"summary": "Sellers face mounting pressure due to elevated rates and a massive wave of scheduled handovers.",
+"why": "Shifting supply dynamics and financing costs directly alter seller pricing strategies.",
+"source": "The National Law Review",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNU4za053bUQxTkZ6ZngzQk1zLVQyakhsRTExZjFZRFU3aHdTRXlHZ0dDcERVNmVCb0NYV3Q0TWZaZVM5aFNPUU5Gb1VIYm0xV1VUN2xiUGhBYTAxTGFpbFl4emxrRGhsYzJ6ZnVuTVcwN1BmOU9RTTRLamk0U2NrY0s3T0dqU3hSUHp1SGJxZ2J4YWs4cFhWZWk0MVdLWU1qX2xQUEp0azhaWUJBS1U3ZQ?oc=5",
+"published": "2026-12-11T10:42+04:00",
+"category": "Supply & market reports",
+"impact": "High",
+"impact_reason": "Increased supply and rates shift bargaining power to buyers.",
+"watch": false,
+"topic": "Supply & market reports"
+},
+{
+"id": "64a67c67526c",
+"headline": "HRE Development names fäm Properties exclusive sales partner",
+"summary": "fäm Properties is appointed as the exclusive sales partner for Dubai's Sakura Gardens project. This follows the successful sell-out of the first phase.",
+"why": "It highlights active sales partnerships for upcoming residential inventory in Dubai.",
+"source": "Zawya",
+"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPU09MaE51MWpqbmJjc2c2b3BpSFpJcDdLbWwzeU8wbVgwMjZBRkVOOEMwS1M2RVRITzhGb2VFUmxYWXFHUGdINlNwZ3RoYllaMm1RclNZR1RiUEFzMno0eEJReldQODlfMkFrUlhScngyMFRseFpELVNWYVRCTGlQSV9tZmVKWHg3di1yT01HRjgwczY0UmVGLVNEdzBTV3NZMUgxaE5GWGtXV0lwS29QN0M4R19CYXRXemEwNHdVSnVhMEZFMnFWQmxWdEVnOW9PR3NOeXBiemxNLW9KVjZ5UXB0eFQ2ZHlMYm5MRnVDZ18zNFBERHNvQkhtTXZCSm0wSTduYkhVemxxY21MX0dpTw?oc=5",
+"published": "2026-12-11T15:57+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Reflects ongoing developer sales activity and partnerships.",
+"watch": false,
+"topic": "Developer news"
+},
+{
+"id": "ffded2035cfe",
+"headline": "Dubai Land Department adopts AI to transform the property sector",
+"summary": "The Dubai Land Department is taking significant steps to integrate artificial intelligence into the local real estate market.",
+"why": "It shows how technology is starting to reshape administrative processes in the property sector.",
+"source": "Gulf Business",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSXppOVpfam95RWVkb2VNNVlZN3RXLXdlYWRNUUNmeTNyNnlQT2tCY1drVUlmY2RmY0R0TDV6T1NoVGZNMVNnZTVsbWE2MFBEajcySDFPaW5OcVJ5SWRZdHlUYmtXM3otUUV0SHo0Z3U1b29kU214blJsekd4aThSWHVoWkN3Y3F5SFhVdy1oVUxUNGtoMXlnQkkxbmp5Q0Q3NTc2a21kX0xJbDNCY29zaE9DNDRtdU5FQURBWFRDNDMtdHJQcWJ6MUhXVUJOZnlIRTMxbEVvai1mRlhhSl9STQ?oc=5",
+"published": "2026-12-11T08:50+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Improves data transparency and administrative efficiency.",
+"watch": false,
+"also": [
+"Gulf Business",
+"Gulf Business"
+],
+"more": 1,
+"topic": "Regulation & fees"
+},
+{
+"id": "5cd2109e73d7",
+"headline": "Dubai rental market heading for a record-breaking performance",
+"summary": "The rental sector is on track for a historic year as the top ten most sought-after neighborhoods are identified.",
+"why": "It provides valuable leasing trends across key residential communities.",
+"source": "Arabian Business",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcGZKc2pTckpKa3JUZHlWT3ZkR3RfX0VsNkV4bWpyc01pNVNuWW5NVlRGaWFHM2ZGTExpTzl4ZWNtMThrZXlCMW42T3Q0bzEtWElTYmJTM0kwUTZmQkJtUkFQVTVKVkw3Skk3YTFKZS1sODR2aDNfRmNlQ2lYRmM5MW84WWVFMjYwSlNhX2VGM3R3dTU2YUZoLXRzUUhfdnM5aDEtb0xDVGJob1IyYzVuMkxWZmhPZWpiLXBSdGpoZE9rSVRnOS1jaHhB?oc=5",
+"published": "2026-12-09T21:48+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Highlights high-demand areas influencing tenant pricing.",
+"watch": false,
+"topic": "Supply & market reports"
+},
+{
+"id": "293d5641c09c",
+"headline": "Dubai Court cancels an off-plan villa purchase agreement",
+"summary": "Local judicial authorities have issued a ruling to void a specific off-plan villa transaction contract.",
+"why": "Legal precedents regarding off-plan contracts affect buyer and developer obligations.",
+"source": "Gulf Today",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclFNSFRzREN6VTJ4cTYtOGdKUFBsWFNyUVN2aDViRE9oeG9wLUc0b2YzQVNEX2FaSkdJNFVHUHgzZURqdDJwUUlzZXhhcUxHZ01rQlhrSmZKZklDdmNVS3VycEZCQVRQd3VhVjJGU09od3MtSGhndWNiR2VkTDhmbFo3aWk2MWo5THJMakhqUVp6TW5TT3Ytd2lzVUZkcEQ2?oc=5",
+"published": "2026-12-11T19:02+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Reinforces legal protections for off-plan property buyers.",
+"watch": false,
+"topic": "Regulation & fees"
+},
+{
+"id": "307490b61e75",
+"headline": "Emaar boosts Dubai index while Abu Dhabi declines",
+"summary": "Emaar shares drove gains on the Dubai financial index. Meanwhile, the Abu Dhabi market dropped due to weakness in IHC.",
+"why": "Market performance of major developers influences overall investor sentiment.",
+"source": "Investify",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0pzbDhpMWVHalFVUWRmQWNHLWEwaDlvbl9fR2hOQ0RSaDNwZExXSGswSklsQUVmMEVoUGZVbkdHTHMwS0d1VUZLWVlQQ2d1MlN6R2tMaHkyb0hrbkRpVHZVazhWZzZ2QldldmI5S3hiZGY4cUZFVjVoWjFfLVhCaXFpeVNyenJEbndMa09YME5HdHBYQUR3TnVndE94cnNV?oc=5",
+"published": "2026-12-11T16:41+04:00",
+"category": "Macro & geopolitics",
+"impact": "Medium",
+"impact_reason": "Indicates shifts in local market sentiment.",
+"watch": false,
+"also": [
+"Investify",
+"Business Recorder",
+"Business Recorder"
+],
+"topic": "abu dhabi"
+},
+{
+"id": "d1a11728fb5c",
+"headline": "Guide to UAE Golden Visa qualification and application",
+"summary": "Details have been outlined regarding who qualifies for the UAE Golden Visa and the application process.",
+"why": "Residency rules heavily influence long-term property investment decisions in the UAE.",
+"source": "Time Out Dubai",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN2VzOTV2b2E4RThRckZfSnNJUzI4eUxnVzltenpmZ1B1MDlGX1R1WG85ZzNiWjVIekFKclNCSzZ1TEptOUEtOUlCR2tBeHlmeERqM2x3aWNndnQ3U19MVUVVanRPY1VpanZVNjhFOEZvQTRfS2JyZnNMT2d5UXdSZVNncEdPZmh6NFBmWm1aSlJ6TW9aM19EVmR6a0pWWHVCUjd4MTZsZm4?oc=5",
+"published": "2026-12-11T15:18+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "AFFECTS long-term investor residency eligibility.",
+"watch": false,
+"also": [
+"Time Out Dubai"
+],
+"topic": "golden visa"
+},
+{
+"id": "84bb2e5d7188",
+"headline": "DLD and Digital Dubai leverage AI for real estate data",
+"summary": "Dubai Land Department and Digital Dubai are partnering to utilize artificial intelligence for property sector data.",
+"why": "Government digital initiatives streamline property data management and market insights.",
+"source": "www.wam.ae",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGdldGNVWUFrdDd5YnByMkFlOEZMamNrOXZYQTVucHBmbUFZUGxMV3NCQ3czMThvek1rdXRCeG1iRHdsS204djZIMlNoVW9lOTM1U3M1ZHVBODI1SlRLTlZpdFJvLUdxNFBIaWI4bWRTWjNxVmpxQWktYm8ySUdScGJaU0toSG5QLWlVQVJR?oc=5",
+"published": "2026-12-11T01:25+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Enhances transparency through better government data utilization.",
+"watch": false,
+"also": [
+"www.wam.ae"
+],
+"topic": "Regulation & fees"
+},
+{
+"id": "bda2e98811e6",
+"headline": "DLD concludes GITEX GLOBAL 2026 with new smart solutions",
+"summary": "The Dubai Land Department finished its participation at GITEX GLOBAL 2026 by forging strategic partnerships. It also showcased smart real estate services supporting the Dubai Cashless Strategy.",
+"why": "New digital initiatives affect how property transactions and government services are processed.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/dld-concludes-gitex-global-2026-participation-with-strategic-partnerships-smart-real-estate-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=dld-concludes-gitex-global-2026-participation-with-strategic-partnerships-smart-real-estate-solutions",
+"published": "2026-12-11T18:00+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Introduces administrative and digital updates.",
+"watch": false,
+"topic": "dld"
+},
+{
+"id": "47675fbf2d1c",
+"headline": "RTA introduces AI tool to predict event traffic",
+"summary": "Dubai's RTA is utilizing artificial intelligence to anticipate traffic congestion and taxi queues during major events. The technology tests various visitor influx scenarios beforehand.",
+"why": "Better traffic management improves accessibility and appeal across different city districts.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/transport/can-dubai-predict-traffic-jams-before-a-major-event-rtas-new-tool-puts-it-to-the-test-1.500780383",
+"published": "2026-12-11T17:49+04:00",
+"category": "Infrastructure",
+"impact": "Low",
+"impact_reason": "Improves local traffic forecasting.",
+"watch": false,
+"also": [
+"Gulf News"
+],
+"topic": "Infrastructure"
+},
+{
+"id": "b20a772ed5e4",
+"headline": "Dubai RTA launches two new transport and licensing councils",
+"summary": "Dubai's RTA established the Driving Instruction Establishments Council and the Vehicle Technical Testing Council. These bodies aim to streamline communication and structure channels for industry partners.",
+"why": "Institutional updates affect the broader ecosystem supporting vehicle and driver services.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/living-in-uae/transport/dubai-rta-launches-two-councils-to-improve-driving-and-vehicle-licensing-services-1.500780230",
+"published": "2026-12-11T16:05+04:00",
+"category": "Infrastructure",
+"impact": "Low",
+"impact_reason": "Focuses on administrative sector coordination.",
+"watch": false,
+"also": [
+"Gulf News"
+],
+"topic": "Infrastructure"
+},
+{
+"id": "b67cca826cc0",
+"headline": "Dubai Municipality and DLD sign MoU for digital twin",
+"summary": "Dubai Municipality and the Dubai Land Department signed an agreement to integrate real estate data into the city's digital twin.",
+"why": "Integrating property data into urban planning tools enhances municipal insights.",
+"source": "Construction Week Online",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUEtOHpWRWdQckZJc3JNZk1xaDA3TkpWOWdpd1lZTDRsa194Zlhyb291VEJJTUl6OVhhazdkZ1pLdmFVTTR6MUJZZnlxS3dDbVNEaHZFYmp3OUxFalhYaGVBTVZSdk9sTk9SWHh6a2xSOHdDSWlINGFBTmNYMUVyYWdlUTg4VTdqbkU5NmJfeXVXQU9UaXVaNzVZdFFNWm9UTDJ0N05QYWZPcm1vMm9wRlh5SXpwV2VEcEtDVldlMVVPQmI2V1E?oc=5",
+"published": "2026-12-11T12:07+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Streamlines government data integration.",
+"watch": false,
+"also": [
+"Construction Week Online"
+],
+"topic": "dld"
+},
+{
+"id": "2aea40606360",
+"headline": "PRYPCO partners with ADI Chain for real estate tokenization",
+"summary": "PRYPCO has chosen ADI Chain as its exclusive partner for tokenizing real estate assets in the UAE.",
+"why": "Tokenization introduces new fractional investment models to the local market.",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWZ3bFVlazJ5U09DU2s1Nk1fMXJPaG5fdzh1UHF5M09Id1MxcHZ6dmViQmttX0lVV2w0cjVCZWV2ZzV2SzZ4MWE0SlZKandHdFI0Uk10a0E3NVd4OERKRERBMGxkcXlnWjFjd3FLa3FNWDVJaWpuY213NHpJTWF1anQ0anNBdkFZbGpnRnUtd2hlRkRLanZUTlRPSHpVMkZ2cm1VcW02QnBaZ0F0MVV3UEFtOGFnelNobXNzb2JidW5kN09NTVFPUlJTbzNKSnh0THhhLThKTE04V0NGV0ZLN0Z0YnVYZXRCRUxwel9wdm8?oc=5",
+"published": "2026-12-11T19:00+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "Emerging tech trend with limited immediate market-wide impact.",
+"watch": false,
+"topic": "Macro & geopolitics"
+},
+{
+"id": "a0bb9f1cc18e",
+"headline": "Saudi Printing and Packaging sells Dubai asset for AED 7.8M",
+"summary": "A Dubai property has been sold for AED 7.8 million, yielding a notable capital gain for the seller.",
+"why": "Corporate property transactions reflect ongoing commercial asset valuations.",
+"source": "PropNewsTime",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMU4zeTVRM1M0bzFhWmNnRWx4b25DZ3kzZGgtNG1IaTdQQ1V3dDl4X0puNlhncWxLRlJIQ19OQzVhM3lIQWV0dy1TUXlqZl9WY3Y0SkFEOXo1VTRXMGk5WEt0cEwzOV9YaW1jM09UX01PemdFVnNSckV0RF9xX1FxOVNuZ1lTRERqcnJkMm9ickFXX0ZBSmhRdWJJUlFDLUtmLV8tZW1YblNEZW1ZQ09zQ2NNYmtTaE5WNDNTR3pKd0ZaT3NRdmVnNVExRkg0SU1pcGFicnlCSTZvTi1Sc1UwUW5oV1JGN2tOQVpMb3RBem4?oc=5",
+"published": "2026-12-11T14:00+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "Single corporate transaction with minimal macro effect.",
+"watch": false,
+"topic": "Macro & geopolitics"
 }
 ]
