@@ -19,7 +19,7 @@
    "headline": "Abu Dhabi Property Sales Reach $3.4 Billion in November",
    "summary": "Abu Dhabi's real estate sector achieved $3.4 billion in property transactions during November. Residential sales value experienced a substantial surge of over fifty percent.",
    "why": "It highlights strong capital inflows and surging demand in the Abu Dhabi property market.",
-   "age_hours": 1.4,
+   "age_hours": 1.9,
    "topic": "abu dhabi"
   },
   {
@@ -38,7 +38,7 @@
    "headline": "Dubai air taxis scheduled for 2027 launch",
    "summary": "The RTA announced that Dubai's air taxi service will officially begin operations in the first half of 2027.",
    "why": "Advanced transport networks boost long-term neighborhood appeal and property values.",
-   "age_hours": 12.2,
+   "age_hours": 12.6,
    "topic": "Infrastructure"
   },
   {
@@ -57,7 +57,7 @@
    "headline": "HRE Appoints f\u00e4m Properties for Dubai Residential Project",
    "summary": "HRE has selected f\u00e4m Properties to manage sales for its premium residential development in Dubai. The partnership aims to drive buyer acquisition for the new prime offering.",
    "why": "It highlights key sales partnerships for upcoming residential projects in the local market.",
-   "age_hours": 0.7,
+   "age_hours": 1.1,
    "topic": "Developer news"
   },
   {
@@ -76,7 +76,7 @@
    "headline": "November new leases drive Dubai toward rental record",
    "summary": "New tenancy contracts in Dubai jumped 18.1 percent in November. The city is on track to set a new annual record for rental agreements.",
    "why": "High leasing activity highlights ongoing population growth and strong rental demand.",
-   "age_hours": 11.0,
+   "age_hours": 11.4,
    "topic": "Supply & market reports"
   },
   {
@@ -98,7 +98,7 @@
    "headline": "Aldar Capital Launches One Billion Dollar Real Estate Fund",
    "summary": "Aldar Capital has established a new one billion dollar fund targeting the UAE property market. The financial vehicle aims to expand the developer's footprint in the region.",
    "why": "This introduces significant institutional investment into the local property sector.",
-   "age_hours": 21.7,
+   "age_hours": 22.1,
    "topic": "aldar"
   },
   {
@@ -120,7 +120,7 @@
    "headline": "Understanding Dubai rent increase regulations for 2026",
    "summary": "A guide outlines permitted rent hikes in Dubai and provides steps for tenants facing steep increases.",
    "why": "Rental regulations directly affect landlord returns and tenant budgeting decisions.",
-   "age_hours": 6.4,
+   "age_hours": 6.9,
    "topic": "rent"
   },
   {
@@ -142,7 +142,7 @@
    "headline": "Dubai court orders refund for unregistered villa sale",
    "summary": "A Dubai court ruled that a developer must refund over AED 410,000 for an unregistered property transaction.",
    "why": "It reinforces legal protections for buyers against unauthorized property sales.",
-   "age_hours": 12.0,
+   "age_hours": 12.5,
    "topic": "Regulation & fees"
   },
   {
@@ -159,23 +159,23 @@
    "impact_reason": "Improves administrative efficiency and data transparency.",
    "watch": false,
    "also": [
-    "www.siliconindiahomes.com",
-    "Construction Week Online"
+    "Construction Week Online",
+    "www.siliconindiahomes.com"
    ],
    "headline": "Dubai Municipality and DLD integrate data into Digital Twin",
    "summary": "Property data from the Dubai Land Department has been integrated into the city's Digital Twin platform.",
    "why": "Enhanced data integration improves transparency and planning efficiency across the emirate.",
-   "age_hours": 21.2,
+   "age_hours": 21.7,
    "topic": "dld"
   }
  ],
  "window_hours": 24,
  "count_relevant": 12,
- "count_fetched": 366,
+ "count_fetched": 361,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-12T23:45+04:00",
- "saved_at": "2026-12-12T23:45+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-13T00:13+04:00",
+ "saved_at": "2026-12-13T00:13+04:00"
 }
