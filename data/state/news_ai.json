@@ -235,6 +235,87 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Provides commercial setup advice rather than property news."
+  },
+  "b4c066bfe6f4": {
+   "relevant": true,
+   "headline": "Abu Dhabi hits AED 12.5bn in November property sales",
+   "summary": "Abu Dhabi property transactions reached AED 12.5 billion in November. Residential sales values jumped over 50 percent compared to last year.",
+   "why": "It demonstrates strong capital inflow and surging buyer demand in the capital's residential sector.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong sector growth and rising property demand."
+  },
+  "c0ff83a99d0f": {
+   "relevant": true,
+   "headline": "Dubai air taxis scheduled for 2027 launch",
+   "summary": "The RTA announced that Dubai's air taxi service will officially begin operations in the first half of 2027.",
+   "why": "Advanced transport networks boost long-term neighborhood appeal and property values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Enhances connectivity and long-term community value."
+  },
+  "54ce10338943": {
+   "relevant": true,
+   "headline": "November new leases drive Dubai toward rental record",
+   "summary": "New tenancy contracts in Dubai jumped 18.1 percent in November. The city is on track to set a new annual record for rental agreements.",
+   "why": "High leasing activity highlights ongoing population growth and strong rental demand.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Indicates robust rental market activity and high demand."
+  },
+  "7c3d9a3b5e6c": {
+   "relevant": false,
+   "headline": "India housing supply compared to Dubai scale",
+   "summary": "India added massive housing supply this year, though affordable dream homes remain scarce.",
+   "why": "The article focuses primarily on the Indian housing market rather than UAE property.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Irrelevant to the local Dubai real estate market."
+  },
+  "5e1b53019bf8": {
+   "relevant": true,
+   "headline": "Understanding Dubai rent increase regulations for 2026",
+   "summary": "A guide outlines permitted rent hikes in Dubai and provides steps for tenants facing steep increases.",
+   "why": "Rental regulations directly affect landlord returns and tenant budgeting decisions.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Provides general guidance rather than new policy changes."
+  },
+  "918aaaf11da0": {
+   "relevant": true,
+   "headline": "Dubai court orders refund for unregistered villa sale",
+   "summary": "A Dubai court ruled that a developer must refund over AED 410,000 for an unregistered property transaction.",
+   "why": "It reinforces legal protections for buyers against unauthorized property sales.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Reinforces existing legal protections for property buyers."
+  },
+  "0472cf56a716": {
+   "relevant": false,
+   "headline": "Abid Akbar Technical Services launches new website",
+   "summary": "A technical services firm has launched a new platform to assist property owners.",
+   "why": "This is a corporate announcement and digital launch rather than market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Corporate advertisement with no direct market impact."
+  },
+  "b743d98e5601": {
+   "relevant": true,
+   "headline": "Dubai Municipality and DLD integrate data into Digital Twin",
+   "summary": "Property data from the Dubai Land Department has been integrated into the city's Digital Twin platform.",
+   "why": "Enhanced data integration improves transparency and planning efficiency across the emirate.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Improves administrative efficiency and data transparency."
+  },
+  "54a4b1a0fb37": {
+   "relevant": true,
+   "headline": "Aldar Capital Launches One Billion Dollar Real Estate Fund",
+   "summary": "Aldar Capital has established a new one billion dollar fund targeting the UAE property market. The financial vehicle aims to expand the developer's footprint in the region.",
+   "why": "This introduces significant institutional investment into the local property sector.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Boosts liquidity and investment in the property market."
   }
  }
 }
