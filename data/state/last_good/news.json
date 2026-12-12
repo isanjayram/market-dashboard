@@ -16,7 +16,7 @@
    "headline": "Abu Dhabi hits AED 12.5bn in November property sales",
    "summary": "Abu Dhabi property transactions reached AED 12.5 billion in November. Residential sales values jumped over 50 percent compared to last year.",
    "why": "It demonstrates strong capital inflow and surging buyer demand in the capital's residential sector.",
-   "age_hours": 5.8,
+   "age_hours": 7.7,
    "topic": "abu dhabi"
   },
   {
@@ -35,7 +35,7 @@
    "headline": "Dubai air taxis scheduled for 2027 launch",
    "summary": "The RTA announced that Dubai's air taxi service will officially begin operations in the first half of 2027.",
    "why": "Advanced transport networks boost long-term neighborhood appeal and property values.",
-   "age_hours": 8.0,
+   "age_hours": 9.8,
    "topic": "Infrastructure"
   },
   {
@@ -54,7 +54,7 @@
    "headline": "November new leases drive Dubai toward rental record",
    "summary": "New tenancy contracts in Dubai jumped 18.1 percent in November. The city is on track to set a new annual record for rental agreements.",
    "why": "High leasing activity highlights ongoing population growth and strong rental demand.",
-   "age_hours": 6.8,
+   "age_hours": 8.6,
    "topic": "Supply & market reports"
   },
   {
@@ -76,27 +76,8 @@
    "headline": "Aldar Capital Launches One Billion Dollar Real Estate Fund",
    "summary": "Aldar Capital has established a new one billion dollar fund targeting the UAE property market. The financial vehicle aims to expand the developer's footprint in the region.",
    "why": "This introduces significant institutional investment into the local property sector.",
-   "age_hours": 17.5,
+   "age_hours": 19.3,
    "topic": "aldar"
-  },
-  {
-   "id": "293d5641c09c",
-   "title": "Dubai Court orders off-plan villa sale contract to be void",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclFNSFRzREN6VTJ4cTYtOGdKUFBsWFNyUVN2aDViRE9oeG9wLUc0b2YzQVNEX2FaSkdJNFVHUHgzZURqdDJwUUlzZXhhcUxHZ01rQlhrSmZKZklDdmNVS3VycEZCQVRQd3VhVjJGU09od3MtSGhndWNiR2VkTDhmbFo3aWk2MWo5THJMakhqUVp6TW5TT3Ytd2lzVUZkcEQ2?oc=5",
-   "source": "Gulf Today",
-   "kind": "search",
-   "published": "2026-12-11T20:42+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Reinforces legal protections for off-plan property buyers.",
-   "watch": false,
-   "headline": "Dubai Court cancels an off-plan villa purchase agreement",
-   "summary": "Local judicial authorities have issued a ruling to void a specific off-plan villa transaction contract.",
-   "why": "Legal precedents regarding off-plan contracts affect buyer and developer obligations.",
-   "age_hours": 22.9,
-   "topic": "Regulation & fees"
   },
   {
    "id": "5e1b53019bf8",
@@ -117,7 +98,7 @@
    "headline": "Understanding Dubai rent increase regulations for 2026",
    "summary": "A guide outlines permitted rent hikes in Dubai and provides steps for tenants facing steep increases.",
    "why": "Rental regulations directly affect landlord returns and tenant budgeting decisions.",
-   "age_hours": 2.2,
+   "age_hours": 4.1,
    "topic": "rent"
   },
   {
@@ -139,7 +120,7 @@
    "headline": "Dubai court orders refund for unregistered villa sale",
    "summary": "A Dubai court ruled that a developer must refund over AED 410,000 for an unregistered property transaction.",
    "why": "It reinforces legal protections for buyers against unauthorized property sales.",
-   "age_hours": 7.8,
+   "age_hours": 9.6,
    "topic": "Regulation & fees"
   },
   {
@@ -162,17 +143,17 @@
    "headline": "Dubai Municipality and DLD integrate data into Digital Twin",
    "summary": "Property data from the Dubai Land Department has been integrated into the city's Digital Twin platform.",
    "why": "Enhanced data integration improves transparency and planning efficiency across the emirate.",
-   "age_hours": 17.0,
+   "age_hours": 18.8,
    "topic": "dld"
   }
  ],
  "window_hours": 24,
- "count_relevant": 12,
- "count_fetched": 372,
+ "count_relevant": 11,
+ "count_fetched": 367,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-12T19:34+04:00",
- "saved_at": "2026-12-12T19:34+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-12T21:23+04:00",
+ "saved_at": "2026-12-12T21:23+04:00"
 }
