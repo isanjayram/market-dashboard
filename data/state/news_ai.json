@@ -253,6 +253,15 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Individual investment transaction without broader market relevance."
+  },
+  "792d208bdcd6": {
+   "relevant": false,
+   "headline": "Wanted Ukrainian fugitive linked to Dubai property holdings",
+   "summary": "Investigations reveal asset ownership in Dubai by a wanted individual from Ukraine.",
+   "why": "This is an investigative profile rather than actionable market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Individual profile with no broader market impact."
   }
  }
 }

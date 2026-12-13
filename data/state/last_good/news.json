@@ -19,7 +19,7 @@
    "headline": "UAE housing outlook highlights major project pipelines and financing reforms",
    "summary": "The sector anticipates large-scale developments in Abu Dhabi alongside land plot releases and financing changes in Dubai. These updates point to continued expansion for the national housing market.",
    "why": "It outlines major upcoming project pipelines and structural financing changes.",
-   "age_hours": 9.9,
+   "age_hours": 12.2,
    "topic": "abu dhabi"
   },
   {
@@ -38,7 +38,7 @@
    "headline": "Dubai property market hits $2.7 billion in weekly transactions",
    "summary": "The emirate's property sector registered strong weekly figures, highlighted by a notable multi-million dollar apartment sale. Market activity remains robust with sustained investor interest.",
    "why": "It provides current data on weekly transaction volumes and high-value sales.",
-   "age_hours": 9.4,
+   "age_hours": 11.7,
    "topic": "Supply & market reports"
   },
   {
@@ -57,7 +57,7 @@
    "headline": "Abu Dhabi Property Sales Reach $3.4 Billion in November",
    "summary": "Abu Dhabi's real estate sector achieved $3.4 billion in property transactions during November. Residential sales value experienced a substantial surge of over fifty percent.",
    "why": "It highlights strong capital inflows and surging demand in the Abu Dhabi property market.",
-   "age_hours": 20.1,
+   "age_hours": 22.4,
    "topic": "abu dhabi"
   },
   {
@@ -76,7 +76,7 @@
    "headline": "Analyst signals end of correction for Dubai real estate index",
    "summary": "Market insights indicate strong buy signals for the local property index. Experts project the current market correction phase will conclude by 2026.",
    "why": "It offers expert forecasts on future market cycles and investment timing.",
-   "age_hours": 2.4,
+   "age_hours": 4.7,
    "topic": "Supply & market reports"
   },
   {
@@ -95,7 +95,7 @@
    "headline": "Tabreed and SAAS Partner on Sustainable Infrastructure",
    "summary": "Tabreed and SAAS Properties signed an agreement to develop sustainable infrastructure.",
    "why": "It highlights green infrastructure developments by local property firms.",
-   "age_hours": 13.6,
+   "age_hours": 15.9,
    "topic": "Infrastructure"
   },
   {
@@ -114,7 +114,7 @@
    "headline": "HRE Appoints f\u00e4m Properties for Dubai Residential Project",
    "summary": "HRE has selected f\u00e4m Properties to manage sales for its premium residential development in Dubai. The partnership aims to drive buyer acquisition for the new prime offering.",
    "why": "It highlights key sales partnerships for upcoming residential projects in the local market.",
-   "age_hours": 19.3,
+   "age_hours": 21.6,
    "topic": "Developer news"
   },
   {
@@ -136,7 +136,7 @@
    "headline": "Brokers adopt artificial intelligence to drive property transactions",
    "summary": "Artificial intelligence is increasingly transforming how local brokers conduct real estate deals. Technology is helping professionals leverage data for better client outcomes.",
    "why": "It shows how technology is evolving the daily operations of local brokers.",
-   "age_hours": 1.9,
+   "age_hours": 4.2,
    "topic": "Macro & geopolitics",
    "more": 1
   },
@@ -156,7 +156,7 @@
    "headline": "Dubai Metro and Tram achieve success with magnetic inspection trials",
    "summary": "Recent trials show a magnetic inspection vehicle reached perfect accuracy across the transit network. This technology enhances transit reliability near local property developments.",
    "why": "It highlights transport network reliability improvements across the emirate.",
-   "age_hours": 5.8,
+   "age_hours": 8.1,
    "topic": "metro"
   },
   {
@@ -175,17 +175,17 @@
    "headline": "Artificial intelligence to transform Dubai rental dispute resolution",
    "summary": "New AI integration will update rental dispute processes by offering court translation in over eighty languages. This initiative aims to streamline legal proceedings for landlords and tenants.",
    "why": "It improves the efficiency and accessibility of rental dispute resolution.",
-   "age_hours": 17.7,
+   "age_hours": 20.0,
    "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
  "count_relevant": 10,
- "count_fetched": 329,
+ "count_fetched": 334,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-13T18:25+04:00",
- "saved_at": "2026-12-13T18:25+04:00"
+ "as_of": "2026-12-13T20:42+04:00",
+ "saved_at": "2026-12-13T20:42+04:00"
 }
