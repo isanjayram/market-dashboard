@@ -1,195 +1,4 @@
 {
- "2026-12-11": {
-  "7cb838b0f68d": {
-   "relevant": true,
-   "headline": "Dutco secures Dubai Peninsula waterfront development contract",
-   "summary": "Dutco has won the main contract to construct a new waterfront hotel and residential tower at Dubai Peninsula. The project adds fresh inventory to the emirate's luxury property sector.",
-   "why": "It highlights major new real estate construction activity in a prime Dubai location.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands local residential and hospitality supply."
-  },
-  "fa4d33ca6b3e": {
-   "relevant": true,
-   "headline": "CBUAE raises base rate following US Federal Reserve decision",
-   "summary": "The Central Bank of the UAE increased its base rate by 25 basis points to 4.15 percent. This adjustment mirrors the recent US Fed rate hike.",
-   "why": "Higher interest rates directly impact mortgage borrowing costs for property buyers.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Increases mortgage borrowing costs for buyers."
-  },
-  "64a67c67526c": {
-   "relevant": true,
-   "headline": "HRE Development names fäm Properties exclusive sales partner",
-   "summary": "fäm Properties is appointed as the exclusive sales partner for Dubai's Sakura Gardens project. This follows the successful sell-out of the first phase.",
-   "why": "It highlights active sales partnerships for upcoming residential inventory in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Reflects ongoing developer sales activity and partnerships."
-  },
-  "307490b61e75": {
-   "relevant": true,
-   "headline": "Emaar boosts Dubai index while Abu Dhabi declines",
-   "summary": "Emaar shares drove gains on the Dubai financial index. Meanwhile, the Abu Dhabi market dropped due to weakness in IHC.",
-   "why": "Market performance of major developers influences overall investor sentiment.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Indicates shifts in local market sentiment."
-  },
-  "d1a11728fb5c": {
-   "relevant": true,
-   "headline": "Guide to UAE Golden Visa qualification and application",
-   "summary": "Details have been outlined regarding who qualifies for the UAE Golden Visa and the application process.",
-   "why": "Residency rules heavily influence long-term property investment decisions in the UAE.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "AFFECTS long-term investor residency eligibility."
-  },
-  "bda2e98811e6": {
-   "relevant": true,
-   "headline": "DLD concludes GITEX GLOBAL 2026 with new smart solutions",
-   "summary": "The Dubai Land Department finished its participation at GITEX GLOBAL 2026 by forging strategic partnerships. It also showcased smart real estate services supporting the Dubai Cashless Strategy.",
-   "why": "New digital initiatives affect how property transactions and government services are processed.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Introduces administrative and digital updates."
-  },
-  "47675fbf2d1c": {
-   "relevant": true,
-   "headline": "RTA introduces AI tool to predict event traffic",
-   "summary": "Dubai's RTA is utilizing artificial intelligence to anticipate traffic congestion and taxi queues during major events. The technology tests various visitor influx scenarios beforehand.",
-   "why": "Better traffic management improves accessibility and appeal across different city districts.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Improves local traffic forecasting."
-  },
-  "b20a772ed5e4": {
-   "relevant": true,
-   "headline": "Dubai RTA launches two new transport and licensing councils",
-   "summary": "Dubai's RTA established the Driving Instruction Establishments Council and the Vehicle Technical Testing Council. These bodies aim to streamline communication and structure channels for industry partners.",
-   "why": "Institutional updates affect the broader ecosystem supporting vehicle and driver services.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Focuses on administrative sector coordination."
-  },
-  "b67cca826cc0": {
-   "relevant": true,
-   "headline": "Dubai Municipality and DLD sign MoU for digital twin",
-   "summary": "Dubai Municipality and the Dubai Land Department signed an agreement to integrate real estate data into the city's digital twin.",
-   "why": "Integrating property data into urban planning tools enhances municipal insights.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Streamlines government data integration."
-  },
-  "ffded2035cfe": {
-   "relevant": true,
-   "headline": "Dubai Land Department adopts AI to transform the property sector",
-   "summary": "The Dubai Land Department is taking significant steps to integrate artificial intelligence into the local real estate market.",
-   "why": "It shows how technology is starting to reshape administrative processes in the property sector.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Improves data transparency and administrative efficiency."
-  },
-  "5cd2109e73d7": {
-   "relevant": true,
-   "headline": "Dubai rental market heading for a record-breaking performance",
-   "summary": "The rental sector is on track for a historic year as the top ten most sought-after neighborhoods are identified.",
-   "why": "It provides valuable leasing trends across key residential communities.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Highlights high-demand areas influencing tenant pricing."
-  },
-  "293d5641c09c": {
-   "relevant": true,
-   "headline": "Dubai Court cancels an off-plan villa purchase agreement",
-   "summary": "Local judicial authorities have issued a ruling to void a specific off-plan villa transaction contract.",
-   "why": "Legal precedents regarding off-plan contracts affect buyer and developer obligations.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Reinforces legal protections for off-plan property buyers."
-  },
-  "2aea40606360": {
-   "relevant": true,
-   "headline": "PRYPCO partners with ADI Chain for real estate tokenization",
-   "summary": "PRYPCO has chosen ADI Chain as its exclusive partner for tokenizing real estate assets in the UAE.",
-   "why": "Tokenization introduces new fractional investment models to the local market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Emerging tech trend with limited immediate market-wide impact."
-  },
-  "a0bb9f1cc18e": {
-   "relevant": true,
-   "headline": "Saudi Printing and Packaging sells Dubai asset for AED 7.8M",
-   "summary": "A Dubai property has been sold for AED 7.8 million, yielding a notable capital gain for the seller.",
-   "why": "Corporate property transactions reflect ongoing commercial asset valuations.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Single corporate transaction with minimal macro effect."
-  },
-  "0dbe0a7f9e3c": {
-   "relevant": true,
-   "headline": "Higher interest rates and project handovers pressure Dubai sellers",
-   "summary": "Sellers face mounting pressure due to elevated rates and a massive wave of scheduled handovers.",
-   "why": "Shifting supply dynamics and financing costs directly alter seller pricing strategies.",
-   "category": "Supply & market reports",
-   "impact": "High",
-   "impact_reason": "Increased supply and rates shift bargaining power to buyers."
-  },
-  "162b591a8f05": {
-   "relevant": false,
-   "headline": "Mohtisham to exhibit properties at Indo-UAE Prop Expo",
-   "summary": "Mohtisham is presenting its residential projects at an upcoming property exhibition in Dubai.",
-   "why": "This is a promotional developer event rather than significant market news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Standard marketing event for a developer."
-  },
-  "84bb2e5d7188": {
-   "relevant": true,
-   "headline": "DLD and Digital Dubai leverage AI for real estate data",
-   "summary": "Dubai Land Department and Digital Dubai are partnering to utilize artificial intelligence for property sector data.",
-   "why": "Government digital initiatives streamline property data management and market insights.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Enhances transparency through better government data utilization."
-  },
-  "0b947223bf85": {
-   "relevant": true,
-   "headline": "Dubai Land Department partners to advance real estate artificial intelligence",
-   "summary": "The department signed two separate agreements focusing on artificial intelligence integration within the sector. These pacts aim to modernize property operations through advanced technological solutions.",
-   "why": "It shows institutional adoption of technology which can streamline property transactions.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Process updates do not directly alter current buyer costs."
-  },
-  "fde0450fd043": {
-   "relevant": true,
-   "headline": "RTA deploys new predictive tool for major event traffic",
-   "summary": "Dubai's RTA introduces advanced software to forecast traffic congestion ahead of large events.",
-   "why": "It improves citywide transit flow and accessibility for residents.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Minor improvement to traffic management."
-  },
-  "2f9526b654d0": {
-   "relevant": true,
-   "headline": "Dubai RTA forms councils to upgrade licensing services",
-   "summary": "Two new advisory councils are established by the RTA to enhance driving and vehicle registration procedures.",
-   "why": "It streamlines administrative processes for vehicle owners.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Administrative upgrade with minimal direct property market effect."
-  },
-  "f887f0ab3f54": {
-   "relevant": true,
-   "headline": "Aldar and Expo City form AED 1.75 billion partnership",
-   "summary": "Clifford Chance advised on a major joint real estate development venture between Aldar and Expo City Dubai.",
-   "why": "It drives significant new project supply in a key growth district.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Large-scale project boosts regional development activity."
-  }
- },
  "2026-12-12": {
   "5ed57430ff09": {
    "relevant": true,
@@ -334,6 +143,116 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Affects sales distribution for a key residential project."
+  }
+ },
+ "2026-12-13": {
+  "36781889a6d1": {
+   "relevant": true,
+   "headline": "Dubai Metro and Tram achieve success with magnetic inspection trials",
+   "summary": "Recent trials show a magnetic inspection vehicle reached perfect accuracy across the transit network. This technology enhances transit reliability near local property developments.",
+   "why": "It highlights transport network reliability improvements across the emirate.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Minor update on transport system testing."
+  },
+  "4c77db145bc7": {
+   "relevant": true,
+   "headline": "Dubai property market hits $2.7 billion in weekly transactions",
+   "summary": "The emirate's property sector registered strong weekly figures, highlighted by a notable multi-million dollar apartment sale. Market activity remains robust with sustained investor interest.",
+   "why": "It provides current data on weekly transaction volumes and high-value sales.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing market strength and buyer demand."
+  },
+  "bcfcb603c7fa": {
+   "relevant": false,
+   "headline": "Reality TV star buys Dubai property and secures Golden Visa",
+   "summary": "A celebrity purchased a local property and qualified for a ten-year residency visa. This demonstrates the continued appeal of residency programs for investors.",
+   "why": "It focuses on celebrity lifestyle rather than broader market trends.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Individual celebrity news with no wider market effect."
+  },
+  "c1ceebe4467c": {
+   "relevant": true,
+   "headline": "Analyst signals end of correction for Dubai real estate index",
+   "summary": "Market insights indicate strong buy signals for the local property index. Experts project the current market correction phase will conclude by 2026.",
+   "why": "It offers expert forecasts on future market cycles and investment timing.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Influences investor sentiment regarding future market direction."
+  },
+  "40c7d1fc7ae2": {
+   "relevant": true,
+   "headline": "Brokers adopt artificial intelligence to drive property transactions",
+   "summary": "Artificial intelligence is increasingly transforming how local brokers conduct real estate deals. Technology is helping professionals leverage data for better client outcomes.",
+   "why": "It shows how technology is evolving the daily operations of local brokers.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Industry trend with limited immediate impact on prices."
+  },
+  "b1ca60e3a53a": {
+   "relevant": true,
+   "headline": "UAE housing outlook highlights major project pipelines and financing reforms",
+   "summary": "The sector anticipates large-scale developments in Abu Dhabi alongside land plot releases and financing changes in Dubai. These updates point to continued expansion for the national housing market.",
+   "why": "It outlines major upcoming project pipelines and structural financing changes.",
+   "category": "Macro & geopolitics",
+   "impact": "High",
+   "impact_reason": "Major financing reforms and pipelines alter long-term supply."
+  },
+  "c1f75d04b89c": {
+   "relevant": true,
+   "headline": "Artificial intelligence to transform Dubai rental dispute resolution",
+   "summary": "New AI integration will update rental dispute processes by offering court translation in over eighty languages. This initiative aims to streamline legal proceedings for landlords and tenants.",
+   "why": "It improves the efficiency and accessibility of rental dispute resolution.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Administrative upgrade for dispute resolution processes."
+  },
+  "0ef355806201": {
+   "relevant": true,
+   "headline": "Dubai court orders previous owner to refund property buyer",
+   "summary": "A local court ruled that a former property owner must reimburse over one million dirhams to the new buyer. The legal decision underscores regulatory enforcement in property transfers.",
+   "why": "It illustrates legal precedent regarding financial obligations in property transactions.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Isolated legal case without broader market consequences."
+  },
+  "614d16ff1fb3": {
+   "relevant": false,
+   "headline": "Celebrity Dubai Real Estate Purchase",
+   "summary": "A reality TV star bought property in Dubai.",
+   "why": "This is a celebrity lifestyle story with no market-moving news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle news with no market impact."
+  },
+  "0c5b9e590fd8": {
+   "relevant": true,
+   "headline": "Tabreed and SAAS Partner on Sustainable Infrastructure",
+   "summary": "Tabreed and SAAS Properties signed an agreement to develop sustainable infrastructure.",
+   "why": "It highlights green infrastructure developments by local property firms.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Advances sustainable real estate infrastructure."
+  },
+  "23f3305dec60": {
+   "relevant": false,
+   "headline": "WYBAC Long-Term Growth Strategy",
+   "summary": "Sheikh Manaa bin Hasher Al Maktoum guides WYBAC's international growth.",
+   "why": "This is general corporate leadership news rather than direct real estate news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Corporate strategy update without direct property impact."
+  },
+  "203bc7bebbcd": {
+   "relevant": false,
+   "headline": "Individual Townhouse Investment in Dubai",
+   "summary": "An investor spent millions on Dubai townhouses over two days.",
+   "why": "This is a personal investment anecdote rather than a broad market report.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Individual investment transaction without broader market relevance."
   }
  }
 }

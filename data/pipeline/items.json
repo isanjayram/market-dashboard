@@ -4018,5 +4018,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"36781889a6d1": {
+"id": "36781889a6d1",
+"title": "Dubai Metro and Tram achieve success with magnetic inspection trials",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZm13VHhYcHpfMG9EZTJRcVJqX3BzWEJFb1dKcWpzYkJlVjRrVVIyTl9INElYTFBnNkVTNjdVTmpXLWhhbURCLXZ4SHJ2RDZadUhDWVNJQllwazJaeTRDMXpWQm5aV2lRODB0MlZ3Nm5sZ0tGczFnV2kzN3A3aXdBZjZwQTFuUjBlelhTVGxOVlFfOFU4OXoyb1JsUVl4TFgzUkhvZ21HOC01WHVFQ1J3WTFGS2JJSjUtOEgtWUpQMm1wTmVNRWtfUklNaEdOWkx3ZEZzVjVranMtOUN6SGFKbXRya1VtQdIB5gFBVV95cUxPZm13VHhYcHpfMG9EZTJRcVJqX3BzWEJFb1dKcWpzYkJlVjRrVVIyTl9INElYTFBnNkVTNjdVTmpXLWhhbURCLXZ4SHJ2RDZadUhDWVNJQllwazJaeTRDMXpWQm5aV2lRODB0MlZ3Nm5sZ0tGczFnV2kzN3A3aXdBZjZwQTFuUjBlelhTVGxOVlFfOFU4OXoyb1JsUVl4TFgzUkhvZ21HOC01WHVFQ1J3WTFGS2JJSjUtOEgtWUpQMm1wTmVNRWtfUklNaEdOWkx3ZEZzVjVranMtOUN6SGFKbXRya1VtQQ?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-13T12:39+04:00",
+"first_seen": "2026-12-13",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
