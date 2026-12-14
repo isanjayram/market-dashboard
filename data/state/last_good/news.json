@@ -16,9 +16,9 @@
    "headline": "Dubai property values reach record peaks over ten months",
    "summary": "Local real estate values climbed to historic highs across the first ten months. Market data confirms sustained growth in transaction values.",
    "why": "It reflects overall market health and continuous price appreciation.",
-   "age_hours": 0.1,
+   "age_hours": 2.5,
    "topic": "Supply & market reports",
-   "more": 1
+   "more": 2
   },
   {
    "id": "c96d580a302f",
@@ -44,9 +44,9 @@
    "headline": "Aldar introduces Dh30 billion masterplan with 12,000 homes",
    "summary": "Aldar launched The Grounds, representing its largest masterplan in Dubai. The massive mixed-use venture features twelve thousand residential units.",
    "why": "It introduces major new supply and investment opportunities in the city.",
-   "age_hours": 0.9,
+   "age_hours": 3.3,
    "topic": "aldar",
-   "more": 3
+   "more": 4
   },
   {
    "id": "9d45d0fb2c31",
@@ -70,7 +70,7 @@
    "headline": "Aldar launches massive Dh30bn Dubai megaproject with Metro links",
    "summary": "Abu Dhabi's Aldar has revealed a massive Dh30 billion community in Dubai featuring nearly 12,000 homes. The four million square metre development sits opposite Nad Al Sheba and includes direct transport links.",
    "why": "This massive new residential supply will significantly impact Dubai's property market dynamics.",
-   "age_hours": 3.2,
+   "age_hours": 5.6,
    "topic": "metro"
   },
   {
@@ -93,7 +93,7 @@
    "headline": "Aldar unveils massive Dh30 billion development in Dubai",
    "summary": "Aldar initiated its largest venture in Dubai with a Dh30 billion investment. The project will bring substantial mixed-use offerings to the market.",
    "why": "It signals major capital commitment and large-scale project execution.",
-   "age_hours": 3.3,
+   "age_hours": 5.7,
    "topic": "aldar"
   },
   {
@@ -117,9 +117,9 @@
    "headline": "Indian buyers projected to dominate property demand by 2027",
    "summary": "Projections indicate that Indian purchasers will drive the majority of real estate demand. This group remains a key pillar for the local property sector.",
    "why": "It highlights shifting buyer demographics and future target markets for agents.",
-   "age_hours": 8.5,
+   "age_hours": 10.9,
    "topic": "Macro & geopolitics",
-   "more": 6
+   "more": 7
   },
   {
    "id": "08bd0dca31d5",
@@ -137,7 +137,7 @@
    "headline": "India tops foreign buyer interest in Dubai real estate",
    "summary": "Buyers from India rank first in overseas interest for local real estate. Meanwhile, British buyers follow closely behind in second place.",
    "why": "It shows which international markets are currently most active.",
-   "age_hours": 5.1,
+   "age_hours": 7.5,
    "topic": "Macro & geopolitics"
   },
   {
@@ -160,78 +160,74 @@
    "headline": "Dubai home values edge up 0.1% as November sales hit 9,459",
    "summary": "Dubai residential capital values posted a second consecutive monthly rise in November 2026. Meanwhile, overall transaction volumes decreased across both off-plan and ready property segments.",
    "why": "Tracking monthly price stabilization and sales volume helps gauge current market sentiment.",
-   "age_hours": 3.4,
+   "age_hours": 5.8,
    "topic": "Supply & market reports"
   },
   {
-   "id": "bb29b6faa662",
-   "title": "Dubai to launch air taxi services with at least three vertiports in 2027: RTA",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzU4UVNvNnRveG9Td3NaMzVWZGJTYXBvQWswREJNUHdsUURBVENEYXlwcXlTcERmTU8yME5nNThFZWtPNjd3NWZ4V0wtS0Q4MU1zWXJnZC1ibEhtRm1QWkxWTC1od1N2QjFSZTM4ZGVwUkdwTlJmcjd5dWZmWUJqUUp6TUF6THotNm1jRWRULWwweENCQlFCNk9aVmNXcTRYTVhfamZDM2k3ZjBsaUtCWXFfXzhmNUtTS2tHbjZWZ3lTbFZZb1A1RmdReG96d2lmckNFdVdsSVPSAdgBQVVfeXFMTmM1OFFTbzZ0b3hvU3dzWjM1VmRiU2Fwb0FrMERCTVB3bFFEQVRDRGF5cHF5U3BEZk1PMjBOZzU4RWVrTzY3dzVmeFdMLUtEODFNc1lyZ2QtYmxIbUZtUFpMVkwtaHdTdkIxUmUzOGRlcFJHcE5SZnI3eXVmZllCalFKek1Bekx6LTZtY0VkVC1sMHhDQkJRQjZPWlZjV3E0WE1YX2pmQzNpN2YwbGlLQllxX184ZjVLU0trR242Vmd5U2xWWW9QNUZnUXhvendpZnJDRXVXbElT?oc=5",
-   "source": "Gulf News",
+   "id": "58a96238a62f",
+   "title": "Dubai millionaires: Why even the wealthiest can struggle to get a mortgage",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkdSMEpjY0h0R1FjTkJvSlNYT3dnUmJpVzluMmpNMFEyR0NacUJyMGs4RUtLc3JKaW1QUWJrM05YdkxBWWhTeXJreE11bU9xTjNrZXlzVnExbm9mR3NmNERna0YwTTZ0NFhYVTQzUkh2QVZfNHlhdUZ0ZHpad1ZzQw?oc=5",
+   "source": "Arabian Business",
    "kind": "search",
-   "published": "2026-12-14T15:01+04:00",
+   "published": "2026-12-14T12:18+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Infrastructure",
+   "category": "Rates & mortgages",
    "impact": "Medium",
-   "impact_reason": "New transport infrastructure boosts property appeal and connectivity.",
+   "impact_reason": "Highlights financing friction for high-net-worth buyers.",
    "watch": false,
-   "headline": "Dubai RTA to launch air taxi services with three vertiports in 2027",
-   "summary": "Dubai's RTA announced the rollout of commercial air taxi services supported by at least three vertiports by 2027.",
-   "why": "Advanced urban mobility infrastructure enhances the appeal and connectivity of nearby real estate.",
-   "age_hours": 4.6,
-   "topic": "Infrastructure"
+   "headline": "Why Wealthy Dubai Buyers Face Mortgage Hurdles",
+   "summary": "Even individuals with million-dollar fortunes can encounter unexpected difficulties securing property financing in Dubai. Strict banking criteria and liquid asset evaluations often complicate loan approvals for the affluent.",
+   "why": "Financing bottlenecks affect high-end buyer purchasing power and transaction timelines.",
+   "age_hours": 9.7,
+   "topic": "mortgage"
   },
   {
-   "id": "b7cdd3ade31f",
-   "title": "Dubai air taxi rides could eventually cost as much as an Uber trip, says RTA",
-   "link": "https://gulfnews.com/business/aviation/dubai-to-launch-air-taxi-services-with-at-least-three-vertiports-in-2027-rta-1.500782948",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-14T15:01+04:00",
-   "tags": [
-    "Aviation",
-    "Travel",
-    "Dubai"
-   ],
-   "teaser": "Dubai: Taking an air taxi across Dubai could eventually cost passengers as much as an Uber ride, a senior Roads and Transport Authority (RTA) official told Gulf News on Monday, as the emirate completed its first air taxi test flights between two certified vertiports at Dubai International Airport and Dubai Marina. Sign up for our daily business newsletter, Cheques & Balances While the service is i",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves long-term connectivity and community accessibility.",
-   "watch": false,
-   "headline": "Dubai Air Taxi Fares Aim to Match Uber Prices",
-   "summary": "RTA officials indicate that future air taxi fares across Dubai could rival standard Uber pricing. The announcement follows successful test flights connecting certified vertiports at Dubai International Airport.",
-   "why": "Advanced urban transport infrastructure enhances accessibility and property appeal in connected areas.",
-   "age_hours": 4.6,
-   "topic": "Infrastructure"
-  },
-  {
-   "id": "4a8d5869de53",
-   "title": "Emirates plans new residential community for employees near Dubai\u2019s Al Maktoum International Airport",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObk1ObkQwVHZnLVlncU5TZFh1bkhtemJQX0pSbGdfQ2JKWDlSWkIyMF9CRTNYNGNhNTcwRzdHbjk5dXFLRGNwRnE3eUxhclNBQXZNdEJONTFrMUZ1QU55b0gxSW9RcnpValc4TG12dVV6QmdzQ25sN1g2cXFSR2FIRE5UMlBpVFJOSTEteXVza3pia2pqdjV2aU9uTUd6Q2NxSU8tMnE1MWlMb0NCYy1qNzdzT0VuR0psaWNQX2FUZU8weHZ0RXNWSHB6S3FmMFdBSUJvdlpNcHNkTmJtaXZEZmpHVlnSAfcBQVVfeXFMTmNNS1k4dnJRek4yOEJGRllvUnpycEh4QlZpMTNlQ3lpWWl1bi16NFlfTzJYeGxxRVlBWW42cXU1Z240eGpwdGpfYnlyWHcwdjhnenBxMEZOWXR4aFNxNTZZVmdxRXpXM1VKSXBsVU9pS3h4NkVtR2psNjlIMU52RlBlNEw1c0VVZkJ4UzFUTE1qcWxiLTFjdDhRYzVqallpU1g1R0Vyb09rWUV4dF9BX3llR2Y4Sl9SRUZWTVFDWDlraFYxTE5weHNMYy1XRWRpVjl4ZTVodzYwWUp5TElTODdoSlhaNVJISEl1SGVTeDlBbl9EdEcwMA?oc=5",
-   "source": "Gulf News",
+   "id": "3e72ff322818",
+   "title": "Refine announces handover of The St. Regis Residences, Financial Center Road, Dubai following complete sell-out",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeFRFYTV2Qk53SnhVeV9LZHVJd2FFTVFHWXdUeVhZd18zamVJQ2M4bEZMQkg3UjJOdkgzZUVnOWFpc2ktckhFQmRNY2xaY0xma0I5dHgwZTc5a3p5b24ySG04dnVMZ3dvUnYyN2YwMkQtZnZXZzJ1a1NpaXI3ZXY4M1NNRS1GdDFRaW1qRVlOX0JIX0tFdngxX3VGU3lmemVxSzRDY3pkbWVHbTFHXzFqM1N4aEhqNVVpcDJ0WHFHaHQ1NEpJZkFVcU16OW1fanE1eU5OYzFIaFlhcnNVekV2N2ZKQkIwQnF6VllCeTA5RE5DV1FPaXVYcDJRNDNWQkVp?oc=5",
+   "source": "Zawya",
    "kind": "search",
-   "published": "2026-12-14T14:27+04:00",
+   "published": "2026-12-14T12:01+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Infrastructure",
+   "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Expands residential offerings near the growing aviation hub.",
+   "impact_reason": "Successful project handovers reflect strong delivery and completion activity.",
    "watch": false,
-   "headline": "Emirates plans new employee residential community near Al Maktoum Airport",
-   "summary": "Airline giant Emirates is developing a fresh residential community for its staff close to Dubai's Al Maktoum International Airport.",
-   "why": "New housing developments near the airport will boost local residential demand and community growth.",
-   "age_hours": 5.2,
-   "topic": "airport"
+   "headline": "Refine hands out St. Regis Residences on Financial Center Road after sell-out",
+   "summary": "Refine has officially commenced handovers at The St. Regis Residences on Financial Center Road following a complete sell-out of units.",
+   "why": "Project handovers indicate active project completions and finalizations in prime downtown locations.",
+   "age_hours": 10.0,
+   "topic": "Developer news"
+  },
+  {
+   "id": "44f470424a92",
+   "title": "Abu Dhabi showcases $25bln housing project pipeline for Emiratis",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWRqQTZnRmx6anYyakdFemxNLW5pQ2p6RGxsNk1FckM1enZHWGxvRU5Oa2pkTEtLZFNLdmN4VjU5NDhnX21UTVc5MG9ISmM2ekNDVll3bXlfcTlaeUlIUVR5VWVoeDdOT05FMTR4VXhnRm9xV09LYWtTcDd4MFhIOVZZaU9DMXdNRUw3ZXBLZktnWVBPd0lsSUxabXdVcnBmR01hNTBnb1RIM3hVeXBfWkR6ZTUweDNs?oc=5",
+   "source": "Zawya",
+   "kind": "search",
+   "published": "2026-12-14T08:35+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Substantial capital injection into local residential supply.",
+   "watch": false,
+   "headline": "Abu Dhabi Outlines $25 Billion Emirati Housing Pipeline",
+   "summary": "Abu Dhabi has presented a massive housing project pipeline totaling $25 billion dedicated to citizens. These upcoming developments aim to address local residential demand and community expansion.",
+   "why": "Large-scale government housing projects impact regional supply dynamics and construction activity.",
+   "age_hours": 13.4,
+   "topic": "abu dhabi"
   }
  ],
  "window_hours": 24,
- "count_relevant": 26,
- "count_fetched": 377,
+ "count_relevant": 27,
+ "count_fetched": 353,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-14T19:37+04:00",
- "saved_at": "2026-12-14T19:37+04:00"
+ "as_of": "2026-12-14T22:00+04:00",
+ "saved_at": "2026-12-14T22:00+04:00"
 }

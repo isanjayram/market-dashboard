@@ -325,6 +325,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Industry conference with no immediate market changes."
+  },
+  "65f897cbdae2": {
+   "relevant": true,
+   "headline": "Aldar introduces massive new Dubai residential project",
+   "summary": "Aldar has launched a huge AED 30 billion Dubai community featuring 12,000 residential units. This large-scale development significantly boosts upcoming housing inventory.",
+   "why": "It introduces major new housing supply to the local market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds significant new residential supply to the market."
+  },
+  "58629d084dec": {
+   "relevant": true,
+   "headline": "Aldar reveals huge The Grounds project in Dubai",
+   "summary": "The developer has announced its largest Dubai venture yet, covering nearly 4 million square meters. The project expands the city's master-planned community offerings.",
+   "why": "It represents a major addition to Dubai's real estate footprint.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Large-scale project expands local master developments."
+  },
+  "ae136861366f": {
+   "relevant": true,
+   "headline": "Analyzing Dubai's massive budget impact on property",
+   "summary": "Experts look at how Dubai's record-breaking AED 403.5 billion budget will influence the real estate sector by 2027. Government spending is expected to shape future infrastructure and market growth.",
+   "why": "Government spending directly influences long-term real estate values and infrastructure.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Public spending shapes infrastructure and buyer sentiment."
+  },
+  "867689c41019": {
+   "relevant": true,
+   "headline": "Rising buyer preference for ready homes in Dubai",
+   "summary": "Property purchasers in Dubai are increasingly favoring completed, move-in-ready units over off-plan properties. This trend reflects shifting buyer priorities in the current market.",
+   "why": "It highlights changing demand patterns among active property buyers.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Reflects current consumer preferences without changing regulations."
   }
  }
 }
