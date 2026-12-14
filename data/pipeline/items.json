@@ -4133,5 +4133,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"9ee67e75a475": {
+"id": "9ee67e75a475",
+"title": "Aldar unveils massive Dh30 billion development in Dubai",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWY5X0VOVTMwSUtZSlVSRTRlNlRvamZBeGJqY001a0VZY3RCaHUtT240bUlhVmFMMnBmWno0cVJOWl9sSmhuRGg1TW53YmZOVjkwY0FRS0ZBV1l0Q0V2a0pOU21nOHcwRi1xVjgzTnBfeGJ2VkpscE8xNy13OUU4Z040QXByTFFrRmNwU0V5R1BfX3ZCYzFMbExSZG53T01iUC1QQ3FqVHFWLXpQTUliMFplNmlPOEF10gHAAUFVX3lxTE9iTVVOVmQ0TXdka1pIN1N1eHZkeW5MeXlMWjJ1c2NLaWdtaWhIT3VQSjREQm1EZllkQlpBamgtYzY0SUZCSVJEbkloSFEyWEZIR3dIRF9HNFFfR1VZQTV6WFdBOVAyYWlXUlhTNHlMb3Nod1A3Rk1wdVJQcFVzUnFTcHNJUUpOX0pSbE9OMktxRTdJQVFqTkI5WmFnMk9KdjNjTFV6emlXVWRyMnllY0ZTSy1CZ3I0VnFCUmpCeG1NQg?oc=5",
+"source": "Khaleej Times",
+"category": "Developer news",
+"published": "2026-12-14T16:17+04:00",
+"first_seen": "2026-12-15",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

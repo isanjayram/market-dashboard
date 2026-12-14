@@ -1,123 +1,4 @@
 {
- "2026-12-13": {
-  "36781889a6d1": {
-   "relevant": true,
-   "headline": "Dubai Metro and Tram achieve success with magnetic inspection trials",
-   "summary": "Recent trials show a magnetic inspection vehicle reached perfect accuracy across the transit network. This technology enhances transit reliability near local property developments.",
-   "why": "It highlights transport network reliability improvements across the emirate.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Minor update on transport system testing."
-  },
-  "4c77db145bc7": {
-   "relevant": true,
-   "headline": "Dubai property market hits $2.7 billion in weekly transactions",
-   "summary": "The emirate's property sector registered strong weekly figures, highlighted by a notable multi-million dollar apartment sale. Market activity remains robust with sustained investor interest.",
-   "why": "It provides current data on weekly transaction volumes and high-value sales.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Reflects ongoing market strength and buyer demand."
-  },
-  "bcfcb603c7fa": {
-   "relevant": false,
-   "headline": "Reality TV star buys Dubai property and secures Golden Visa",
-   "summary": "A celebrity purchased a local property and qualified for a ten-year residency visa. This demonstrates the continued appeal of residency programs for investors.",
-   "why": "It focuses on celebrity lifestyle rather than broader market trends.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Individual celebrity news with no wider market effect."
-  },
-  "c1ceebe4467c": {
-   "relevant": true,
-   "headline": "Analyst signals end of correction for Dubai real estate index",
-   "summary": "Market insights indicate strong buy signals for the local property index. Experts project the current market correction phase will conclude by 2026.",
-   "why": "It offers expert forecasts on future market cycles and investment timing.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Influences investor sentiment regarding future market direction."
-  },
-  "40c7d1fc7ae2": {
-   "relevant": true,
-   "headline": "Brokers adopt artificial intelligence to drive property transactions",
-   "summary": "Artificial intelligence is increasingly transforming how local brokers conduct real estate deals. Technology is helping professionals leverage data for better client outcomes.",
-   "why": "It shows how technology is evolving the daily operations of local brokers.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Industry trend with limited immediate impact on prices."
-  },
-  "b1ca60e3a53a": {
-   "relevant": true,
-   "headline": "UAE housing outlook highlights major project pipelines and financing reforms",
-   "summary": "The sector anticipates large-scale developments in Abu Dhabi alongside land plot releases and financing changes in Dubai. These updates point to continued expansion for the national housing market.",
-   "why": "It outlines major upcoming project pipelines and structural financing changes.",
-   "category": "Macro & geopolitics",
-   "impact": "High",
-   "impact_reason": "Major financing reforms and pipelines alter long-term supply."
-  },
-  "c1f75d04b89c": {
-   "relevant": true,
-   "headline": "Artificial intelligence to transform Dubai rental dispute resolution",
-   "summary": "New AI integration will update rental dispute processes by offering court translation in over eighty languages. This initiative aims to streamline legal proceedings for landlords and tenants.",
-   "why": "It improves the efficiency and accessibility of rental dispute resolution.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Administrative upgrade for dispute resolution processes."
-  },
-  "0ef355806201": {
-   "relevant": true,
-   "headline": "Dubai court orders previous owner to refund property buyer",
-   "summary": "A local court ruled that a former property owner must reimburse over one million dirhams to the new buyer. The legal decision underscores regulatory enforcement in property transfers.",
-   "why": "It illustrates legal precedent regarding financial obligations in property transactions.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Isolated legal case without broader market consequences."
-  },
-  "614d16ff1fb3": {
-   "relevant": false,
-   "headline": "Celebrity Dubai Real Estate Purchase",
-   "summary": "A reality TV star bought property in Dubai.",
-   "why": "This is a celebrity lifestyle story with no market-moving news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Lifestyle news with no market impact."
-  },
-  "0c5b9e590fd8": {
-   "relevant": true,
-   "headline": "Tabreed and SAAS Partner on Sustainable Infrastructure",
-   "summary": "Tabreed and SAAS Properties signed an agreement to develop sustainable infrastructure.",
-   "why": "It highlights green infrastructure developments by local property firms.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Advances sustainable real estate infrastructure."
-  },
-  "23f3305dec60": {
-   "relevant": false,
-   "headline": "WYBAC Long-Term Growth Strategy",
-   "summary": "Sheikh Manaa bin Hasher Al Maktoum guides WYBAC's international growth.",
-   "why": "This is general corporate leadership news rather than direct real estate news.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Corporate strategy update without direct property impact."
-  },
-  "203bc7bebbcd": {
-   "relevant": false,
-   "headline": "Individual Townhouse Investment in Dubai",
-   "summary": "An investor spent millions on Dubai townhouses over two days.",
-   "why": "This is a personal investment anecdote rather than a broad market report.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Individual investment transaction without broader market relevance."
-  },
-  "792d208bdcd6": {
-   "relevant": false,
-   "headline": "Wanted Ukrainian fugitive linked to Dubai property holdings",
-   "summary": "Investigations reveal asset ownership in Dubai by a wanted individual from Ukraine.",
-   "why": "This is an investigative profile rather than actionable market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Individual profile with no broader market impact."
-  }
- },
  "2026-12-14": {
   "9d45d0fb2c31": {
    "relevant": true,
@@ -361,6 +242,53 @@
    "category": "Supply & market reports",
    "impact": "Low",
    "impact_reason": "Reflects current consumer preferences without changing regulations."
+  }
+ },
+ "2026-12-15": {
+  "d42ff96a9d07": {
+   "relevant": true,
+   "headline": "Aldar Announces Massive Dh30 Billion Dubai Master Community",
+   "summary": "Aldar Properties has introduced a massive new residential development in Dubai valued at Dh30 billion. The expansive project will add approximately 12,000 new homes to the local market.",
+   "why": "It introduces a major residential supply pipeline affecting market dynamics.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds significant housing supply to the Dubai market."
+  },
+  "9933bd5d204e": {
+   "relevant": false,
+   "headline": "Aldar launches $8.17bn Dubai development",
+   "summary": "Aldar has launched a multi-billion dollar project in Dubai featuring 12,000 residential units.",
+   "why": "This is a duplicate story covering the same developer launch.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Duplicate coverage of the Aldar masterplan launch."
+  },
+  "2054f8df9b4a": {
+   "relevant": false,
+   "headline": "Aldar Properties Launches Grounds Masterplan",
+   "summary": "Aldar has unveiled Grounds, which stands as its largest masterplan in Dubai to date.",
+   "why": "This story duplicates the previously covered Aldar project launch.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Duplicate news regarding the new Aldar project."
+  },
+  "5c569ebeb10c": {
+   "relevant": false,
+   "headline": "UAE Stock Markets Gain on Real Estate Support",
+   "summary": "Local equities saw positive trading sessions driven by strong performance in the property sector.",
+   "why": "Stock market index movements do not directly impact real estate transactions or buyer costs.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General stock market commentary with no direct real estate impact."
+  },
+  "82469483b412": {
+   "relevant": false,
+   "headline": "Dubai Adopts Artificial Intelligence for Real Estate",
+   "summary": "Dubai is utilizing artificial intelligence technologies to transform its property sector operations.",
+   "why": "The report lacks specific policy or transactional details relevant to daily real estate operations.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Vague technological overview lacking actionable property insights."
   }
  }
 }
