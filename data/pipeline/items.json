@@ -4040,5 +4040,98 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"c96d580a302f": {
+"id": "c96d580a302f",
+"title": "Aldar introduces Dh30 billion masterplan with 12,000 homes",
+"link": "https://gulfnews.com/business/property/aldar-launches-the-grounds-marking-its-largest-dubai-masterplan-1.500783390",
+"source": "Gulf News",
+"category": "Developer news",
+"published": "2026-12-14T18:44+04:00",
+"first_seen": "2026-12-14",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "The Grounds",
+"developer": "Aldar",
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"9d45d0fb2c31": {
+"id": "9d45d0fb2c31",
+"title": "Aldar launches massive Dh30bn Dubai megaproject with Metro links",
+"link": "https://www.thenationalnews.com/business/property/2026/12/14/aldar-unveils-dh30bn-dubai-megaproject-with-nearly-12000-homes-and-metro-links/",
+"source": "The National",
+"category": "Developer news",
+"published": "2026-12-14T16:25+04:00",
+"first_seen": "2026-12-14",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Gold Line",
+"status": "approved 22 Apr 2026; due 9 Sep 2032 (18 stations, underground)",
+"source": "Dubai Media Office",
+"url": "https://www.mediaoffice.ae/en/news/2026/april/22-04/mohammed-bin-rashid-approves-dubai-metro-gold-line"
+},
+"fields": {
+"project": "The Grounds",
+"developer": "Aldar",
+"location": "opposite Nad Al Sheba, Dubai",
+"type": "residential",
+"launch_date": "Monday",
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"4a8d5869de53": {
+"id": "4a8d5869de53",
+"title": "Emirates plans new employee residential community near Al Maktoum Airport",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObk1ObkQwVHZnLVlncU5TZFh1bkhtemJQX0pSbGdfQ2JKWDlSWkIyMF9CRTNYNGNhNTcwRzdHbjk5dXFLRGNwRnE3eUxhclNBQXZNdEJONTFrMUZ1QU55b0gxSW9RcnpValc4TG12dVV6QmdzQ25sN1g2cXFSR2FIRE5UMlBpVFJOSTEteXVza3pia2pqdjV2aU9uTUd6Q2NxSU8tMnE1MWlMb0NCYy1qNzdzT0VuR0psaWNQX2FUZU8weHZ0RXNWSHB6S3FmMFdBSUJvdlpNcHNkTmJtaXZEZmpHVlnSAfcBQVVfeXFMTmNNS1k4dnJRek4yOEJGRllvUnpycEh4QlZpMTNlQ3lpWWl1bi16NFlfTzJYeGxxRVlBWW42cXU1Z240eGpwdGpfYnlyWHcwdjhnenBxMEZOWXR4aFNxNTZZVmdxRXpXM1VKSXBsVU9pS3h4NkVtR2psNjlIMU52RlBlNEw1c0VVZkJ4UzFUTE1qcWxiLTFjdDhRYzVqallpU1g1R0Vyb09rWUV4dF9BX3llR2Y4Sl9SRUZWTVFDWDlraFYxTE5weHNMYy1XRWRpVjl4ZTVodzYwWUp5TElTODdoSlhaNVJISEl1SGVTeDlBbl9EdEcwMA?oc=5",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-14T14:27+04:00",
+"first_seen": "2026-12-14",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": "near Al Maktoum Airport",
+"type": "residential community",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"3e72ff322818": {
+"id": "3e72ff322818",
+"title": "Refine hands out St. Regis Residences on Financial Center Road after sell-out",
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeFRFYTV2Qk53SnhVeV9LZHVJd2FFTVFHWXdUeVhZd18zamVJQ2M4bEZMQkg3UjJOdkgzZUVnOWFpc2ktckhFQmRNY2xaY0xma0I5dHgwZTc5a3p5b24ySG04dnVMZ3dvUnYyN2YwMkQtZnZXZzJ1a1NpaXI3ZXY4M1NNRS1GdDFRaW1qRVlOX0JIX0tFdngxX3VGU3lmemVxSzRDY3pkbWVHbTFHXzFqM1N4aEhqNVVpcDJ0WHFHaHQ1NEpJZkFVcU16OW1fanE1eU5OYzFIaFlhcnNVekV2N2ZKQkIwQnF6VllCeTA5RE5DV1FPaXVYcDJRNDNWQkVp?oc=5",
+"source": "Zawya",
+"category": "Developer news",
+"published": "2026-12-14T12:01+04:00",
+"first_seen": "2026-12-14",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "St. Regis Residences",
+"developer": "Refine",
+"location": "Financial Center Road",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
