@@ -4155,5 +4155,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"436e1a659160": {
+"id": "436e1a659160",
+"title": "Refine begins handover for Dubai St. Regis Residences",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTF4Y2pUVDJMWm5LQkxxVG1jdlJhRldnemVqeXR1TVlOS0M5SmRPUFFKWkxXOXk0V1FIRF9aaXRUOTdCTWVDNk9LaHBCR3ZnV25OcG03c29rbEIzY2NPalBySmF6ejRJZHdZQ2xWUVBlWHBHeTBGTXYwRUk4bjZBaE5Xa2p3Zl9lV0pleG1SeTBCbUJqYldKQ3VRVDQtc2R3ek53VmhPR2RYdmc?oc=5",
+"source": "TradeArabia",
+"category": "Developer news",
+"published": "2026-12-14T20:56+04:00",
+"first_seen": "2026-12-15",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "Dubai St. Regis Residences",
+"developer": "Refine",
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

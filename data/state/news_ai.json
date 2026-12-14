@@ -289,6 +289,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Vague technological overview lacking actionable property insights."
+  },
+  "436e1a659160": {
+   "relevant": true,
+   "headline": "Refine begins handover for Dubai St. Regis Residences",
+   "summary": "Refine has officially started handing over units at its valued $254 million residential project. Buyers can now take possession of their luxury properties.",
+   "why": "It shows project completion milestones directly affecting housing delivery.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Delivers completed units to the local market."
+  },
+  "3f4e543f2a78": {
+   "relevant": true,
+   "headline": "Dubai luxury real estate proves resilient",
+   "summary": "Global economic shifts are influencing investor strategies toward prime locations and long-term value. Despite selective buying, the ultra-luxury segment remains strong.",
+   "why": "It reflects ongoing investor sentiment and market resilience.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Provides general market sentiment without specific regulatory changes."
+  },
+  "e050451d17d4": {
+   "relevant": true,
+   "headline": "Top 20 buyer nationalities revealed for Dubai property",
+   "summary": "A new report highlights the primary international countries driving buyer interest in Dubai real estate ahead of 2027.",
+   "why": "It identifies key foreign investor demographics targeting the market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Offers demographic insights rather than direct financial shifts."
+  },
+  "40c7d1fc7ae2": {
+   "relevant": true,
+   "headline": "Artificial intelligence transforms Dubai property transactions",
+   "summary": "Brokers are increasingly adopting data-driven tools and artificial intelligence to facilitate modern real estate deals in Dubai.",
+   "why": "It highlights evolving sales methods and tech adoption among agents.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Changes broker practices rather than direct buyer costs."
   }
  }
 }

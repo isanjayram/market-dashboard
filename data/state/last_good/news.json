@@ -1,6 +1,26 @@
 {
  "top": [
   {
+   "id": "b3dd17d0ab8e",
+   "title": "Dubai property prices hit record high in first 10 months",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckdWZHFxb0FhYkpzakJvc0JlQjlYZE4tTWVGd0hQRlBReXVveHh2ZWhNWkZxQmtPNVVPUm1YZkFySVpqR3ZFMnFqdzdoZndOLUUwMmoyNjQ4dllZZVJ4elRrVHZwUGxJa3JKd0daYVE1d2ZVUXNxcVFvaG56WDZMeG1Qa19VaGpEeWZ6R2E0M2xOUXZ0V3hwWVczOXFtUnBhZGFvSWktWdIBrwFBVV95cUxOY1Npb01Td25CaGVST2hLUF9fc2FlcG9TcmlwczU4NEttQy1nSnBVVERGc000QnZZVEV5MUw1YjlST01ibjhqSFJkN2MzOG5VWUlTT3RUNm4zWGtZMWR2Qkl4aWRBU2VsUTZSUXAycjFibWtmN0xrT1UwaUZaZHhZS0JtZG95NHVkaF9rRzBBenh5a1llN1M4SzFJT0xrOENfSlAwcHEtMm1ZNnJUQkVR?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-14T19:31+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Directly impacts investor sentiment, valuations, and selling prices.",
+   "watch": false,
+   "headline": "Dubai property values reach record peaks over ten months",
+   "summary": "Local real estate values climbed to historic highs across the first ten months. Market data confirms sustained growth in transaction values.",
+   "why": "It reflects overall market health and continuous price appreciation.",
+   "age_hours": 5.5,
+   "topic": "Supply & market reports",
+   "more": 2
+  },
+  {
    "id": "9d45d0fb2c31",
    "title": "Aldar unveils Dh30bn Dubai megaproject with nearly 12,000 homes and Metro links",
    "link": "https://www.thenationalnews.com/business/property/2026/12/14/aldar-unveils-dh30bn-dubai-megaproject-with-nearly-12000-homes-and-metro-links/",
@@ -16,13 +36,15 @@
    "also": [
     "The National",
     "The National",
+    "The National",
     "The National (property)",
+    "Arabian Business",
     "Arabian Business"
    ],
    "headline": "Aldar launches massive Dh30bn Dubai megaproject with Metro links",
    "summary": "Abu Dhabi's Aldar has revealed a massive Dh30 billion community in Dubai featuring nearly 12,000 homes. The four million square metre development sits opposite Nad Al Sheba and includes direct transport links.",
    "why": "This massive new residential supply will significantly impact Dubai's property market dynamics.",
-   "age_hours": 7.6,
+   "age_hours": 8.6,
    "topic": "metro"
   },
   {
@@ -45,9 +67,9 @@
    "headline": "Aldar unveils massive Dh30 billion development in Dubai",
    "summary": "Aldar initiated its largest venture in Dubai with a Dh30 billion investment. The project will bring substantial mixed-use offerings to the market.",
    "why": "It signals major capital commitment and large-scale project execution.",
-   "age_hours": 7.7,
+   "age_hours": 8.8,
    "topic": "aldar",
-   "more": 2
+   "more": 4
   },
   {
    "id": "776a082c5bf8",
@@ -62,11 +84,55 @@
    "impact": "Medium",
    "impact_reason": "Informs marketing strategies and tracks key buyer nationality trends.",
    "watch": true,
+   "also": [
+    "Khaleej Times",
+    "Mena FN",
+    "Mena FN"
+   ],
    "headline": "Indian buyers projected to dominate property demand by 2027",
    "summary": "Projections indicate that Indian purchasers will drive the majority of real estate demand. This group remains a key pillar for the local property sector.",
    "why": "It highlights shifting buyer demographics and future target markets for agents.",
-   "age_hours": 12.9,
+   "age_hours": 14.0,
+   "topic": "Macro & geopolitics",
+   "more": 8
+  },
+  {
+   "id": "08bd0dca31d5",
+   "title": "India leads overseas interest in Dubai property, with UK buyers second",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0dfYmU2dkJJNVkxa0U2NDdyTVBvbjlfUUZldXBJMW9lOHJQbjFmNTY2RGw1UHFoMnJxeXdXbmhOMlVYRFc0SDlwclhTaWF2YVNMZi1nOUprWW1xdFBxMmVkNGV6X2hHZ2lSSHg0emRtWG52SWh3ZWlxMmpQSHRBZ0MycURfY2t4WTVRXzBLbXQ0TVZLYjQ1eTRTa2pJWEdiOUlF?oc=5",
+   "source": "PropertyWire",
+   "kind": "search",
+   "published": "2026-12-14T14:32+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Directs international lead generation and buyer origin focus.",
+   "watch": true,
+   "headline": "India tops foreign buyer interest in Dubai real estate",
+   "summary": "Buyers from India rank first in overseas interest for local real estate. Meanwhile, British buyers follow closely behind in second place.",
+   "why": "It shows which international markets are currently most active.",
+   "age_hours": 10.5,
    "topic": "Macro & geopolitics"
+  },
+  {
+   "id": "436e1a659160",
+   "title": "Refine starts handover of $254m The St. Regis Residences in Dubai",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTF4Y2pUVDJMWm5LQkxxVG1jdlJhRldnemVqeXR1TVlOS0M5SmRPUFFKWkxXOXk0V1FIRF9aaXRUOTdCTWVDNk9LaHBCR3ZnV25OcG03c29rbEIzY2NPalBySmF6ejRJZHdZQ2xWUVBlWHBHeTBGTXYwRUk4bjZBaE5Xa2p3Zl9lV0pleG1SeTBCbUJqYldKQ3VRVDQtc2R3ek53VmhPR2RYdmc?oc=5",
+   "source": "TradeArabia",
+   "kind": "search",
+   "published": "2026-12-14T20:56+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Delivers completed units to the local market.",
+   "watch": false,
+   "headline": "Refine begins handover for Dubai St. Regis Residences",
+   "summary": "Refine has officially started handing over units at its valued $254 million residential project. Buyers can now take possession of their luxury properties.",
+   "why": "It shows project completion milestones directly affecting housing delivery.",
+   "age_hours": 4.1,
+   "topic": "Developer news"
   },
   {
    "id": "d42ff96a9d07",
@@ -82,35 +148,14 @@
    "impact_reason": "Adds significant housing supply to the Dubai market.",
    "watch": false,
    "also": [
+    "Gulf News",
     "Gulf News"
    ],
    "headline": "Aldar Announces Massive Dh30 Billion Dubai Master Community",
    "summary": "Aldar Properties has introduced a massive new residential development in Dubai valued at Dh30 billion. The expansive project will add approximately 12,000 new homes to the local market.",
    "why": "It introduces a major residential supply pipeline affecting market dynamics.",
-   "age_hours": 5.3,
+   "age_hours": 6.3,
    "topic": "aldar"
-  },
-  {
-   "id": "19cc1167ccd4",
-   "title": "PRYPCO and ADI Foundation partner to scale real estate Tokenization across the UAE on ADI Chain",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU2RycU1jZ01BRGZmTXNwNGtoOFFTdnpIRG9lZjI2TnZjS2NKUUZMcEVrZWVuSWpJT25kRkVCZ001NjhaUXpRQ3VXTmYtUEd4eVVVSGJNb3JXMlY5S0lVMFVqVzVaZ0d5WndNam1uWmdHcUUzM0MzZXVCVjU1b2JXNDFQVkFuSDZjR2hVZUVyaHZCYzR1ZWhDak9JbkhFaEZad19fbUtEbV9IZ0szOGp2eFM1enRYcElRbmIyYzU0WldVVER1QTJrV29vVXU4dWFES2s2VHoxQXNSblhIUHVVbUZ0c1Y3emMzMTQwMkxn?oc=5",
-   "source": "Zawya",
-   "kind": "search",
-   "published": "2026-12-14T16:23+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Changes investment accessibility through digital asset tokenization.",
-   "watch": false,
-   "also": [
-    "Mena FN"
-   ],
-   "headline": "PRYPCO and ADI Foundation partner for property tokenization",
-   "summary": "PRYPCO teamed up with ADI Foundation to expand real estate tokenization. The initiative utilizes the ADI Chain across the UAE.",
-   "why": "It introduces new fintech mechanisms for property investment.",
-   "age_hours": 7.6,
-   "topic": "Macro & geopolitics"
   },
   {
    "id": "b06c8e76d97e",
@@ -132,8 +177,27 @@
    "headline": "Dubai home values edge up 0.1% as November sales hit 9,459",
    "summary": "Dubai residential capital values posted a second consecutive monthly rise in November 2026. Meanwhile, overall transaction volumes decreased across both off-plan and ready property segments.",
    "why": "Tracking monthly price stabilization and sales volume helps gauge current market sentiment.",
-   "age_hours": 7.8,
+   "age_hours": 8.8,
    "topic": "Supply & market reports"
+  },
+  {
+   "id": "58a96238a62f",
+   "title": "Dubai millionaires: Why even the wealthiest can struggle to get a mortgage",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkdSMEpjY0h0R1FjTkJvSlNYT3dnUmJpVzluMmpNMFEyR0NacUJyMGs4RUtLc3JKaW1QUWJrM05YdkxBWWhTeXJreE11bU9xTjNrZXlzVnExbm9mR3NmNERna0YwTTZ0NFhYVTQzUkh2QVZfNHlhdUZ0ZHpad1ZzQw?oc=5",
+   "source": "Arabian Business",
+   "kind": "search",
+   "published": "2026-12-14T12:18+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Highlights financing friction for high-net-worth buyers.",
+   "watch": false,
+   "headline": "Why Wealthy Dubai Buyers Face Mortgage Hurdles",
+   "summary": "Even individuals with million-dollar fortunes can encounter unexpected difficulties securing property financing in Dubai. Strict banking criteria and liquid asset evaluations often complicate loan approvals for the affluent.",
+   "why": "Financing bottlenecks affect high-end buyer purchasing power and transaction timelines.",
+   "age_hours": 12.7,
+   "topic": "mortgage"
   },
   {
    "id": "44f470424a92",
@@ -151,18 +215,17 @@
    "headline": "Abu Dhabi Outlines $25 Billion Emirati Housing Pipeline",
    "summary": "Abu Dhabi has presented a massive housing project pipeline totaling $25 billion dedicated to citizens. These upcoming developments aim to address local residential demand and community expansion.",
    "why": "Large-scale government housing projects impact regional supply dynamics and construction activity.",
-   "age_hours": 15.4,
+   "age_hours": 16.5,
    "topic": "abu dhabi"
   }
  ],
  "window_hours": 24,
- "count_relevant": 10,
- "count_fetched": 302,
+ "count_relevant": 28,
+ "count_fetched": 339,
  "feed_errors": {
-  "Khaleej Times": "HTTPError",
-  "News search: Dubai property": "HTTPError"
+  "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-15T00:01+04:00",
- "saved_at": "2026-12-15T00:01+04:00"
+ "as_of": "2026-12-15T01:02+04:00",
+ "saved_at": "2026-12-15T01:02+04:00"
 }
