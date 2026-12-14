@@ -325,6 +325,24 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Changes broker practices rather than direct buyer costs."
+  },
+  "d4aa7cb889d6": {
+   "relevant": true,
+   "headline": "Indian Buyers Dominate Online Dubai Real Estate Searches",
+   "summary": "Data from fäm Properties indicates that India generated the highest share of international online property searches at 18.62 percent. This highlights continued strong cross-border investor interest from the subcontinent.",
+   "why": "It highlights key source markets for international property demand in Dubai.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Reflects steady foreign buyer interest trends."
+  },
+  "bc2618b0e1a3": {
+   "relevant": false,
+   "headline": "Abundance Financial Brokers Redefines Home Financing Standards",
+   "summary": "A financial firm announces new home financing standards for mortgages in Dubai.",
+   "why": "This is a promotional advert for a specific broker.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Promotional content without broad market impact."
   }
  }
 }
