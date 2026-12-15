@@ -307,6 +307,24 @@
    "category": "Rates & mortgages",
    "impact": "Low",
    "impact_reason": "Unrelated political protests outside the UAE."
+  },
+  "8f61f0149984": {
+   "relevant": true,
+   "headline": "Aldar Unveils The Grounds Masterplan with 12,000 Homes",
+   "summary": "Aldar has introduced an $8.2 billion masterplan in Dubai. The project will add nearly 12,000 new residential properties.",
+   "why": "This massive new supply directly impacts Dubai's real estate market inventory and buyer options.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds significant new residential supply to the market."
+  },
+  "6a5957c9cb1c": {
+   "relevant": true,
+   "headline": "Cheval Collection Launches Massive Branded Residence in Dubai",
+   "summary": "Cheval Collection is bringing its largest global property to Dubai. The development features 302 branded residences.",
+   "why": "The launch expands the luxury branded residence segment in the local market.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Expands luxury branded residential options in Dubai."
   }
  }
 }
