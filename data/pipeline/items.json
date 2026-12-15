@@ -4177,5 +4177,71 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"5690f1a34efa": {
+"id": "5690f1a34efa",
+"title": "Azizi breaks ground on massive $1.28bn Dubai project",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSm55REJWWHZObHlmbUJlTkRFYk5Rc3MxWFlDUXpJTmxQcFUwWlJJRm8tcV82b2ZSSVhYQ3VkU2tBRjJPbmdkUElRT1p3amFseWg4MTdSdlU1b01ETVpqMHJWYzFqN2FENElWTlhuWkNHN0Q5NkJ0ck5CRGJ1dHVhclpPVHlYUVFnMUhoNU1DRklremVuaTRteDduS244XzNoSnc?oc=5",
+"source": "TradeArabia",
+"category": "Developer news",
+"published": "2026-12-15T12:07+04:00",
+"first_seen": "2026-12-16",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Azizi",
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"d42ff96a9d07": {
+"id": "d42ff96a9d07",
+"title": "Aldar Announces Massive Dh30 Billion Dubai Master Community",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGVnR0VxRVZwYjFwYl9JVWxXN3kzV3h3Q0l2amM0SmV0aDloaEZYWGp4NDBXM19tMUU1NmlQTE5DbC1lejBka0IwTldSQUdncVlJMEQ0RnhXcVdJNU5qMmk3V0RyMnBkYUxCcm9iWkhDeXZBdlhsU082cGZLcEhBQmNsQklreWpZM09YRS1NVkJrWldDaEg2UzNMNEVmSjlWU2NzYmU3QmtxNlQ4c09ETzRHSGnSAccBQVVfeXFMT0hsN1BtN1RENy1hVnBCaUVEeElaeXF5NnBlQkdveWlwV09ZQkFlVnA5LUVnMVJ1UG5BV3pieFZRVzF4YXNoUFFSTmV3SlIwWjJHRDZGdVh6dWc0d2hHbGliaWQyd2NOZ0lZRVpKeGZCT19HXzhxV1FxdmVZWUlsSFV4NGJ5QUNncjR6WXluT09peVpxeUVGWFE5SmZwZ1RSM2x5OVlOWE9EcTk1SFBQaGh1MnNpcWJpWEN3clFQZWc1cGFmYVAtVQ?oc=5",
+"source": "Gulf News",
+"category": "Developer news",
+"published": "2026-12-14T18:44+04:00",
+"first_seen": "2026-12-16",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": "Dubai",
+"type": "Master Community",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"10058810ce6f": {
+"id": "10058810ce6f",
+"title": "Nakheel Launches Phase 2 of Palm Springs Townhouses",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04ZkhEc3cweEpDYU9pRkhoT0d4V3ZndVNKcndMWFlBWkhkaEpQUWRMZi1IZFhPb3g4U2hjSHpTanN1MEk0RUdfQldMZGZ3OHV0d09v?oc=5",
+"source": "Gulf Daily News (Bahrain)",
+"category": "Developer news",
+"published": "2026-12-15T17:04+04:00",
+"first_seen": "2026-12-16",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Palm Springs Townhouses",
+"developer": "Nakheel",
+"location": null,
+"type": "Townhouses",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

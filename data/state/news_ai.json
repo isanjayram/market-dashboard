@@ -1,249 +1,4 @@
 {
- "2026-12-14": {
-  "9d45d0fb2c31": {
-   "relevant": true,
-   "headline": "Aldar launches massive Dh30bn Dubai megaproject with Metro links",
-   "summary": "Abu Dhabi's Aldar has revealed a massive Dh30 billion community in Dubai featuring nearly 12,000 homes. The four million square metre development sits opposite Nad Al Sheba and includes direct transport links.",
-   "why": "This massive new residential supply will significantly impact Dubai's property market dynamics.",
-   "category": "Developer news",
-   "impact": "High",
-   "impact_reason": "Massive new supply alters market dynamics and buyer choices."
-  },
-  "b06c8e76d97e": {
-   "relevant": true,
-   "headline": "Dubai home values edge up 0.1% as November sales hit 9,459",
-   "summary": "Dubai residential capital values posted a second consecutive monthly rise in November 2026. Meanwhile, overall transaction volumes decreased across both off-plan and ready property segments.",
-   "why": "Tracking monthly price stabilization and sales volume helps gauge current market sentiment.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides vital data on price stabilization and sales volumes."
-  },
-  "bb29b6faa662": {
-   "relevant": true,
-   "headline": "Dubai RTA to launch air taxi services with three vertiports in 2027",
-   "summary": "Dubai's RTA announced the rollout of commercial air taxi services supported by at least three vertiports by 2027.",
-   "why": "Advanced urban mobility infrastructure enhances the appeal and connectivity of nearby real estate.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "New transport infrastructure boosts property appeal and connectivity."
-  },
-  "4a8d5869de53": {
-   "relevant": true,
-   "headline": "Emirates plans new employee residential community near Al Maktoum Airport",
-   "summary": "Airline giant Emirates is developing a fresh residential community for its staff close to Dubai's Al Maktoum International Airport.",
-   "why": "New housing developments near the airport will boost local residential demand and community growth.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Expands residential offerings near the growing aviation hub."
-  },
-  "3e72ff322818": {
-   "relevant": true,
-   "headline": "Refine hands out St. Regis Residences on Financial Center Road after sell-out",
-   "summary": "Refine has officially commenced handovers at The St. Regis Residences on Financial Center Road following a complete sell-out of units.",
-   "why": "Project handovers indicate active project completions and finalizations in prime downtown locations.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Successful project handovers reflect strong delivery and completion activity."
-  },
-  "60263215d0d0": {
-   "relevant": false,
-   "headline": "Daman partners with AURA for digital SME insurance platform in UAE",
-   "summary": "Daman and AURA have teamed up to launch a digital property and casualty insurance platform aimed at UAE small and medium enterprises.",
-   "why": "This item covers commercial insurance services for SMEs rather than direct real estate property or mortgage news.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Focuses on business insurance rather than property transactions."
-  },
-  "88289c242f77": {
-   "relevant": true,
-   "headline": "Dubai real estate records AED 9.9 billion in weekly transactions",
-   "summary": "Dubai property transactions reached AED 9.9 billion over the course of a single week, highlighting ongoing investor demand.",
-   "why": "Weekly transaction figures provide immediate insight into market liquidity and buyer confidence.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates strong weekly capital inflow and investor demand."
-  },
-  "2c3fcdca78bc": {
-   "relevant": true,
-   "headline": "Peak Trust Global Real Estate expands across 11 Indian cities",
-   "summary": "Dubai-based Peak Trust Global Real Estate has expanded its operations into 11 cities across India and appointed Amit Dahima as Global Managing Director.",
-   "why": "Cross-border expansion into India targets foreign capital inflows and NRI investment channels into Dubai property.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Corporate expansion impacts international buyer channels moderately."
-  },
-  "776a082c5bf8": {
-   "relevant": true,
-   "headline": "Indian buyers projected to dominate property demand by 2027",
-   "summary": "Projections indicate that Indian purchasers will drive the majority of real estate demand. This group remains a key pillar for the local property sector.",
-   "why": "It highlights shifting buyer demographics and future target markets for agents.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Informs marketing strategies and tracks key buyer nationality trends."
-  },
-  "08bd0dca31d5": {
-   "relevant": true,
-   "headline": "India tops foreign buyer interest in Dubai real estate",
-   "summary": "Buyers from India rank first in overseas interest for local real estate. Meanwhile, British buyers follow closely behind in second place.",
-   "why": "It shows which international markets are currently most active.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Directs international lead generation and buyer origin focus."
-  },
-  "b3dd17d0ab8e": {
-   "relevant": true,
-   "headline": "Dubai property values reach record peaks over ten months",
-   "summary": "Local real estate values climbed to historic highs across the first ten months. Market data confirms sustained growth in transaction values.",
-   "why": "It reflects overall market health and continuous price appreciation.",
-   "category": "Supply & market reports",
-   "impact": "High",
-   "impact_reason": "Directly impacts investor sentiment, valuations, and selling prices."
-  },
-  "b1b38f454ded": {
-   "relevant": false,
-   "headline": "Singer Shreya Ghoshal sells Mumbai apartments",
-   "summary": "Playback singer Shreya Ghoshal sold two Mumbai flats for Rs155 million. The sale yielded a 308 percent appreciation since purchase in 2015.",
-   "why": "It covers celebrity property transactions outside the UAE.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Irrelevant to Dubai property market operations."
-  },
-  "c96d580a302f": {
-   "relevant": true,
-   "headline": "Aldar introduces Dh30 billion masterplan with 12,000 homes",
-   "summary": "Aldar launched The Grounds, representing its largest masterplan in Dubai. The massive mixed-use venture features twelve thousand residential units.",
-   "why": "It introduces major new supply and investment opportunities in the city.",
-   "category": "Developer news",
-   "impact": "High",
-   "impact_reason": "Substantially increases future housing supply and developer competition."
-  },
-  "562875502913": {
-   "relevant": true,
-   "headline": "Aldar debuts The Grounds as largest Dubai masterplan",
-   "summary": "Aldar has officially rolled out The Grounds project in Dubai. This massive development stands as the builder's biggest masterplan locally.",
-   "why": "It details a major new project launch altering local inventory.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands local project choices for investors and buyers."
-  },
-  "19cc1167ccd4": {
-   "relevant": true,
-   "headline": "PRYPCO and ADI Foundation partner for property tokenization",
-   "summary": "PRYPCO teamed up with ADI Foundation to expand real estate tokenization. The initiative utilizes the ADI Chain across the UAE.",
-   "why": "It introduces new fintech mechanisms for property investment.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Changes investment accessibility through digital asset tokenization."
-  },
-  "9ee67e75a475": {
-   "relevant": true,
-   "headline": "Aldar unveils massive Dh30 billion development in Dubai",
-   "summary": "Aldar initiated its largest venture in Dubai with a Dh30 billion investment. The project will bring substantial mixed-use offerings to the market.",
-   "why": "It signals major capital commitment and large-scale project execution.",
-   "category": "Developer news",
-   "impact": "High",
-   "impact_reason": "Shifts market dynamics with a massive capital injection."
-  },
-  "ed5a41f6903b": {
-   "relevant": true,
-   "headline": "Aldar Unveils Massive $8.2 Billion Dubai Masterplan",
-   "summary": "Aldar has introduced its largest city project yet, a massive masterplan in Dubai valued at $8.2 billion. This major development significantly expands the developer's footprint in the local property market.",
-   "why": "Major new masterplans increase housing supply and shape regional market sentiment.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands future housing supply and developer footprint significantly."
-  },
-  "b7cdd3ade31f": {
-   "relevant": true,
-   "headline": "Dubai Air Taxi Fares Aim to Match Uber Prices",
-   "summary": "RTA officials indicate that future air taxi fares across Dubai could rival standard Uber pricing. The announcement follows successful test flights connecting certified vertiports at Dubai International Airport.",
-   "why": "Advanced urban transport infrastructure enhances accessibility and property appeal in connected areas.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves long-term connectivity and community accessibility."
-  },
-  "4178cd30b9b1": {
-   "relevant": false,
-   "headline": "Hezbollah Supporters Block Lebanon Central Bank",
-   "summary": "Protesters in Beirut blocked roads near the central bank and interior ministry amid expanding demonstrations. The unrest follows government decisions to prosecute group members over seized explosives.",
-   "why": "This is a foreign political news item with no direct impact on UAE real estate.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "No direct connection to Dubai property markets."
-  },
-  "39da5b75c22a": {
-   "relevant": true,
-   "headline": "Guidance for Dubai Landlords Dealing with Unpaid DEWA Bills",
-   "summary": "Property owners in Dubai face situations where departing tenants leave behind unsettled utility balances. Official channels provide specific procedures for landlords to handle unpaid accounts.",
-   "why": "Landlord operational procedures directly affect rental management and property expenses.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Addresses minor operational landlord issues."
-  },
-  "58a96238a62f": {
-   "relevant": true,
-   "headline": "Why Wealthy Dubai Buyers Face Mortgage Hurdles",
-   "summary": "Even individuals with million-dollar fortunes can encounter unexpected difficulties securing property financing in Dubai. Strict banking criteria and liquid asset evaluations often complicate loan approvals for the affluent.",
-   "why": "Financing bottlenecks affect high-end buyer purchasing power and transaction timelines.",
-   "category": "Rates & mortgages",
-   "impact": "Medium",
-   "impact_reason": "Highlights financing friction for high-net-worth buyers."
-  },
-  "44f470424a92": {
-   "relevant": true,
-   "headline": "Abu Dhabi Outlines $25 Billion Emirati Housing Pipeline",
-   "summary": "Abu Dhabi has presented a massive housing project pipeline totaling $25 billion dedicated to citizens. These upcoming developments aim to address local residential demand and community expansion.",
-   "why": "Large-scale government housing projects impact regional supply dynamics and construction activity.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Substantial capital injection into local residential supply."
-  },
-  "1af16e7f53cb": {
-   "relevant": false,
-   "headline": "World Realty Congress 2026 Unites Dubai Industry Leaders",
-   "summary": "The upcoming congress gathers Dubai real estate professionals to collaborate on long-term market value. Industry stakeholders will discuss strategic growth and sector sustainability during the event.",
-   "why": "General industry conferences without hard policy or market data changes are not actionable news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Industry conference with no immediate market changes."
-  },
-  "65f897cbdae2": {
-   "relevant": true,
-   "headline": "Aldar introduces massive new Dubai residential project",
-   "summary": "Aldar has launched a huge AED 30 billion Dubai community featuring 12,000 residential units. This large-scale development significantly boosts upcoming housing inventory.",
-   "why": "It introduces major new housing supply to the local market.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Adds significant new residential supply to the market."
-  },
-  "58629d084dec": {
-   "relevant": true,
-   "headline": "Aldar reveals huge The Grounds project in Dubai",
-   "summary": "The developer has announced its largest Dubai venture yet, covering nearly 4 million square meters. The project expands the city's master-planned community offerings.",
-   "why": "It represents a major addition to Dubai's real estate footprint.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Large-scale project expands local master developments."
-  },
-  "ae136861366f": {
-   "relevant": true,
-   "headline": "Analyzing Dubai's massive budget impact on property",
-   "summary": "Experts look at how Dubai's record-breaking AED 403.5 billion budget will influence the real estate sector by 2027. Government spending is expected to shape future infrastructure and market growth.",
-   "why": "Government spending directly influences long-term real estate values and infrastructure.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Public spending shapes infrastructure and buyer sentiment."
-  },
-  "867689c41019": {
-   "relevant": true,
-   "headline": "Rising buyer preference for ready homes in Dubai",
-   "summary": "Property purchasers in Dubai are increasingly favoring completed, move-in-ready units over off-plan properties. This trend reflects shifting buyer priorities in the current market.",
-   "why": "It highlights changing demand patterns among active property buyers.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Reflects current consumer preferences without changing regulations."
-  }
- },
  "2026-12-15": {
   "d42ff96a9d07": {
    "relevant": true,
@@ -343,6 +98,170 @@
    "category": "Rates & mortgages",
    "impact": "Low",
    "impact_reason": "Promotional content without broad market impact."
+  }
+ },
+ "2026-12-16": {
+  "2950482c4f26": {
+   "relevant": true,
+   "headline": "Dubai Property Market Hits AED 5.8 Billion in Daily Sales",
+   "summary": "Dubai registered AED 5.8 billion worth of property transactions in just one day. This highlights ongoing strong activity across the local real estate sector.",
+   "why": "It demonstrates high transaction volumes and robust daily market liquidity.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Shows strong market activity and buyer demand."
+  },
+  "10058810ce6f": {
+   "relevant": true,
+   "headline": "Nakheel Launches Phase 2 of Palm Springs Townhouses",
+   "summary": "Developer Nakheel has officially announced the second phase of its Palm Springs townhouse project. This brings additional inventory to the market.",
+   "why": "It introduces new residential supply from a major master developer.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds new residential supply to the market."
+  },
+  "54fffb694f88": {
+   "relevant": true,
+   "headline": "UAE Interest Rate Rise to 4.15% Shifts Buyer Focus",
+   "summary": "Higher interest rates are pushing buyers toward developer payment plans and cash purchases. Betterhomes notes that realistic pricing is becoming essential.",
+   "why": "Financing costs are directly influencing buyer behavior and transaction types.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Changes financing costs, buyer behavior, and pricing strategies."
+  },
+  "d904d23f7c5d": {
+   "relevant": true,
+   "headline": "Dubai Property Sales Projected to Exceed Dh378 Billion",
+   "summary": "Total property sales in Dubai are on track to surpass Dh378 billion. This reflects continued growth and optimism in the sector.",
+   "why": "It provides a positive annual outlook for total sales volume.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights positive annual real estate growth projections."
+  },
+  "45f8c817da41": {
+   "relevant": false,
+   "headline": "SANZEN Awards Dh1.4 Billion Construction Deal in Sharjah",
+   "summary": "SANZEN has awarded a major construction contract for a Sharjah residential project.",
+   "why": "It focuses on construction awards outside the Dubai primary market scope.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Construction contracts have limited immediate impact on buyers."
+  },
+  "603db2aa1a93": {
+   "relevant": true,
+   "headline": "Sharjah Reduces Property Fees for Developers and Buyers",
+   "summary": "Sharjah Acres has cut property fees to benefit both buyers and developers through 2027. These reductions aim to stimulate investment in the area.",
+   "why": "Lower fees directly reduce transaction costs for buyers and developers.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Reduces transaction costs and stimulates investment."
+  },
+  "0d92e702c2b6": {
+   "relevant": false,
+   "headline": "Vinhomes Explores India Entry with Townships",
+   "summary": "Vietnamese developer Vinhomes is planning integrated township projects across major Indian cities.",
+   "why": "The news pertains strictly to the Indian real estate market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Not relevant to the UAE property market."
+  },
+  "e71c92c327cc": {
+   "relevant": true,
+   "headline": "Indian Nationals Projected to Lead Dubai Property Demand in 2027",
+   "summary": "Indian buyers are anticipated to drive the demand for Dubai real estate in 2027. This highlights the ongoing importance of international investor segments.",
+   "why": "It identifies key target demographics for future Dubai property sales.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights key demographic trends for future sales."
+  },
+  "db4cabcd1c9f": {
+   "relevant": true,
+   "headline": "Modon sells out $272m luxury Abu Dhabi project rapidly",
+   "summary": "Modon successfully sold its entire $272 million luxury real estate development within just a few hours. High buyer demand drove the rapid sell-out of the project.",
+   "why": "It shows exceptionally strong buyer appetite for luxury developments in Abu Dhabi.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong luxury demand and fast developer sales."
+  },
+  "e80dc54a0cff": {
+   "relevant": true,
+   "headline": "Dubai apartment values surge bringing high net returns",
+   "summary": "Investors in Dubai generated a 19.2% net return as apartment values increased by 25%. This highlights strong profitability in the emirate's apartment sector.",
+   "why": "It demonstrates high investor returns and rising property values in Dubai.",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Significantly boosts investor sentiment and asset value appeal."
+  },
+  "556185655893": {
+   "relevant": true,
+   "headline": "Dubai property prices stabilize for four straight months",
+   "summary": "Dubai real estate prices remained stable for the fourth month in a row. This stability occurred despite an overall annual decline of 6.8%.",
+   "why": "It indicates a potential leveling off in local property valuations.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Shows market stabilization trends for buyers and sellers."
+  },
+  "0b74614c4449": {
+   "relevant": true,
+   "headline": "Dubai residential prices reach record high in 2026",
+   "summary": "Residential property prices in Dubai climbed to a new peak of Dhs1,967 per square foot. The milestone was recorded throughout the year 2026.",
+   "why": "It sets a new pricing benchmark for residential real estate in Dubai.",
+   "category": "Supply & market reports",
+   "impact": "High",
+   "impact_reason": "Indicates peak pricing levels affecting buyer entry costs."
+  },
+  "5690f1a34efa": {
+   "relevant": true,
+   "headline": "Azizi breaks ground on massive $1.28bn Dubai project",
+   "summary": "Azizi Developments officially commenced construction on its $1.28 billion MBRED project in Dubai. The massive development adds significant inventory to the local market.",
+   "why": "It marks the start of a major new real estate supply pipeline in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds major new housing supply to the market."
+  },
+  "fed576ff46f9": {
+   "relevant": true,
+   "headline": "UAE interest rate shifts impact property owners and buyers",
+   "summary": "Recent changes in UAE interest rates carry notable implications for active homebuyers and current property owners. Financing costs directly influence purchasing decisions in the market.",
+   "why": "It affects mortgage affordability and overall borrowing costs for property buyers.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Directly changes buyer financing costs and mortgage eligibility."
+  },
+  "4552c3498847": {
+   "relevant": true,
+   "headline": "Emirates Islamic and DLD automate financial property operations",
+   "summary": "Emirates Islamic has teamed up with the Dubai Land Department to streamline financial processes. The partnership focuses on automating key banking operations related to real estate.",
+   "why": "It improves efficiency in financial transactions within the Dubai property sector.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves transaction efficiency and banking processes for property."
+  },
+  "bd2eb27f5b11": {
+   "relevant": true,
+   "headline": "Construction begins on AED 4.7bln Dubai endowment district",
+   "summary": "Azizi Developments has started construction work on the AED 4.7 billion Mohammed bin Rashid Endowment District. The massive community project expands Dubai's real estate footprint.",
+   "why": "It represents a substantial multi-billion-dirham addition to Dubai's active development pipeline.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Signals large-scale supply injection into the local market."
+  },
+  "e5ce5105f4cf": {
+   "relevant": true,
+   "headline": "Dubai and Abu Dhabi rent trends heading toward 2027",
+   "summary": "Recent reports highlight areas across Dubai and Abu Dhabi where rental prices are currently shifting up and down. This data provides insight into regional leasing trends ahead of 2027.",
+   "why": "It gives agents essential market data on shifting rental values across the UAE.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Offers general market insights without altering immediate costs."
+  },
+  "a6599159e123": {
+   "relevant": false,
+   "headline": "Dubai RTA and Neurovia AI Partner",
+   "summary": "The RTA and Neurovia AI signed an MoU to explore visual data technology.",
+   "why": "This tech partnership does not directly impact property, mortgages, or infrastructure delivery.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "No direct effect on real estate markets."
   }
  }
 }
