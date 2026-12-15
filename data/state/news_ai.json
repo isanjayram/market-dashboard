@@ -262,6 +262,51 @@
    "category": "Infrastructure",
    "impact": "Low",
    "impact_reason": "No direct effect on real estate markets."
+  },
+  "af7b289dc375": {
+   "relevant": true,
+   "headline": "Abu Dhabi's Equinox Residences generates Dh1 billion quickly",
+   "summary": "Modon sold out all units at AlMarkaz ADGM within hours. The rapid sales highlight robust investor confidence in the capital.",
+   "why": "Demonstrates strong buyer demand and liquidity in the Abu Dhabi property market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Shows strong buyer demand and robust market confidence."
+  },
+  "9d45d0fb2c31": {
+   "relevant": true,
+   "headline": "Aldar launches Dh30 billion Dubai megaproject with Metro links",
+   "summary": "The massive new development named The Grounds spans nearly four million square metres. It will feature almost 12,000 homes near Nad Al Sheba.",
+   "why": "Expands Dubai's housing supply significantly with a major transit-linked masterplan.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Adds significant housing inventory and transport integration."
+  },
+  "9ee67e75a475": {
+   "relevant": true,
+   "headline": "Aldar initiates massive Dh30 billion Dubai mixed-use project",
+   "summary": "Aldar has kicked off its largest venture yet in the Dubai property market. The colossal mixed-use development aims to reshape local living standards.",
+   "why": "Represents a major new supply injection by a leading regional developer.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Signals major developer expansion and new market supply."
+  },
+  "ed5a41f6903b": {
+   "relevant": true,
+   "headline": "Aldar unveils $8.2bn Dubai masterplan, its biggest city project",
+   "summary": "Aldar has introduced its largest urban development project in Dubai to date. The multi-billion dollar masterplan aims to deliver extensive residential communities.",
+   "why": "Highlights continued large-scale capital deployment into Dubai real estate.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates major capital investment and future project pipelines."
+  },
+  "4178cd30b9b1": {
+   "relevant": false,
+   "headline": "Hezbollah supporters block Lebanon central bank amid protests",
+   "summary": "Protesters in Beirut blocked roads near the central bank and Interior Ministry. The demonstrations follow government decisions to prosecute group members.",
+   "why": "Geopolitical unrest in Lebanon has no direct impact on UAE real estate.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Unrelated political protests outside the UAE."
   }
  }
 }

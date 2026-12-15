@@ -4243,5 +4243,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"af7b289dc375": {
+"id": "af7b289dc375",
+"title": "Abu Dhabi's Equinox Residences generates Dh1 billion quickly",
+"link": "https://gulfnews.com/business/property/equinox-residences-abu-dhabi-sells-out-with-dh1-billion-sales-1.500785265",
+"source": "Gulf News",
+"category": "Developer news",
+"published": "2026-12-16T00:18+04:00",
+"first_seen": "2026-12-16",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Equinox Residences Abu Dhabi",
+"developer": "Modon",
+"location": "AlMarkaz ADGM",
+"type": "residential",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
