@@ -16,9 +16,9 @@
    "headline": "Dubai apartment values surge bringing high net returns",
    "summary": "Investors in Dubai generated a 19.2% net return as apartment values increased by 25%. This highlights strong profitability in the emirate's apartment sector.",
    "why": "It demonstrates high investor returns and rising property values in Dubai.",
-   "age_hours": 5.2,
+   "age_hours": 5.9,
    "topic": "Supply & market reports",
-   "more": 4
+   "more": 3
   },
   {
    "id": "0b74614c4449",
@@ -33,10 +33,13 @@
    "impact": "High",
    "impact_reason": "Indicates peak pricing levels affecting buyer entry costs.",
    "watch": false,
+   "also": [
+    "Gulf Business"
+   ],
    "headline": "Dubai residential prices reach record high in 2026",
    "summary": "Residential property prices in Dubai climbed to a new peak of Dhs1,967 per square foot. The milestone was recorded throughout the year 2026.",
    "why": "It sets a new pricing benchmark for residential real estate in Dubai.",
-   "age_hours": 13.2,
+   "age_hours": 13.8,
    "topic": "Supply & market reports"
   },
   {
@@ -55,8 +58,9 @@
    "headline": "UAE interest rate shifts impact property owners and buyers",
    "summary": "Recent changes in UAE interest rates carry notable implications for active homebuyers and current property owners. Financing costs directly influence purchasing decisions in the market.",
    "why": "It affects mortgage affordability and overall borrowing costs for property buyers.",
-   "age_hours": 15.8,
-   "topic": "Rates & mortgages"
+   "age_hours": 16.4,
+   "topic": "Rates & mortgages",
+   "more": 1
   },
   {
    "id": "54fffb694f88",
@@ -74,29 +78,45 @@
    "headline": "UAE Interest Rate Rise to 4.15% Shifts Buyer Focus",
    "summary": "Higher interest rates are pushing buyers toward developer payment plans and cash purchases. Betterhomes notes that realistic pricing is becoming essential.",
    "why": "Financing costs are directly influencing buyer behavior and transaction types.",
-   "age_hours": 14.7,
+   "age_hours": 15.3,
    "topic": "Rates & mortgages"
   },
   {
-   "id": "af7b289dc375",
-   "title": "Equinox Residences Abu Dhabi sells out with Dh1 billion sales",
-   "link": "https://gulfnews.com/business/property/equinox-residences-abu-dhabi-sells-out-with-dh1-billion-sales-1.500785265",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-16T00:18+04:00",
-   "tags": [
-    "Property",
-    "Abu Dhabi"
-   ],
-   "teaser": "Modon has announced the sell-out of Equinox Residences Abu Dhabi, the first residential offering at AlMarkaz ADGM, within a few hours of going on sale, generating Dh1 billion in sales. Continuing Modon\u2019s sales momentum, the launch reflects investor confidence in Abu Dhabi and strong demand for unique, strategically located residential projects. It also demonstrates a strong buyer response to the A",
+   "id": "603db2aa1a93",
+   "title": "Sharjah Acres 2027: Property fees cut for developers and buyers",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHZzMDZ2U2J0ak5CT0VsTFJOTzRJNjlXSGlZSlJsb3V3TFdhNVlScnRmLXRHUW9zUnAxSWl4NXNqNjVFWGUzeTdqWXZVSlEtRXdCT3pQclhtbGwzV1d6b3ZERXR5WFE1cHVxQk1LNkhYTDVyWVZMSmZvdk1tZjdjR2xFUlpFNnc1a0pHMzlMT2l0aHR0TGllTFJ0aGtZRW9ERnfSAaoBQVVfeXFMTXVkdEJ4aUliRWk0U25ydUhwR2ZsMEwwemtnSFdxSDBLRkxQbFlpN2RLNm9LdDdGZktlQUVGWE1XeWRCWEFYS19pNXR0TXVMYVI1M1dVcmphdXR3clRLVUluaHJSRVRlTDNQZkRzM2J5Nnp5MDNqbTNtdGViNHkxcWNTZXhzc0RXd00zM3pFVnpvMTFkbno5SHBuSFdtWGVzendsS1pseFZnakE?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-15T12:59+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Reduces transaction costs and stimulates investment.",
+   "watch": true,
+   "headline": "Sharjah Reduces Property Fees for Developers and Buyers",
+   "summary": "Sharjah Acres has cut property fees to benefit both buyers and developers through 2027. These reductions aim to stimulate investment in the area.",
+   "why": "Lower fees directly reduce transaction costs for buyers and developers.",
+   "age_hours": 15.5,
+   "topic": "sharjah"
+  },
+  {
+   "id": "db4cabcd1c9f",
+   "title": "Abu Dhabi property: Modon sells out $272m luxury development within hours",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTF84UktvT2pocFdBNFFBdlpsQk1BSFZRV0NZVzd6bm5vMXl2ZVdDemlMcW1Bd1BHV1BKZnQ3bWZlUXJjZ0llZlBENEV2NHZVNmVWZmJsMnlocGsyYjZCLUVTcVdlRXZfbk9fc0pLbFhfVmR4YWxHYmdUZXF2NjFudlY4czhaYnlhXzlvTVA1S3ZvaTFJdmRqQ2t3SXZlSFROeVpWQnNuMTk4T3N0U2xF?oc=5",
+   "source": "Arabian Business",
+   "kind": "search",
+   "published": "2026-12-15T23:05+04:00",
+   "tags": [],
+   "teaser": "",
    "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Shows strong buyer demand and robust market confidence.",
+   "impact_reason": "Reflects strong luxury demand and fast developer sales.",
    "watch": false,
-   "headline": "Abu Dhabi's Equinox Residences generates Dh1 billion quickly",
-   "summary": "Modon sold out all units at AlMarkaz ADGM within hours. The rapid sales highlight robust investor confidence in the capital.",
-   "why": "Demonstrates strong buyer demand and liquidity in the Abu Dhabi property market.",
-   "age_hours": 3.5,
+   "headline": "Modon sells out $272m luxury Abu Dhabi project rapidly",
+   "summary": "Modon successfully sold its entire $272 million luxury real estate development within just a few hours. High buyer demand drove the rapid sell-out of the project.",
+   "why": "It shows exceptionally strong buyer appetite for luxury developments in Abu Dhabi.",
+   "age_hours": 5.4,
    "topic": "abu dhabi"
   },
   {
@@ -115,9 +135,8 @@
    "headline": "Azizi breaks ground on massive $1.28bn Dubai project",
    "summary": "Azizi Developments officially commenced construction on its $1.28 billion MBRED project in Dubai. The massive development adds significant inventory to the local market.",
    "why": "It marks the start of a major new real estate supply pipeline in Dubai.",
-   "age_hours": 15.7,
-   "topic": "Developer news",
-   "more": 1
+   "age_hours": 16.4,
+   "topic": "Developer news"
   },
   {
    "id": "4552c3498847",
@@ -132,10 +151,14 @@
    "impact": "Medium",
    "impact_reason": "Improves transaction efficiency and banking processes for property.",
    "watch": false,
+   "also": [
+    "Gulf Business",
+    "Gulf Business"
+   ],
    "headline": "Emirates Islamic and DLD automate financial property operations",
    "summary": "Emirates Islamic has teamed up with the Dubai Land Department to streamline financial processes. The partnership focuses on automating key banking operations related to real estate.",
    "why": "It improves efficiency in financial transactions within the Dubai property sector.",
-   "age_hours": 15.9,
+   "age_hours": 16.5,
    "topic": "Regulation & fees"
   },
   {
@@ -151,10 +174,13 @@
    "impact": "Medium",
    "impact_reason": "Signals large-scale supply injection into the local market.",
    "watch": false,
+   "also": [
+    "Mena FN"
+   ],
    "headline": "Construction begins on AED 4.7bln Dubai endowment district",
    "summary": "Azizi Developments has started construction work on the AED 4.7 billion Mohammed bin Rashid Endowment District. The massive community project expands Dubai's real estate footprint.",
    "why": "It represents a substantial multi-billion-dirham addition to Dubai's active development pipeline.",
-   "age_hours": 15.9,
+   "age_hours": 16.5,
    "topic": "Developer news"
   },
   {
@@ -181,39 +207,18 @@
    "headline": "Aldar Unveils The Grounds Masterplan with 12,000 Homes",
    "summary": "Aldar has introduced an $8.2 billion masterplan in Dubai. The project will add nearly 12,000 new residential properties.",
    "why": "This massive new supply directly impacts Dubai's real estate market inventory and buyer options.",
-   "age_hours": 8.6,
+   "age_hours": 9.3,
    "topic": "aldar",
    "more": 1
-  },
-  {
-   "id": "10058810ce6f",
-   "title": "UAE Business: Nakheel announces phase 2 of Palm Springs townhouses",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04ZkhEc3cweEpDYU9pRkhoT0d4V3ZndVNKcndMWFlBWkhkaEpQUWRMZi1IZFhPb3g4U2hjSHpTanN1MEk0RUdfQldMZGZ3OHV0d09v?oc=5",
-   "source": "Gulf Daily News (Bahrain)",
-   "kind": "search",
-   "published": "2026-12-15T17:04+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Adds new residential supply to the market.",
-   "watch": false,
-   "headline": "Nakheel Launches Phase 2 of Palm Springs Townhouses",
-   "summary": "Developer Nakheel has officially announced the second phase of its Palm Springs townhouse project. This brings additional inventory to the market.",
-   "why": "It introduces new residential supply from a major master developer.",
-   "age_hours": 10.8,
-   "topic": "nakheel"
   }
  ],
  "window_hours": 24,
- "count_relevant": 29,
- "count_fetched": 304,
+ "count_relevant": 31,
+ "count_fetched": 389,
  "feed_errors": {
-  "Khaleej Times": "HTTPError",
-  "News search: rules and fees": "HTTPError",
-  "News search: Sharjah and Abu Dhabi": "HTTPError"
+  "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-16T03:49+04:00",
- "saved_at": "2026-12-16T03:50+04:00"
+ "as_of": "2026-12-16T04:28+04:00",
+ "saved_at": "2026-12-16T04:28+04:00"
 }
