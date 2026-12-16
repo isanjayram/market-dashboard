@@ -4265,5 +4265,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"df2841b1ba05": {
+"id": "df2841b1ba05",
+"title": "Aldar launches massive Dh30bn Dubai megaproject with metro links",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdHVLczRhUzM3RWVNSFpYMlYxVkROQnYyWE53bDBxWXdrWHY4ejAtaHI2NVBVRnJvZk1tUVVOV2M5V25yR2xuLU0wSF8wYm5wVG04MzkwbjFoNVVwWVF6blJ3VG9CT29GRklYVlFoOHJrVzlVYTRKWkRCNnZBUG5WOWFadGJBbXdYYUNHZFR3Rm9UZDNPRXRqb2FIc2o1OUJSMGJ6WVc1ZXBqU2hBZ2tVWDVVWW1qc0EzZWRma08tMGdzVHdXWnpLRnlLMFFHWWNGa0d2VDdkVQ?oc=5",
+"source": "The National",
+"category": "Infrastructure",
+"published": "2026-12-14T20:25+04:00",
+"first_seen": "2026-12-16",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": "Dubai",
+"type": "megaproject",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"8813485851a2": {
+"id": "8813485851a2",
+"title": "DAMAC Hills sells out Lilac phase amid strong demand",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9feVZ3LW9COWREdk5DQ05vNXJwN2FsRDV6NzVzam96ODdteFBZRG10VTJsWjRlVWZoSVJ2cTl3S0VpMktpa3F6d2Z6cmp6ai1HTllhV1ZnN2I2TEtDWkdxeEcwdVlzdlRBZVlTc0E4RktKcm9zUEJSSGlHc3A?oc=5",
+"source": "Travel Daily News International",
+"category": "Developer news",
+"published": "2026-12-16T11:06+04:00",
+"first_seen": "2026-12-16",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "Lilac",
+"developer": "DAMAC",
+"location": "DAMAC Hills",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

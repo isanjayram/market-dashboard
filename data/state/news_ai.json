@@ -334,6 +334,168 @@
    "category": "Rates & mortgages",
    "impact": "Low",
    "impact_reason": "Minor financial incentive for home loan borrowers."
+  },
+  "e0bf355a2529": {
+   "relevant": false,
+   "headline": "Etihad Rail train wrapped to celebrate Dune release",
+   "summary": "An Etihad Rail passenger train was decorated to resemble a giant sandworm for the Dune movie premiere.",
+   "why": "This is a marketing and entertainment stunt unrelated to real estate or property markets.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Purely promotional entertainment news."
+  },
+  "df2841b1ba05": {
+   "relevant": true,
+   "headline": "Aldar launches massive Dh30bn Dubai megaproject with metro links",
+   "summary": "Aldar has introduced a major Dubai development featuring nearly 12,000 residential units and direct metro connections.",
+   "why": "This introduces significant new supply and major developer activity into the Dubai market.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Expands local housing supply and infrastructure."
+  },
+  "c1e29669ae61": {
+   "relevant": true,
+   "headline": "Legal guide addresses off-plan property handover delays in Dubai",
+   "summary": "Experts outline legal options for buyers when off-plan residential keys fail to arrive on schedule.",
+   "why": "This directly impacts off-plan investor rights and expectations during construction delays.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Informs buyers on legal protections for delays."
+  },
+  "bcc046b92e82": {
+   "relevant": true,
+   "headline": "Sharjah property prices projected to increase by 15% by 2027",
+   "summary": "Market forecasts indicate that residential property values in Sharjah could climb up to 15 percent by 2027.",
+   "why": "It provides valuable regional pricing forecasts for prospective investors and buyers.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Long-term regional market forecast."
+  },
+  "46128c74e33a": {
+   "relevant": true,
+   "headline": "Karma Developers reveals expansion strategy for Dubai real estate",
+   "summary": "Karma Developers outlines its upcoming business plans to expand within the highly competitive Dubai property sector.",
+   "why": "It highlights corporate strategy and incoming activity from market developers.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General developer growth strategy without immediate market shifts."
+  },
+  "4f5a49e47642": {
+   "relevant": true,
+   "headline": "Zoya Developments launches ETÉREA residential project in Majan",
+   "summary": "Zoya Developments has introduced ETÉREA, a new nature-inspired residential property located in Majan.",
+   "why": "It showcases new project launches contributing to Dubai's growing residential inventory.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Standard single-project launch."
+  },
+  "c2561b77f143": {
+   "relevant": false,
+   "headline": "National Bonds and RTA partner for commuter savings program",
+   "summary": "Dubai commuters can now build savings through a new initiative by National Bonds and the RTA.",
+   "why": "This is a financial savings scheme rather than a real estate or housing market development.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "General commuter savings scheme."
+  },
+  "f0d66558f831": {
+   "relevant": true,
+   "headline": "Dubai outlines new regulations for shared housing in 2027",
+   "summary": "Tenants renting rooms or bed spaces must follow upcoming legal requirements regarding permitted zones and landlords.",
+   "why": "It affects rental market compliance and affordable housing options for residents.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Clarifies future rental compliance rules."
+  },
+  "9f1056d4af96": {
+   "relevant": false,
+   "headline": "Discussion on whether AI will replace Dubai real estate agents",
+   "summary": "An opinion piece examines the potential future impact of artificial intelligence on the property agency profession.",
+   "why": "This is an agent opinion piece with no concrete news value.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece lacking concrete news."
+  },
+  "23573895b2f9": {
+   "relevant": true,
+   "headline": "Aldar unveils massive $8.2 billion Dubai community project",
+   "summary": "Aldar has launched a new Dubai residential masterplan valued at $8.2 billion. The community will feature close to 12,000 new homes.",
+   "why": "Major new supply addition by a key developer.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Significant new supply injection into the market."
+  },
+  "562875502913": {
+   "relevant": true,
+   "headline": "Aldar introduces The Grounds as its biggest Dubai masterplan",
+   "summary": "Aldar has introduced The Grounds, representing its largest residential masterplan development in Dubai to date.",
+   "why": "Represents a major new developer launch in the local market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Major developer launch increases future housing supply."
+  },
+  "8df6a07c7927": {
+   "relevant": false,
+   "headline": "Exclusive Links shares market outlook for Dubai property",
+   "summary": "Exclusive Links reflects on past performance and discusses expectations for the Dubai real estate sector going forward.",
+   "why": "This is an agent opinion and outlook piece with no new market data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Agent outlook piece without hard news."
+  },
+  "4aead5d292f6": {
+   "relevant": false,
+   "headline": "SOLD reflects on past performance and future outlook",
+   "summary": "Real estate marketing firm SOLD reviews previous market activity and shares its forecasts for upcoming years.",
+   "why": "This is an agent opinion piece without breaking news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market commentary without news."
+  },
+  "b314face37ea": {
+   "relevant": true,
+   "headline": "Kasumigaseki Properties enters UAE market at Meydan Horizon",
+   "summary": "Kasumigaseki Properties Development makes its debut in the UAE with a prime residential project. The new development overlooks the Ras Al Khor Wildlife Sanctuary at Meydan Horizon.",
+   "why": "A new international developer entering the Dubai market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "New market entrant increases competition and supply."
+  },
+  "ca671991a718": {
+   "relevant": true,
+   "headline": "Kasumigaseki Properties launches Seven X Seven Residences in UAE debut",
+   "summary": "Kasumigaseki Properties Development has launched its Seven X Seven Residences project, marking its first development in the UAE.",
+   "why": "New project launch by an entering developer.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "New residential project launch adds supply."
+  },
+  "8813485851a2": {
+   "relevant": true,
+   "headline": "DAMAC Hills sells out Lilac phase amid strong demand",
+   "summary": "The Lilac phase at DAMAC Hills has completely sold out following high buyer demand in Dubai.",
+   "why": "Demonstrates strong buyer demand and absorption in current projects.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong buyer demand and market absorption."
+  },
+  "821b72712abb": {
+   "relevant": true,
+   "headline": "Checking the legality of Dubai rent increases",
+   "summary": "Tenants can verify if proposed rent hikes comply with local regulations. This helps protect renters from unlawful landlord demands.",
+   "why": "It affects tenant costs and rental dispute awareness.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Directly impacts tenant costs and rental disputes."
+  },
+  "f150f66fcd30": {
+   "relevant": true,
+   "headline": "Emirates Islamic and DLD partner for financial efficiency",
+   "summary": "Emirates Islamic teams up with the Dubai Land Department to streamline financial operations. The collaboration aims to improve transaction processing for real estate.",
+   "why": "It improves banking efficiency within the property sector.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Optimizes back-end operations without changing buyer costs."
   }
  }
 }
