@@ -16,8 +16,28 @@
    "headline": "Dubai apartment values surge bringing high net returns",
    "summary": "Investors in Dubai generated a 19.2% net return as apartment values increased by 25%. This highlights strong profitability in the emirate's apartment sector.",
    "why": "It demonstrates high investor returns and rising property values in Dubai.",
-   "age_hours": 20.9,
+   "age_hours": 21.1,
    "topic": "Supply & market reports",
+   "more": 2
+  },
+  {
+   "id": "7310c966a515",
+   "title": "Refine begins handover of St. Regis Residences in Downtown Dubai",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczE2U0Fvelc5bl9vOC1EZHlLZi1wcHJ6QllWRGp4RndPcUs4TnZsVld6UmdsTkExQXpsSXFiT09XZkZ2TUJDQlZNc1k3dnV3TEwwbGJBbVlNY1NiTUd4VXNaUTBqYW9vS29vc1FsQ0ZrUFUzaDdVcVRXV1pvaEIyRkc5dERYZTNsNWxDOVRsU3pJOFFaZ2Fqdi1Sa3E0QWxCcGc?oc=5",
+   "source": "Middle East Construction News",
+   "kind": "search",
+   "published": "2026-12-16T15:20+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates active project completion and property delivery.",
+   "watch": true,
+   "headline": "St. Regis Residences handover begins in Downtown Dubai",
+   "summary": "Refine has started handing over units at its new Downtown Dubai development. Buyers can now move into or manage their completed properties.",
+   "why": "It confirms project completion and handover progress in a prime Dubai district.",
+   "age_hours": 4.3,
+   "topic": "Developer news",
    "more": 1
   },
   {
@@ -42,7 +62,7 @@
    "headline": "UAE property demand remains resilient amid market adjustments",
    "summary": "The UAE real estate sector is transitioning into a balanced phase. Commercial and industrial segments continue to outperform other areas.",
    "why": "It outlines current structural trends and sector performance across the UAE market.",
-   "age_hours": 1.5,
+   "age_hours": 1.7,
    "topic": "Supply & market reports"
   },
   {
@@ -65,7 +85,7 @@
    "headline": "RTA reviews resident proposals for Dubai Metro Blue Line",
    "summary": "The RTA is evaluating public feedback regarding traffic management and road access during construction of the Dubai Metro Blue Line. Residents in Dubai Silicon Oasis submitted suggestions to minimize disruption.",
    "why": "It affects local community access and infrastructure development near residential zones.",
-   "age_hours": 2.8,
+   "age_hours": 3.0,
    "topic": "blue line"
   },
   {
@@ -84,7 +104,7 @@
    "headline": "Modon sells out $272m luxury Abu Dhabi project rapidly",
    "summary": "Modon successfully sold its entire $272 million luxury real estate development within just a few hours. High buyer demand drove the rapid sell-out of the project.",
    "why": "It shows exceptionally strong buyer appetite for luxury developments in Abu Dhabi.",
-   "age_hours": 20.4,
+   "age_hours": 20.6,
    "topic": "abu dhabi"
   },
   {
@@ -103,14 +123,14 @@
    "headline": "Urban Capital launches Aram Tower on Al Reem Island",
    "summary": "Urban Capital Real Estate Development has introduced its inaugural project, Aram Tower, located in Abu Dhabi.",
    "why": "It reports a new residential project launch by a developer in the UAE.",
-   "age_hours": 2.3,
+   "age_hours": 2.5,
    "topic": "abu dhabi"
   },
   {
    "id": "f01071480869",
    "title": "Aldar Properties launches Dh30 billion Dubai project with 12,000 homes",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzFtX3hDY1N5akRpR1RjRVZqUllhQ1poUnhCTUluQmV2WEdhZUZwbTJIVlZXTXlyZE5qWGVIV0k2TG5udnhtb3hQT0h4bVU2YkhES2Z4MFpvM3EteVRlTmJjNTdfOWh6SzhKRjYxdjgwYWdFRXdJTWx4aWNGQ2ZvX0pUVTZydkFGSEVHY1lrSkR2SnR1cllmb0N5cmRmTk1ZdXd4cF9JR3ZMUjRRMzZtbWJLRGJQdw?oc=5",
-   "source": "internationalfinance.com",
+   "source": "https://internationalfinance.com/",
    "kind": "search",
    "published": "2026-12-16T14:39+04:00",
    "tags": [],
@@ -120,13 +140,13 @@
    "impact_reason": "Adds significant housing inventory to the Dubai market.",
    "watch": false,
    "also": [
-    "internationalfinance.com",
+    "https://internationalfinance.com/",
     "Fast Company Middle East"
    ],
    "headline": "Aldar unveils massive Dh30 billion Dubai residential project",
    "summary": "Aldar Properties has introduced a major residential development in Dubai valued at Dh30 billion. The expansive community will feature a total of 12,000 new homes.",
    "why": "This massive project significantly increases housing supply in the local market.",
-   "age_hours": 4.8,
+   "age_hours": 5.0,
    "topic": "aldar"
   },
   {
@@ -145,47 +165,27 @@
    "headline": "Kasumigaseki Properties enters UAE market at Meydan Horizon",
    "summary": "Kasumigaseki Properties Development makes its debut in the UAE with a prime residential project. The new development overlooks the Ras Al Khor Wildlife Sanctuary at Meydan Horizon.",
    "why": "A new international developer entering the Dubai market.",
-   "age_hours": 5.7,
-   "topic": "Developer news",
-   "more": 1
-  },
-  {
-   "id": "ca671991a718",
-   "title": "Kasumigaseki Properties Development Marks UAE Debut With Seven X Seven Residences",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wbmdyRV9xd21ETFpaR29Bc0JRRTlJUnk3SnhLck1SaV9hb0hWUkxIeUJkcHdoV2QxeFloRHIwWHpzUEZxcjNjeFhvUDYtTG9jVkFDVVVTMF9XM1pMc0l4eGhEaFJhdms5YlItbmFuRDBwdWVCLXRPMlRYVQ?oc=5",
-   "source": "MEP Middle East",
-   "kind": "search",
-   "published": "2026-12-16T11:59+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "New residential project launch adds supply.",
-   "watch": false,
-   "headline": "Kasumigaseki Properties launches Seven X Seven Residences in UAE debut",
-   "summary": "Kasumigaseki Properties Development has launched its Seven X Seven Residences project, marking its first development in the UAE.",
-   "why": "New project launch by an entering developer.",
-   "age_hours": 7.5,
+   "age_hours": 5.9,
    "topic": "Developer news"
   },
   {
-   "id": "8813485851a2",
-   "title": "DAMAC Hills\u2019 Lilac sells out amid strong demand in Dubai",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9feVZ3LW9COWREdk5DQ05vNXJwN2FsRDV6NzVzam96ODdteFBZRG10VTJsWjRlVWZoSVJ2cTl3S0VpMktpa3F6d2Z6cmp6ai1HTllhV1ZnN2I2TEtDWkdxeEcwdVlzdlRBZVlTc0E4RktKcm9zUEJSSGlHc3A?oc=5",
-   "source": "Travel Daily News International",
+   "id": "ef359485dddb",
+   "title": "UAE approves law granting residency to retired property investors",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXVLdWxYcE9RNGw3cHo1c0U2ZlFUTy1jRHl0b0Yzd0U3RmJBWHVVaDlWZm1EZlZ2NDF3REFqQ1R3MmRKSzBjazZWb053Vkh4cHdRZS01OWVka2ZaTTkxbUswTENON0VrZXpCVnJHWFE5TElScUhscmdmSjQtM2t0a0dVQTVZOHNkOGxZVHF0bTdmZw?oc=5",
+   "source": "Ednews.net",
    "kind": "search",
-   "published": "2026-12-16T11:06+04:00",
+   "published": "2026-12-16T10:37+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Developer news",
+   "category": "Regulation & fees",
    "impact": "Medium",
-   "impact_reason": "Reflects strong buyer demand and market absorption.",
+   "impact_reason": "Could change who can buy or get a visa",
    "watch": false,
-   "headline": "DAMAC Hills sells out Lilac phase amid strong demand",
-   "summary": "The Lilac phase at DAMAC Hills has completely sold out following high buyer demand in Dubai.",
-   "why": "Demonstrates strong buyer demand and absorption in current projects.",
-   "age_hours": 8.4,
-   "topic": "damac"
+   "headline": "UAE approves law granting residency to retired property investors",
+   "summary": "",
+   "why": "rules or fees may change what clients pay or who can buy, so check the details before advising.",
+   "age_hours": 9.1,
+   "topic": "Regulation & fees"
   },
   {
    "id": "bcc046b92e82",
@@ -203,17 +203,17 @@
    "headline": "Sharjah property prices projected to increase by 15% by 2027",
    "summary": "Market forecasts indicate that residential property values in Sharjah could climb up to 15 percent by 2027.",
    "why": "It provides valuable regional pricing forecasts for prospective investors and buyers.",
-   "age_hours": 9.8,
+   "age_hours": 10.0,
    "topic": "sharjah"
   }
  ],
  "window_hours": 24,
- "count_relevant": 26,
- "count_fetched": 399,
+ "count_relevant": 29,
+ "count_fetched": 398,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (saved from an earlier run)",
- "as_of": "2026-12-16T19:27+04:00",
- "saved_at": "2026-12-16T19:27+04:00"
+ "mode": "AI summaries for 22 of 24 stories; rules for the rest (daily AI cap reached)",
+ "as_of": "2026-12-16T19:40+04:00",
+ "saved_at": "2026-12-16T19:40+04:00"
 }
