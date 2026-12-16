@@ -16,7 +16,7 @@
    "headline": "Dubai apartment values surge bringing high net returns",
    "summary": "Investors in Dubai generated a 19.2% net return as apartment values increased by 25%. This highlights strong profitability in the emirate's apartment sector.",
    "why": "It demonstrates high investor returns and rising property values in Dubai.",
-   "age_hours": 19.2,
+   "age_hours": 20.3,
    "topic": "Supply & market reports",
    "more": 1
   },
@@ -36,27 +36,33 @@
    "headline": "St. Regis Residences handover begins in Downtown Dubai",
    "summary": "Refine has started handing over units at its new Downtown Dubai development. Buyers can now move into or manage their completed properties.",
    "why": "It confirms project completion and handover progress in a prime Dubai district.",
-   "age_hours": 5.7,
+   "age_hours": 6.8,
    "topic": "Developer news",
    "more": 1
   },
   {
-   "id": "97ecdd0fcfe4",
-   "title": "CBRE Middle East releases UAE Branded Residence Report 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDZpSGRJVklqbFkzQkJwUGI2NXZBSTdSdFdHbUQ1eTJoSFltRElqMGw1Q04wX243YjNRMXRWV29NM3VBX0VnbXdsdS1FcFlxLXUxZVY2VmdRVWg5S1lMU0NtbEp0U2JOVU1rTkJsRVJ1U04yZ1E4NWZ3Q2pjWGJwNzJMRi10NU14OEtyOS1kbXE3Wk1ZUGhpN2I4M0Z4Yk5EVUxROEl0bGQ4VWxURXRweVdzQTZtOXYzeTRzbGFyRWQ?oc=5",
-   "source": "Zawya",
-   "kind": "search",
-   "published": "2026-12-16T17:07+04:00",
-   "tags": [],
-   "teaser": "",
+   "id": "240f9213ecf0",
+   "title": "Strong market fundamentals sustain UAE property demand",
+   "link": "https://gulfnews.com/gn-focus/strong-market-fundamentals-sustainuae-property-demand-1.500786245",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-16T17:57+04:00",
+   "tags": [
+    "GN Focus"
+   ],
+   "teaser": "The UAE real estate market is entering a more measured phase after a year of geopolitical uncertainty, with demand holding up across several segments even as transaction activity, rents and investor behaviour show signs of adjustment. While commercial and industrial properties have outperformed other segments, residential and hospitality markets have faced greater pressure. Industry experts say th",
    "category": "Supply & market reports",
    "impact": "Medium",
-   "impact_reason": "Provides essential luxury market data and sector insights.",
+   "impact_reason": "Highlights sector performance shifts and sustained buyer demand.",
    "watch": false,
-   "headline": "CBRE publishes UAE Branded Residence Report for 2026",
-   "summary": "CBRE Middle East has issued its comprehensive market study on branded residences across the UAE. The report provides insights into this growing luxury property sector.",
-   "why": "It offers valuable data on luxury property trends for investors and agents.",
-   "age_hours": 0.6,
+   "also": [
+    "Gulf News",
+    "Gulf News"
+   ],
+   "headline": "UAE property demand remains resilient amid market adjustments",
+   "summary": "The UAE real estate sector is transitioning into a balanced phase. Commercial and industrial segments continue to outperform other areas.",
+   "why": "It outlines current structural trends and sector performance across the UAE market.",
+   "age_hours": 0.9,
    "topic": "Supply & market reports"
   },
   {
@@ -79,7 +85,7 @@
    "headline": "RTA reviews resident proposals for Dubai Metro Blue Line",
    "summary": "The RTA is evaluating public feedback regarding traffic management and road access during construction of the Dubai Metro Blue Line. Residents in Dubai Silicon Oasis submitted suggestions to minimize disruption.",
    "why": "It affects local community access and infrastructure development near residential zones.",
-   "age_hours": 1.1,
+   "age_hours": 2.2,
    "topic": "blue line"
   },
   {
@@ -98,33 +104,33 @@
    "headline": "Modon sells out $272m luxury Abu Dhabi project rapidly",
    "summary": "Modon successfully sold its entire $272 million luxury real estate development within just a few hours. High buyer demand drove the rapid sell-out of the project.",
    "why": "It shows exceptionally strong buyer appetite for luxury developments in Abu Dhabi.",
-   "age_hours": 18.7,
+   "age_hours": 19.8,
    "topic": "abu dhabi"
   },
   {
-   "id": "d1770071f20b",
+   "id": "16717b8b2971",
    "title": "Urban Capital Real Estate Development Launches Its Debut Project, Aram Tower, on Abu Dhabi\u2019s Al Reem Island",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrVEJSQjFqSGFmZUdxSFBHa2wza3k3UHRnUS14Zlo4M3lib1ZSOWNrZUlYZ1U4dzlBazNXQ3ZKdXRNX3ZiZHNtRjFTT1llR28?oc=5",
-   "source": "almotawwer.com",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdGtHaDNIaldYajRtUDQ2Tkpva0g4SlIwd1hlOWkzQ255TnNWY0pIMlBaY1VBekZDNUxEa3pncmVvZkpaeE9QUHlB?oc=5",
+   "source": "\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u0627\u0644\u0645\u0627\u0644\u064a\u0629",
    "kind": "search",
-   "published": "2026-12-16T17:28+04:00",
+   "published": "2026-12-16T17:09+04:00",
    "tags": [],
    "teaser": "",
    "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Introduces new property supply to the market.",
+   "impact_reason": "New project launch adds supply to Abu Dhabi market.",
    "watch": false,
    "headline": "Urban Capital launches Aram Tower on Al Reem Island",
-   "summary": "Urban Capital Real Estate Development has introduced its maiden project, Aram Tower, located on Abu Dhabi's Al Reem Island. This launch brings new residential supply to the capital's market.",
-   "why": "It represents a new property launch expanding residential inventory in Abu Dhabi.",
-   "age_hours": 0.3,
+   "summary": "Urban Capital Real Estate Development has introduced its inaugural project, Aram Tower, located in Abu Dhabi.",
+   "why": "It reports a new residential project launch by a developer in the UAE.",
+   "age_hours": 1.7,
    "topic": "abu dhabi"
   },
   {
    "id": "f01071480869",
    "title": "Aldar Properties launches Dh30 billion Dubai project with 12,000 homes",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzFtX3hDY1N5akRpR1RjRVZqUllhQ1poUnhCTUluQmV2WEdhZUZwbTJIVlZXTXlyZE5qWGVIV0k2TG5udnhtb3hQT0h4bVU2YkhES2Z4MFpvM3EteVRlTmJjNTdfOWh6SzhKRjYxdjgwYWdFRXdJTWx4aWNGQ2ZvX0pUVTZydkFGSEVHY1lrSkR2SnR1cllmb0N5cmRmTk1ZdXd4cF9JR3ZMUjRRMzZtbWJLRGJQdw?oc=5",
-   "source": "internationalfinance.com",
+   "source": "https://internationalfinance.com/",
    "kind": "search",
    "published": "2026-12-16T14:39+04:00",
    "tags": [],
@@ -134,13 +140,13 @@
    "impact_reason": "Adds significant housing inventory to the Dubai market.",
    "watch": false,
    "also": [
-    "internationalfinance.com",
+    "https://internationalfinance.com/",
     "Fast Company Middle East"
    ],
    "headline": "Aldar unveils massive Dh30 billion Dubai residential project",
    "summary": "Aldar Properties has introduced a major residential development in Dubai valued at Dh30 billion. The expansive community will feature a total of 12,000 new homes.",
    "why": "This massive project significantly increases housing supply in the local market.",
-   "age_hours": 3.1,
+   "age_hours": 4.2,
    "topic": "aldar"
   },
   {
@@ -159,8 +165,27 @@
    "headline": "Kasumigaseki Properties enters UAE market at Meydan Horizon",
    "summary": "Kasumigaseki Properties Development makes its debut in the UAE with a prime residential project. The new development overlooks the Ras Al Khor Wildlife Sanctuary at Meydan Horizon.",
    "why": "A new international developer entering the Dubai market.",
-   "age_hours": 4.0,
+   "age_hours": 5.1,
    "topic": "Developer news"
+  },
+  {
+   "id": "8813485851a2",
+   "title": "DAMAC Hills\u2019 Lilac sells out amid strong demand in Dubai",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9feVZ3LW9COWREdk5DQ05vNXJwN2FsRDV6NzVzam96ODdteFBZRG10VTJsWjRlVWZoSVJ2cTl3S0VpMktpa3F6d2Z6cmp6ai1HTllhV1ZnN2I2TEtDWkdxeEcwdVlzdlRBZVlTc0E4RktKcm9zUEJSSGlHc3A?oc=5",
+   "source": "Travel Daily News International",
+   "kind": "search",
+   "published": "2026-12-16T11:06+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong buyer demand and market absorption.",
+   "watch": false,
+   "headline": "DAMAC Hills sells out Lilac phase amid strong demand",
+   "summary": "The Lilac phase at DAMAC Hills has completely sold out following high buyer demand in Dubai.",
+   "why": "Demonstrates strong buyer demand and absorption in current projects.",
+   "age_hours": 7.8,
+   "topic": "damac"
   },
   {
    "id": "bcc046b92e82",
@@ -178,37 +203,17 @@
    "headline": "Sharjah property prices projected to increase by 15% by 2027",
    "summary": "Market forecasts indicate that residential property values in Sharjah could climb up to 15 percent by 2027.",
    "why": "It provides valuable regional pricing forecasts for prospective investors and buyers.",
-   "age_hours": 8.1,
+   "age_hours": 9.2,
    "topic": "sharjah"
-  },
-  {
-   "id": "46128c74e33a",
-   "title": "Karma Developers\u2019 blueprint for growth in Dubai\u2019s competitive property market",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSVdKUmRZSkNvSEtnLWhnM1FmaW51YUt5UExmTTVQS3dXcldmWjhzenlDT25rVFhoelpuZ3JaXzRmeldJcnl6REZGYTVQT2tWblE3ckViaVgtSE4yV0VWREwyQU1LVlhFZlN0RERNdTZQVEdvazJiRFRJQVZ0NFUyamZlWnhWQ1ZJZUJidlFpWUJJaWlCMmNfXzRRX3BwR0QtOHFkR2J2OXdIVG5ReS1pVklEZl9kMXBxUXloWVYwanduZjBzV1A0bjNRMkc?oc=5",
-   "source": "Construction Week Online",
-   "kind": "search",
-   "published": "2026-12-16T15:28+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General developer growth strategy without immediate market shifts.",
-   "watch": false,
-   "headline": "Karma Developers reveals expansion strategy for Dubai real estate",
-   "summary": "Karma Developers outlines its upcoming business plans to expand within the highly competitive Dubai property sector.",
-   "why": "It highlights corporate strategy and incoming activity from market developers.",
-   "age_hours": 2.3,
-   "topic": "Macro & geopolitics",
-   "more": 1
   }
  ],
  "window_hours": 24,
- "count_relevant": 29,
- "count_fetched": 419,
+ "count_relevant": 26,
+ "count_fetched": 402,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-16T17:45+04:00",
- "saved_at": "2026-12-16T17:46+04:00"
+ "as_of": "2026-12-16T18:52+04:00",
+ "saved_at": "2026-12-16T18:52+04:00"
 }

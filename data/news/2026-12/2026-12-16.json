@@ -878,5 +878,37 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "aldar"
+},
+{
+"id": "240f9213ecf0",
+"headline": "UAE property demand remains resilient amid market adjustments",
+"summary": "The UAE real estate sector is transitioning into a balanced phase. Commercial and industrial segments continue to outperform other areas.",
+"why": "It outlines current structural trends and sector performance across the UAE market.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/gn-focus/strong-market-fundamentals-sustainuae-property-demand-1.500786245",
+"published": "2026-12-16T17:57+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Highlights sector performance shifts and sustained buyer demand.",
+"watch": false,
+"also": [
+"Gulf News",
+"Gulf News"
+],
+"topic": "Supply & market reports"
+},
+{
+"id": "16717b8b2971",
+"headline": "Urban Capital launches Aram Tower on Al Reem Island",
+"summary": "Urban Capital Real Estate Development has introduced its inaugural project, Aram Tower, located in Abu Dhabi.",
+"why": "It reports a new residential project launch by a developer in the UAE.",
+"source": "بوابة التكنولوجيا المالية",
+"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdGtHaDNIaldYajRtUDQ2Tkpva0g4SlIwd1hlOWkzQ255TnNWY0pIMlBaY1VBekZDNUxEa3pncmVvZkpaeE9QUHlB?oc=5",
+"published": "2026-12-16T17:09+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "New project launch adds supply to Abu Dhabi market.",
+"watch": false,
+"topic": "abu dhabi"
 }
 ]

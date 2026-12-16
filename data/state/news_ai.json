@@ -577,6 +577,33 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Adds significant housing inventory to the Dubai market."
+  },
+  "240f9213ecf0": {
+   "relevant": true,
+   "headline": "UAE property demand remains resilient amid market adjustments",
+   "summary": "The UAE real estate sector is transitioning into a balanced phase. Commercial and industrial segments continue to outperform other areas.",
+   "why": "It outlines current structural trends and sector performance across the UAE market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights sector performance shifts and sustained buyer demand."
+  },
+  "16717b8b2971": {
+   "relevant": true,
+   "headline": "Urban Capital launches Aram Tower on Al Reem Island",
+   "summary": "Urban Capital Real Estate Development has introduced its inaugural project, Aram Tower, located in Abu Dhabi.",
+   "why": "It reports a new residential project launch by a developer in the UAE.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "New project launch adds supply to Abu Dhabi market."
+  },
+  "3a0472b7b684": {
+   "relevant": false,
+   "headline": "Exclusive Links shares Dubai property outlook for 2027",
+   "summary": "Exclusive Links has published its reflections on 2026 alongside a forecast for the Dubai real estate market in 2027.",
+   "why": "It is an agent opinion piece with no hard news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Agent opinion piece containing no hard market news."
   }
  }
 }
