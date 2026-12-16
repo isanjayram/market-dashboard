@@ -16,7 +16,7 @@
    "headline": "Dubai apartment values surge bringing high net returns",
    "summary": "Investors in Dubai generated a 19.2% net return as apartment values increased by 25%. This highlights strong profitability in the emirate's apartment sector.",
    "why": "It demonstrates high investor returns and rising property values in Dubai.",
-   "age_hours": 5.9,
+   "age_hours": 6.2,
    "topic": "Supply & market reports",
    "more": 3
   },
@@ -39,7 +39,7 @@
    "headline": "Dubai residential prices reach record high in 2026",
    "summary": "Residential property prices in Dubai climbed to a new peak of Dhs1,967 per square foot. The milestone was recorded throughout the year 2026.",
    "why": "It sets a new pricing benchmark for residential real estate in Dubai.",
-   "age_hours": 13.8,
+   "age_hours": 14.1,
    "topic": "Supply & market reports"
   },
   {
@@ -58,7 +58,7 @@
    "headline": "UAE interest rate shifts impact property owners and buyers",
    "summary": "Recent changes in UAE interest rates carry notable implications for active homebuyers and current property owners. Financing costs directly influence purchasing decisions in the market.",
    "why": "It affects mortgage affordability and overall borrowing costs for property buyers.",
-   "age_hours": 16.4,
+   "age_hours": 16.8,
    "topic": "Rates & mortgages",
    "more": 1
   },
@@ -78,7 +78,7 @@
    "headline": "UAE Interest Rate Rise to 4.15% Shifts Buyer Focus",
    "summary": "Higher interest rates are pushing buyers toward developer payment plans and cash purchases. Betterhomes notes that realistic pricing is becoming essential.",
    "why": "Financing costs are directly influencing buyer behavior and transaction types.",
-   "age_hours": 15.3,
+   "age_hours": 15.6,
    "topic": "Rates & mortgages"
   },
   {
@@ -97,7 +97,7 @@
    "headline": "Sharjah Reduces Property Fees for Developers and Buyers",
    "summary": "Sharjah Acres has cut property fees to benefit both buyers and developers through 2027. These reductions aim to stimulate investment in the area.",
    "why": "Lower fees directly reduce transaction costs for buyers and developers.",
-   "age_hours": 15.5,
+   "age_hours": 15.8,
    "topic": "sharjah"
   },
   {
@@ -116,7 +116,7 @@
    "headline": "Modon sells out $272m luxury Abu Dhabi project rapidly",
    "summary": "Modon successfully sold its entire $272 million luxury real estate development within just a few hours. High buyer demand drove the rapid sell-out of the project.",
    "why": "It shows exceptionally strong buyer appetite for luxury developments in Abu Dhabi.",
-   "age_hours": 5.4,
+   "age_hours": 5.7,
    "topic": "abu dhabi"
   },
   {
@@ -135,7 +135,7 @@
    "headline": "Azizi breaks ground on massive $1.28bn Dubai project",
    "summary": "Azizi Developments officially commenced construction on its $1.28 billion MBRED project in Dubai. The massive development adds significant inventory to the local market.",
    "why": "It marks the start of a major new real estate supply pipeline in Dubai.",
-   "age_hours": 16.4,
+   "age_hours": 16.7,
    "topic": "Developer news"
   },
   {
@@ -158,7 +158,7 @@
    "headline": "Emirates Islamic and DLD automate financial property operations",
    "summary": "Emirates Islamic has teamed up with the Dubai Land Department to streamline financial processes. The partnership focuses on automating key banking operations related to real estate.",
    "why": "It improves efficiency in financial transactions within the Dubai property sector.",
-   "age_hours": 16.5,
+   "age_hours": 16.8,
    "topic": "Regulation & fees"
   },
   {
@@ -174,13 +174,10 @@
    "impact": "Medium",
    "impact_reason": "Signals large-scale supply injection into the local market.",
    "watch": false,
-   "also": [
-    "Mena FN"
-   ],
    "headline": "Construction begins on AED 4.7bln Dubai endowment district",
    "summary": "Azizi Developments has started construction work on the AED 4.7 billion Mohammed bin Rashid Endowment District. The massive community project expands Dubai's real estate footprint.",
    "why": "It represents a substantial multi-billion-dirham addition to Dubai's active development pipeline.",
-   "age_hours": 16.5,
+   "age_hours": 16.9,
    "topic": "Developer news"
   },
   {
@@ -207,18 +204,18 @@
    "headline": "Aldar Unveils The Grounds Masterplan with 12,000 Homes",
    "summary": "Aldar has introduced an $8.2 billion masterplan in Dubai. The project will add nearly 12,000 new residential properties.",
    "why": "This massive new supply directly impacts Dubai's real estate market inventory and buyer options.",
-   "age_hours": 9.3,
+   "age_hours": 9.6,
    "topic": "aldar",
    "more": 1
   }
  ],
  "window_hours": 24,
- "count_relevant": 31,
- "count_fetched": 389,
+ "count_relevant": 32,
+ "count_fetched": 387,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-16T04:28+04:00",
- "saved_at": "2026-12-16T04:28+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-16T04:48+04:00",
+ "saved_at": "2026-12-16T04:48+04:00"
 }
