@@ -4309,5 +4309,32 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"48ae0ab13629": {
+"id": "48ae0ab13629",
+"title": "RTA reviews resident proposals for Dubai Metro Blue Line",
+"link": "https://gulfnews.com/uae/dubai-metro-blue-line-residents-propose-measures-to-ease-traffic-congestion-and-improve-road-access-1.500786098",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-16T16:38+04:00",
+"first_seen": "2026-12-16",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Blue Line",
+"status": "under construction; opens 9 Sep 2029 (14 stations)",
+"source": "Khaleej Times",
+"url": "https://www.khaleejtimes.com/uae/transport/dubai-metro-blue-line-to-be-completed-september-9-2029-rta-announces"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

@@ -496,6 +496,87 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Optimizes back-end operations without changing buyer costs."
+  },
+  "7310c966a515": {
+   "relevant": true,
+   "headline": "St. Regis Residences handover begins in Downtown Dubai",
+   "summary": "Refine has started handing over units at its new Downtown Dubai development. Buyers can now move into or manage their completed properties.",
+   "why": "It confirms project completion and handover progress in a prime Dubai district.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates active project completion and property delivery."
+  },
+  "97ecdd0fcfe4": {
+   "relevant": true,
+   "headline": "CBRE publishes UAE Branded Residence Report for 2026",
+   "summary": "CBRE Middle East has issued its comprehensive market study on branded residences across the UAE. The report provides insights into this growing luxury property sector.",
+   "why": "It offers valuable data on luxury property trends for investors and agents.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides essential luxury market data and sector insights."
+  },
+  "83cc10e1e049": {
+   "relevant": false,
+   "headline": "Etihad Rail wraps train to resemble Dune sandworm",
+   "summary": "Etihad Rail decorated a passenger train to look like a giant sandworm running through the Liwa Desert. This campaign coincides with the upcoming release of Dune: Part Three.",
+   "why": "This is an entertainment and movie promotion piece unrelated to real estate.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Entertainment campaign with no direct property impact."
+  },
+  "48ae0ab13629": {
+   "relevant": true,
+   "headline": "RTA reviews resident proposals for Dubai Metro Blue Line",
+   "summary": "The RTA is evaluating public feedback regarding traffic management and road access during construction of the Dubai Metro Blue Line. Residents in Dubai Silicon Oasis submitted suggestions to minimize disruption.",
+   "why": "It affects local community access and infrastructure development near residential zones.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Involves public transport infrastructure impacting residential areas."
+  },
+  "843bf4610359": {
+   "relevant": false,
+   "headline": "How RERA changes the rules for buying homes in India",
+   "summary": "An overview of how regulatory frameworks govern property purchases in India.",
+   "why": "The article focuses exclusively on the Indian real estate market rather than the UAE.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Focuses on external real estate markets."
+  },
+  "8cacabbaa1a5": {
+   "relevant": false,
+   "headline": "Changes ahead for renting a room in Dubai by 2027",
+   "summary": "Upcoming updates will alter shared housing regulations in Dubai by 2027.",
+   "why": "The teaser is empty and the title lacks sufficient detail for actionable real estate intelligence.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lacks specific details without teaser information."
+  },
+  "44a0479346bd": {
+   "relevant": true,
+   "headline": "Emirates Islamic and Dubai Land Department automate finances",
+   "summary": "Emirates Islamic has teamed up with the Dubai Land Department to streamline and automate financial transactions. This integration aims to improve efficiency in property payment processes.",
+   "why": "It improves the speed and efficiency of real estate financial transactions.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances transaction efficiency for property payments."
+  },
+  "d1770071f20b": {
+   "relevant": true,
+   "headline": "Urban Capital launches Aram Tower on Al Reem Island",
+   "summary": "Urban Capital Real Estate Development has introduced its maiden project, Aram Tower, located on Abu Dhabi's Al Reem Island. This launch brings new residential supply to the capital's market.",
+   "why": "It represents a new property launch expanding residential inventory in Abu Dhabi.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Introduces new property supply to the market."
+  },
+  "f01071480869": {
+   "relevant": true,
+   "headline": "Aldar unveils massive Dh30 billion Dubai residential project",
+   "summary": "Aldar Properties has introduced a major residential development in Dubai valued at Dh30 billion. The expansive community will feature a total of 12,000 new homes.",
+   "why": "This massive project significantly increases housing supply in the local market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Adds significant housing inventory to the Dubai market."
   }
  }
 }
