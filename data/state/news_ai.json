@@ -631,6 +631,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "General commentary piece lacking actionable market data."
+  },
+  "cb2beed06018": {
+   "relevant": true,
+   "headline": "Time Homes Real Estate Expands with JVC Office and UK Launch",
+   "summary": "Time Homes Real Estate has launched a new branch in Jumeirah Village Circle. The firm also plans a UK expansion to link British investors with local real estate.",
+   "why": "This expansion increases international buyer reach into Dubai property.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands international investor reach into local property."
+  },
+  "db2a1f487dde": {
+   "relevant": true,
+   "headline": "Aldar and Arada Team Up for Yas Island Hospital",
+   "summary": "Aldar Properties and Arada have joined forces to build a 100-bed hospital on Yas Island in Abu Dhabi. This healthcare project aims to enhance community infrastructure in the area.",
+   "why": "New healthcare infrastructure improves community appeal and liveability.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Enhances community infrastructure in Abu Dhabi."
+  },
+  "ed7a2251fbaa": {
+   "relevant": false,
+   "headline": "BRABUS Partners with M3M India for Luxury Real Estate",
+   "summary": "German luxury brand BRABUS is collaborating with M3M India to bring its signature design style to Indian real estate developments.",
+   "why": "The news focuses entirely on the Indian property market rather than the UAE.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Focuses on Indian real estate developments."
+  },
+  "fd82421147f5": {
+   "relevant": true,
+   "headline": "Wealth Migration and Expats Drive UAE Property Demand",
+   "summary": "Strong demand for real estate in the UAE is being fueled by resident expatriates and incoming wealth migration. This trend persists despite ongoing regional geopolitical tensions.",
+   "why": "High buyer demand from expats and wealth migration supports market sentiment.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Highlights strong buyer demand drivers amidst regional tensions."
   }
  }
 }

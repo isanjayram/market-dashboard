@@ -19,8 +19,27 @@
    "headline": "Dubai Landlords Request Tenant Tax Details",
    "summary": "Property owners are asking tenants for tax information. This requirement may cause delays in Ejari registration.",
    "why": "It impacts tenancy registration procedures and administrative requirements.",
-   "age_hours": 6.8,
+   "age_hours": 8.4,
    "topic": "ejari"
+  },
+  {
+   "id": "cb2beed06018",
+   "title": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVVWZEIxeGVBUDdQRlp6U2hIT1lFQy03b0RQbHJCdzJsTWZQUW5MeGVVdlNrTkZub21qeWVDWWo5RnJ5Tm9pdGVxckw0bTNtX0RWWnQ4b0tJd1RYQXJROGJuaWhwQktYVUNnaUpIMHoyN0pkTHJmNC15SUJyRElqQjc5LWtpREtLWDV5OXo4VjVPSHQ4WnpsX3VhaV9wNEx3OURCbFZTMWU1cFYzZUpwelpIYTNBZ1k0dGJtb0luMkc2WDZKMjM1RU5CM0pYbDZVMGpTbHhEemVtcm95d2QtR0tyUGI?oc=5",
+   "source": "ACCESS Newswire",
+   "kind": "search",
+   "published": "2026-12-17T12:20+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands international investor reach into local property.",
+   "watch": true,
+   "headline": "Time Homes Real Estate Expands with JVC Office and UK Launch",
+   "summary": "Time Homes Real Estate has launched a new branch in Jumeirah Village Circle. The firm also plans a UK expansion to link British investors with local real estate.",
+   "why": "This expansion increases international buyer reach into Dubai property.",
+   "age_hours": 0.6,
+   "topic": "Developer news"
   },
   {
    "id": "686c0d1bb9ad",
@@ -41,9 +60,9 @@
    "headline": "India Projected to Lead Dubai Property Demand by 2027",
    "summary": "Indian buyers are expected to dominate foreign demand in 2027. Meanwhile, Pakistani investment is forecasted to enter the top four.",
    "why": "It highlights shifts in international buyer demographics and foreign capital.",
-   "age_hours": 2.2,
+   "age_hours": 3.8,
    "topic": "Macro & geopolitics",
-   "more": 2
+   "more": 6
   },
   {
    "id": "7310c966a515",
@@ -61,7 +80,7 @@
    "headline": "St. Regis Residences handover begins in Downtown Dubai",
    "summary": "Refine has started handing over units at its new Downtown Dubai development. Buyers can now move into or manage their completed properties.",
    "why": "It confirms project completion and handover progress in a prime Dubai district.",
-   "age_hours": 19.9,
+   "age_hours": 21.6,
    "topic": "Developer news"
   },
   {
@@ -80,7 +99,7 @@
    "headline": "Sharjah Property Prices Expected to Rise 15% by 2027",
    "summary": "Residential values in Sharjah are projected to grow significantly by 2027. This growth reflects rising regional demand.",
    "why": "It provides valuable pricing forecasts for the broader UAE property market.",
-   "age_hours": 22.0,
+   "age_hours": 23.6,
    "topic": "sharjah"
   },
   {
@@ -99,7 +118,7 @@
    "headline": "Dubai Property Discounts Stabilize as Buyers Return",
    "summary": "Market discounts have narrowed to between 4.5 and 9 percent. Increased buyer activity is driving this stabilization.",
    "why": "It indicates improving market confidence and narrowing negotiation margins.",
-   "age_hours": 0.9,
+   "age_hours": 2.6,
    "topic": "Macro & geopolitics"
   },
   {
@@ -121,7 +140,7 @@
    "headline": "Rentify Partners with DLD to Expand Rental Financing",
    "summary": "Rentify is collaborating with the Dubai Land Department. The partnership aims to broaden access to rental financing solutions.",
    "why": "It introduces new financial options for tenants and landlords in Dubai.",
-   "age_hours": 2.2,
+   "age_hours": 3.8,
    "topic": "dld"
   },
   {
@@ -140,7 +159,7 @@
    "headline": "CBRE publishes UAE Branded Residence Report for 2026",
    "summary": "CBRE Middle East has issued its comprehensive market study on branded residences across the UAE. The report provides insights into this growing luxury property sector.",
    "why": "It offers valuable data on luxury property trends for investors and agents.",
-   "age_hours": 18.2,
+   "age_hours": 19.8,
    "topic": "Supply & market reports",
    "more": 1
   },
@@ -160,59 +179,37 @@
    "headline": "Dubai Property Prices Hold Steady for Four Months",
    "summary": "Property values in Dubai have maintained stability for four consecutive months. This trend shows consistent pricing patterns across local districts.",
    "why": "Price stabilization indicates shifting market dynamics relevant to buyers and sellers.",
-   "age_hours": 17.0,
+   "age_hours": 18.7,
    "topic": "Supply & market reports"
   },
   {
-   "id": "f01071480869",
-   "title": "Aldar Properties launches Dh30 billion Dubai project with 12,000 homes",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzFtX3hDY1N5akRpR1RjRVZqUllhQ1poUnhCTUluQmV2WEdhZUZwbTJIVlZXTXlyZE5qWGVIV0k2TG5udnhtb3hQT0h4bVU2YkhES2Z4MFpvM3EteVRlTmJjNTdfOWh6SzhKRjYxdjgwYWdFRXdJTWx4aWNGQ2ZvX0pUVTZydkFGSEVHY1lrSkR2SnR1cllmb0N5cmRmTk1ZdXd4cF9JR3ZMUjRRMzZtbWJLRGJQdw?oc=5",
-   "source": "https://internationalfinance.com/",
+   "id": "d1770071f20b",
+   "title": "Urban Capital Real Estate Development Launches Its Debut Project, Aram Tower, on Abu Dhabi\u2019s Al Reem Island",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrVEJSQjFqSGFmZUdxSFBHa2wza3k3UHRnUS14Zlo4M3lib1ZSOWNrZUlYZ1U4dzlBazNXQ3ZKdXRNX3ZiZHNtRjFTT1llR28?oc=5",
+   "source": "almotawwer.com",
    "kind": "search",
-   "published": "2026-12-16T14:39+04:00",
+   "published": "2026-12-16T17:28+04:00",
    "tags": [],
    "teaser": "",
    "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Adds significant housing inventory to the Dubai market.",
+   "impact_reason": "Introduces new property supply to the market.",
    "watch": false,
-   "also": [
-    "https://internationalfinance.com/",
-    "Fast Company Middle East"
-   ],
-   "headline": "Aldar unveils massive Dh30 billion Dubai residential project",
-   "summary": "Aldar Properties has introduced a major residential development in Dubai valued at Dh30 billion. The expansive community will feature a total of 12,000 new homes.",
-   "why": "This massive project significantly increases housing supply in the local market.",
-   "age_hours": 20.6,
-   "topic": "aldar"
-  },
-  {
-   "id": "b314face37ea",
-   "title": "Kasumigaseki Properties Development Marks UAE Debut With Prime First-Row Residential Project Overlooking Ras Al Khor Wildlife Sanctuary At Meydan Horizon",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOLUZSUTQ4bTdRVk5EWjRfcWNnQ2tJa19neF9YWjR6WGw4Q2VERGFoWFk5SHF5ZHQ4d19ZSmZSQmViM3ZDcklLZ3FCUzh6QWI5U0hkbTY1Y0c3OFdjSWpIcmNvNE0tdEZIT3UwZ0NwY01hVE1RVFhXaTM5N0tVSDRqNjB3MFVIbkIzR3lzZTFEZzB5dUFDRHFfZkNZX1hYZ3lObldqbzBIWmltdEk0Z0JCOC1oR1pOcHFPQm81VEpfb29nU09RQ2NyNFowR3prQ3FDZUR0c1pmQURFQU1oOUhJaWJzMnBWdE1Bc2hJaW1ick5Ya3cyLWZ0SkdJdEZnV24teTQxcnp1d2U4QTNycldwMA?oc=5",
-   "source": "Mena FN",
-   "kind": "search",
-   "published": "2026-12-16T13:45+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "New market entrant increases competition and supply.",
-   "watch": false,
-   "headline": "Kasumigaseki Properties enters UAE market at Meydan Horizon",
-   "summary": "Kasumigaseki Properties Development makes its debut in the UAE with a prime residential project. The new development overlooks the Ras Al Khor Wildlife Sanctuary at Meydan Horizon.",
-   "why": "A new international developer entering the Dubai market.",
-   "age_hours": 21.5,
-   "topic": "Developer news"
+   "headline": "Urban Capital launches Aram Tower on Al Reem Island",
+   "summary": "Urban Capital Real Estate Development has introduced its maiden project, Aram Tower, located on Abu Dhabi's Al Reem Island. This launch brings new residential supply to the capital's market.",
+   "why": "It represents a new property launch expanding residential inventory in Abu Dhabi.",
+   "age_hours": 19.4,
+   "topic": "abu dhabi",
+   "more": 1
   }
  ],
  "window_hours": 24,
- "count_relevant": 21,
- "count_fetched": 393,
+ "count_relevant": 28,
+ "count_fetched": 429,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-17T11:16+04:00",
- "saved_at": "2026-12-17T11:17+04:00"
+ "as_of": "2026-12-17T12:54+04:00",
+ "saved_at": "2026-12-17T12:54+04:00"
 }
