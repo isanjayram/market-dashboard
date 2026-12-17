@@ -4402,5 +4402,54 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"cc30ca426182": {
+"id": "cc30ca426182",
+"title": "Dubai Metro Blue Line projected for massive ridership by 2040",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEJPMV81dE1tYnk0S0phX1VHUlA4RENTbEVLanZzNi12bTR2eE9FTUNCaWJ4cEI4TnVZaGh3clZfaEhZM21lbGdJSUVJbGRPZzVISTBGcGo3c1Vkbmd2a0dxT29WaFo3b2dlcjdhMHVVeFBzREtQcEdjVlpQZlBIZk0tVWw0T011czBqSzdCelBWdXFpLTlMaDFtQkp6Nkt3RmdSbm9Xd9IBrwFBVV95cUxPXzVJN3JIRWk0OF9pYlF3ejBCY3E2cWw1d2RoQXUyN2tWU21GdmVoTXNyR3psVnhpdHZSTHdtRUp5OGQ0SXJ1MXVEOTkxY0tPSG5zdzNfMWd2S3lVWW9aQmhSdVhkeE9LRG9CSnhLY3lEdFFlQzJ6LXhLOGtUVXNxTElmMGl4ZHR1cWQwUVJ4d3dtM1VMTnRTSm1YM2tadXl2TS1PMGMtV2tlU3hnbENj?oc=5",
+"source": "Khaleej Times",
+"category": "Infrastructure",
+"published": "2026-12-16T16:50+04:00",
+"first_seen": "2026-12-17",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Blue Line",
+"status": "under construction; opens 9 Sep 2029 (14 stations)",
+"source": "Khaleej Times",
+"url": "https://www.khaleejtimes.com/uae/transport/dubai-metro-blue-line-to-be-completed-september-9-2029-rta-announces"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"db2a1f487dde": {
+"id": "db2a1f487dde",
+"title": "Aldar and Arada Team Up for Yas Island Hospital",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUW5SQmFMS3pWNW1KVnJoTFA0Q1ZzR1BZd3c5bU44UWRHTlRudTZfVUNYS180aERzeEd1cFFwSjZUU0FFV29NMjY0QTc5Q1BnczVWbjNVbk9KSHd0WmJELWlCdkpkVDFXUkhUdGxQSHRaWmJXOFZCMEFxZ2dlYmEtN3pKbDFOY3UwNkk1c3c0ekNWVk5sV3BkaHpPSjFacFJzOENYUlNoRk1KenFEWkRhTTVCUHg0MGpvYUY1aTdB?oc=5",
+"source": "Forbes Middle East",
+"category": "Infrastructure",
+"published": "2026-12-17T12:19+04:00",
+"first_seen": "2026-12-17",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

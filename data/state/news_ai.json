@@ -667,6 +667,69 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Highlights strong buyer demand drivers amidst regional tensions."
+  },
+  "cc30ca426182": {
+   "relevant": true,
+   "headline": "Dubai Metro Blue Line projected for massive ridership by 2040",
+   "summary": "The RTA highlights that the upcoming Metro Blue Line will accommodate one million residents by 2040. This expansion aims to significantly improve transit connectivity across the emirate.",
+   "why": "Mass transit expansions directly boost property demand and values along the new corridor.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Boosts accessibility and long-term property values along the corridor."
+  },
+  "fad548df91db": {
+   "relevant": true,
+   "headline": "UAE introduces AI platform for green building certification",
+   "summary": "The Ministry of Energy and Infrastructure launched an AI-driven platform for the National Green Certificates Programme. It also issued its first four Platinum ratings to property and hospitality assets.",
+   "why": "New sustainability standards influence development costs and building valuation metrics.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Encourages sustainable construction without altering immediate buyer costs."
+  },
+  "9516149c1c0f": {
+   "relevant": false,
+   "headline": "HBMSU and DLD partner for government higher education",
+   "summary": "Hamdan Bin Mohammed Smart University and the Dubai Land Department signed an agreement to support government staff education.",
+   "why": "This is an educational partnership that does not impact property markets, mortgages, or regulations.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Administrative partnership with no direct real estate impact."
+  },
+  "5f974b9da97e": {
+   "relevant": true,
+   "headline": "Dubai property discounts stabilize as buyer demand returns",
+   "summary": "Market discounts for Dubai real estate have settled between 4.5 and 9 percent. This shift coincides with a resurgence of active buyers in the market.",
+   "why": "Pricing adjustments and buyer activity directly reflect current market health and liquidity.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Indicates stabilizing pricing trends and shifting buyer dynamics."
+  },
+  "80131717cd73": {
+   "relevant": false,
+   "headline": "AI transformation in Dubai real estate investment and management",
+   "summary": "An opinion piece discussing how predictive technology and artificial intelligence are changing property investment and management in Dubai.",
+   "why": "This is a general thought leadership piece containing no specific news or data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General industry commentary without breaking news."
+  },
+  "96ce5f94a944": {
+   "relevant": false,
+   "headline": "Dubai authorities partner to expand Emirati business participation",
+   "summary": "The Dubai Land Department, Dubai Holding Community Management, and Dubai SME collaborated to boost local business involvement.",
+   "why": "This initiative targets local enterprise growth rather than real estate transactions or regulations.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Broader SME initiative without direct property market consequences."
+  },
+  "1f6f3cf9405b": {
+   "relevant": false,
+   "headline": "Global mortgage bonds analysis and outlook",
+   "summary": "An analysis reviewing the strong performance of mortgage bonds in 2026 and questioning future market continuation.",
+   "why": "The article discusses global financial bonds rather than local UAE mortgage products or rates.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "International financial market report irrelevant to local Dubai property."
   }
  }
 }
