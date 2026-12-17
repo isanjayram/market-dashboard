@@ -1,105 +1,4 @@
 {
- "2026-12-15": {
-  "d42ff96a9d07": {
-   "relevant": true,
-   "headline": "Aldar Announces Massive Dh30 Billion Dubai Master Community",
-   "summary": "Aldar Properties has introduced a massive new residential development in Dubai valued at Dh30 billion. The expansive project will add approximately 12,000 new homes to the local market.",
-   "why": "It introduces a major residential supply pipeline affecting market dynamics.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Adds significant housing supply to the Dubai market."
-  },
-  "9933bd5d204e": {
-   "relevant": false,
-   "headline": "Aldar launches $8.17bn Dubai development",
-   "summary": "Aldar has launched a multi-billion dollar project in Dubai featuring 12,000 residential units.",
-   "why": "This is a duplicate story covering the same developer launch.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Duplicate coverage of the Aldar masterplan launch."
-  },
-  "2054f8df9b4a": {
-   "relevant": false,
-   "headline": "Aldar Properties Launches Grounds Masterplan",
-   "summary": "Aldar has unveiled Grounds, which stands as its largest masterplan in Dubai to date.",
-   "why": "This story duplicates the previously covered Aldar project launch.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Duplicate news regarding the new Aldar project."
-  },
-  "5c569ebeb10c": {
-   "relevant": false,
-   "headline": "UAE Stock Markets Gain on Real Estate Support",
-   "summary": "Local equities saw positive trading sessions driven by strong performance in the property sector.",
-   "why": "Stock market index movements do not directly impact real estate transactions or buyer costs.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General stock market commentary with no direct real estate impact."
-  },
-  "82469483b412": {
-   "relevant": false,
-   "headline": "Dubai Adopts Artificial Intelligence for Real Estate",
-   "summary": "Dubai is utilizing artificial intelligence technologies to transform its property sector operations.",
-   "why": "The report lacks specific policy or transactional details relevant to daily real estate operations.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Vague technological overview lacking actionable property insights."
-  },
-  "436e1a659160": {
-   "relevant": true,
-   "headline": "Refine begins handover for Dubai St. Regis Residences",
-   "summary": "Refine has officially started handing over units at its valued $254 million residential project. Buyers can now take possession of their luxury properties.",
-   "why": "It shows project completion milestones directly affecting housing delivery.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Delivers completed units to the local market."
-  },
-  "3f4e543f2a78": {
-   "relevant": true,
-   "headline": "Dubai luxury real estate proves resilient",
-   "summary": "Global economic shifts are influencing investor strategies toward prime locations and long-term value. Despite selective buying, the ultra-luxury segment remains strong.",
-   "why": "It reflects ongoing investor sentiment and market resilience.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Provides general market sentiment without specific regulatory changes."
-  },
-  "e050451d17d4": {
-   "relevant": true,
-   "headline": "Top 20 buyer nationalities revealed for Dubai property",
-   "summary": "A new report highlights the primary international countries driving buyer interest in Dubai real estate ahead of 2027.",
-   "why": "It identifies key foreign investor demographics targeting the market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Offers demographic insights rather than direct financial shifts."
-  },
-  "40c7d1fc7ae2": {
-   "relevant": true,
-   "headline": "Artificial intelligence transforms Dubai property transactions",
-   "summary": "Brokers are increasingly adopting data-driven tools and artificial intelligence to facilitate modern real estate deals in Dubai.",
-   "why": "It highlights evolving sales methods and tech adoption among agents.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Changes broker practices rather than direct buyer costs."
-  },
-  "d4aa7cb889d6": {
-   "relevant": true,
-   "headline": "Indian Buyers Dominate Online Dubai Real Estate Searches",
-   "summary": "Data from fäm Properties indicates that India generated the highest share of international online property searches at 18.62 percent. This highlights continued strong cross-border investor interest from the subcontinent.",
-   "why": "It highlights key source markets for international property demand in Dubai.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Reflects steady foreign buyer interest trends."
-  },
-  "bc2618b0e1a3": {
-   "relevant": false,
-   "headline": "Abundance Financial Brokers Redefines Home Financing Standards",
-   "summary": "A financial firm announces new home financing standards for mortgages in Dubai.",
-   "why": "This is a promotional advert for a specific broker.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Promotional content without broad market impact."
-  }
- },
  "2026-12-16": {
   "2950482c4f26": {
    "relevant": true,
@@ -604,6 +503,134 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Agent opinion piece containing no hard market news."
+  }
+ },
+ "2026-12-17": {
+  "822399ce0e45": {
+   "relevant": true,
+   "headline": "Dubai Landlords Request Tenant Tax Details",
+   "summary": "Property owners are asking tenants for tax information. This requirement may cause delays in Ejari registration.",
+   "why": "It impacts tenancy registration procedures and administrative requirements.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Causes lease registration delays and administrative hurdles."
+  },
+  "686c0d1bb9ad": {
+   "relevant": true,
+   "headline": "India Projected to Lead Dubai Property Demand by 2027",
+   "summary": "Indian buyers are expected to dominate foreign demand in 2027. Meanwhile, Pakistani investment is forecasted to enter the top four.",
+   "why": "It highlights shifts in international buyer demographics and foreign capital.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Shifts in buyer demographics affect foreign capital inflows."
+  },
+  "7581756246cc": {
+   "relevant": true,
+   "headline": "Sharjah Property Prices Expected to Rise 15% by 2027",
+   "summary": "Residential values in Sharjah are projected to grow significantly by 2027. This growth reflects rising regional demand.",
+   "why": "It provides valuable pricing forecasts for the broader UAE property market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Indicates regional price growth and shifting market valuations."
+  },
+  "3db73803d76e": {
+   "relevant": true,
+   "headline": "Dubai Property Discounts Stabilize as Buyers Return",
+   "summary": "Market discounts have narrowed to between 4.5 and 9 percent. Increased buyer activity is driving this stabilization.",
+   "why": "It indicates improving market confidence and narrowing negotiation margins.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Reflects improving buyer sentiment and pricing stability."
+  },
+  "cb0f0d97e540": {
+   "relevant": true,
+   "headline": "Rentify Partners with DLD to Expand Rental Financing",
+   "summary": "Rentify is collaborating with the Dubai Land Department. The partnership aims to broaden access to rental financing solutions.",
+   "why": "It introduces new financial options for tenants and landlords in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Improves access to rental financing and market liquidity."
+  },
+  "a002cd825282": {
+   "relevant": true,
+   "headline": "Solid Fundamentals Support Continued UAE Property Demand",
+   "summary": "Robust economic fundamentals are maintaining steady demand for UAE real estate. Buyers continue to show strong confidence.",
+   "why": "It underscores the overall health and resilience of the local property sector.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market sentiment with no direct transactional changes."
+  },
+  "245317f91678": {
+   "relevant": true,
+   "headline": "Emirates Islamic and DLD Partner on Financial Operations",
+   "summary": "Emirates Islamic has teamed up with the Dubai Land Department. The alliance focuses on improving financial processes within the sector.",
+   "why": "It streamlines banking procedures related to real estate transactions.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Enhances banking efficiency for real estate financial operations."
+  },
+  "7546d5920abd": {
+   "relevant": true,
+   "headline": "Equinox Hotels Announces First UAE Property in Abu Dhabi",
+   "summary": "Equinox Hotels is expanding into the UAE with a new location. The luxury hospitality property will be established in Abu Dhabi.",
+   "why": "It marks a new hospitality development in the wider UAE market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Hospitality launch with minimal direct impact on residential sales."
+  },
+  "596332807e67": {
+   "relevant": true,
+   "headline": "Dubai Property Tokens Face New Liquidity Tests",
+   "summary": "Real estate tokenisation in Dubai is being examined for its actual market liquidity. Industry observers are testing how well digital fractional shares trade.",
+   "why": "It highlights emerging digital investment trends affecting real estate liquidity.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Niche financial instrument with minimal immediate market disruption."
+  },
+  "749123e1a5d0": {
+   "relevant": false,
+   "headline": "Nairobi Ranks High in Global Luxury Property",
+   "summary": "Nairobi outpaces Dubai, London, and Singapore to claim second place in a luxury property ranking.",
+   "why": "It discusses global luxury rankings rather than Dubai property specifics.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Global ranking with no direct effect on Dubai."
+  },
+  "999e682750c2": {
+   "relevant": true,
+   "headline": "Dubai Property Prices Hold Steady for Four Months",
+   "summary": "Property values in Dubai have maintained stability for four consecutive months. This trend shows consistent pricing patterns across local districts.",
+   "why": "Price stabilization indicates shifting market dynamics relevant to buyers and sellers.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Indicates current market valuation trends for buyers."
+  },
+  "bee170e90cb0": {
+   "relevant": false,
+   "headline": "SOLD Agency Reviews Past Years in Real Estate",
+   "summary": "Marketing leader SOLD reflects on past performance and looks ahead to future industry developments.",
+   "why": "It is an agency retrospective opinion piece lacking hard news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Agent retrospective with no news value."
+  },
+  "6bc5c6a6a12c": {
+   "relevant": false,
+   "headline": "Exclusive Links Shares Dubai Property Outlook",
+   "summary": "Real estate firm reflects on previous years and outlines predictions for the property sector.",
+   "why": "It represents agency opinion rather than factual market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Agent opinion piece containing no new data."
+  },
+  "7bda82f4c649": {
+   "relevant": false,
+   "headline": "Evaluating Dubai's Top Five Developers",
+   "summary": "An evaluation of leading real estate developers operating within the emirate.",
+   "why": "It is a retrospective commentary piece without breaking news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General commentary piece lacking actionable market data."
   }
  }
 }

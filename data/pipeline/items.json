@@ -4336,5 +4336,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"7310c966a515": {
+"id": "7310c966a515",
+"title": "St. Regis Residences handover begins in Downtown Dubai",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczE2U0Fvelc5bl9vOC1EZHlLZi1wcHJ6QllWRGp4RndPcUs4TnZsVld6UmdsTkExQXpsSXFiT09XZkZ2TUJDQlZNc1k3dnV3TEwwbGJBbVlNY1NiTUd4VXNaUTBqYW9vS29vc1FsQ0ZrUFUzaDdVcVRXV1pvaEIyRkc5dERYZTNsNWxDOVRsU3pJOFFaZ2Fqdi1Sa3E0QWxCcGc?oc=5",
+"source": "Middle East Construction News",
+"category": "Developer news",
+"published": "2026-12-16T15:20+04:00",
+"first_seen": "2026-12-17",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "St. Regis Residences",
+"developer": null,
+"location": "Downtown Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"f01071480869": {
+"id": "f01071480869",
+"title": "Aldar unveils massive Dh30 billion Dubai residential project",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzFtX3hDY1N5akRpR1RjRVZqUllhQ1poUnhCTUluQmV2WEdhZUZwbTJIVlZXTXlyZE5qWGVIV0k2TG5udnhtb3hQT0h4bVU2YkhES2Z4MFpvM3EteVRlTmJjNTdfOWh6SzhKRjYxdjgwYWdFRXdJTWx4aWNGQ2ZvX0pUVTZydkFGSEVHY1lrSkR2SnR1cllmb0N5cmRmTk1ZdXd4cF9JR3ZMUjRRMzZtbWJLRGJQdw?oc=5",
+"source": "https://internationalfinance.com/",
+"category": "Developer news",
+"published": "2026-12-16T14:39+04:00",
+"first_seen": "2026-12-17",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": "Dubai",
+"type": "residential",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
