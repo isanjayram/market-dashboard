@@ -730,6 +730,24 @@
    "category": "Rates & mortgages",
    "impact": "Low",
    "impact_reason": "International financial market report irrelevant to local Dubai property."
+  },
+  "e33aa603a664": {
+   "relevant": true,
+   "headline": "Time Homes launches JVC office and targets UK investors",
+   "summary": "Time Homes Real Estate has established a new JVC branch. The firm also plans a UK expansion to attract British investors.",
+   "why": "Expands international investor reach into Dubai real estate.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Boosts international investment inflows."
+  },
+  "9b86bba2e3cb": {
+   "relevant": true,
+   "headline": "Digital property identities transforming Dubai sales",
+   "summary": "Arabian Gulf Properties highlights digital property IDs as a major sales shift. This technology modernizes the transaction process.",
+   "why": "Introduces new digital infrastructure for property sales.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Improves transaction efficiency and transparency."
   }
  }
 }
