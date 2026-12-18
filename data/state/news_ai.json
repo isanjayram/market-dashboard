@@ -442,6 +442,15 @@
    "category": "Macro & geopolitics",
    "impact": "Medium",
    "impact_reason": "Affects compliance and tax scrutiny for NRI property investors."
+  },
+  "c483ab67c455": {
+   "relevant": true,
+   "headline": "New Speed Limits Imposed on Dubai Commercial Motorcycles",
+   "summary": "Dubai RTA has introduced new maximum speed limits specifically for commercial motorcycles. Private motorbikes are exempt from these updated traffic regulations.",
+   "why": "This update impacts commercial delivery operations across the city's infrastructure.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Affects only commercial delivery speed limits."
   }
  }
 }
