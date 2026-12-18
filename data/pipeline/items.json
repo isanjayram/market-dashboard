@@ -4478,5 +4478,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"3bbecd9da806": {
+"id": "3bbecd9da806",
+"title": "Urban Capital debuts Aram Tower on Al Reem Island",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRjZ1dm1YWVZTMmxKREZBb3FaQ0pmdWV6VTdMYnZ5VE9iRndLQVZnUzVJUUFOZHh5cWlPXzBxTTBnMk9wYUlyLVozcHFDalZZUms1WVN2YWZtNG1XWG9iVkJMZFNLN0NEYnp1cEVJY09IZk4wN00tamlFS2FIck1kUlN2MWMxemFEYUg3VmNjM2RMbTNlRHRRUE5xM21zN1RHQlJ3Y3g5bEFFZ3lManNKdUZoZTh0Zk01YllJWnRiWGpqeUVVZjVfZWU2VQ?oc=5",
+"source": "followict",
+"category": "Developer news",
+"published": "2026-12-17T18:00+04:00",
+"first_seen": "2026-12-18",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Aram Tower",
+"developer": "Urban Capital",
+"location": "Al Reem Island",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
