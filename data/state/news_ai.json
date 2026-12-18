@@ -415,6 +415,33 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "No direct market impact or new rules."
+  },
+  "62aa0fde9897": {
+   "relevant": false,
+   "headline": "ZāZEN awards Dubai South construction contract",
+   "summary": "ZāZEN has awarded a new construction contract for its residential project in Dubai South.",
+   "why": "This is a developer award announcement lacking significant market-moving impact.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Standard contractor appointment with minimal broader market impact."
+  },
+  "3dec00fb50e6": {
+   "relevant": false,
+   "headline": "Aldar Estates to deploy 330 robots",
+   "summary": "Aldar Estates plans to introduce 330 robots across 35 properties in Abu Dhabi.",
+   "why": "This is an internal property management technology update rather than core real estate news.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Operational tech upgrade with no direct effect on buyers."
+  },
+  "0fce14c072c0": {
+   "relevant": true,
+   "headline": "India tax department tracks overseas property assets",
+   "summary": "India's Income Tax Department is tracking foreign assets including Dubai real estate ahead of the December deadline. This affects Indian expats and NRIs holding overseas property investments.",
+   "why": "It directly impacts NRI buyers and investors holding Dubai property who must comply with foreign asset reporting.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Affects compliance and tax scrutiny for NRI property investors."
   }
  }
 }
