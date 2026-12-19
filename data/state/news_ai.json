@@ -352,6 +352,15 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Local business initiative with no direct property impact."
+  },
+  "9baadec579c9": {
+   "relevant": true,
+   "headline": "Digital Property Identity Transforms Dubai Sales",
+   "summary": "Arabian Gulf Properties introduces digital property identities to reshape the local sales market. This innovation streamlines transactions and modernizes the buying experience.",
+   "why": "It introduces technological changes to property sales processes in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Modernizes transaction processes and market efficiency."
   }
  }
 }
