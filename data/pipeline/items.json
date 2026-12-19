@@ -4500,5 +4500,71 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"3d408b9de666": {
+"id": "3d408b9de666",
+"title": "RTA closes Sheikh Mohammed Bin Zayed Road exit temporarily",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1lBMzNGT3E1OFkyc3JJVkFDZHV2V1YzVlNubUc4RGRSZUV6cXN2YWh2Y19HZmNVb0lJVEdOSmFrOEQ2MWZuS29BUlY2T29ucHF3YV9CNzNYZHNtU1paLVBIbTdjbWlkUVREcXlRM1lhVkdSdXZqSTZzbVktMjlQcy1SUlRmQmFEZDd3cFlJTTFveUxlQm04cFBkNXNCYXpoLW9xSVZXM3JKVGxlZ0dWSnB4VVJfd3I0czlXYjRYYXBZcGFlY0hybTdsR19acm0xc2F30gHuAUFVX3lxTE9JUDNMc3RGOHlBRk9rWk9WMXAzNjZzdG9xd0lsV2U0WGsxb01Fam1BVDkxenl2cklTMmNIeXRTcDdwR0M5Wk1IX2JGbnViNnY1T2ZJN1NvX2l4N1dtWWh6dTV2amdPYjJ5UmFpUmNHTXoybnB5aldQWVdTd3hudkdlWS0wR0tvNnFQQVg4UjVBb3hxQlB0SEtiZkRUTnlaX3gyZE5paVZtQy14MGdSeDZUb3RzNzdNT0dsNllSMjFzVkRWVzNIM2U2c1BrZnNMX3l0RTBGbnUwZGt3M3g2a0JoVU53UU5CNzlQUU5jYmc?oc=5",
+"source": "Emirates 24|7",
+"category": "Infrastructure",
+"published": "2026-12-18T19:40+04:00",
+"first_seen": "2026-12-19",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"7bc26b60704e": {
+"id": "7bc26b60704e",
+"title": "IRTH and Rove launch new Managed Living property model",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmdaWFQyQnNJSWlNREZQckZQaVA3V1hMT3ZXMTI1d1phWG5RbEZjTjU5R1JOVkhYQzFoUUFLanJ4MllpV1FFRjFWRDE0WGJHOF9RQW5GajRtd0YyNEtpUjVGYWduRDFVUW0zRDVpLTJ1N0FNX3hzaUllNmUzSVhDcndzX0NOYzMycU1Qb3QzaFp0blZaVUp0cE9keEFHbEpFUlEzaVNodUpnaXN2NFBQczNpNHpQOGx1Y1QxNWRLc1E4SzdtZ25z?oc=5",
+"source": "Arabian Business",
+"category": "Developer news",
+"published": "2026-12-18T10:26+04:00",
+"first_seen": "2026-12-19",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"8407dd817162": {
+"id": "8407dd817162",
+"title": "Aldar introduces massive Dhs30b project called The Grounds",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkNKU3U4R21IdzZ0d1NsQTdYWUcxcU9UV2FUTmNkVnJRWVVhWGdPY3BrSFRQcHdVQXBQOHl5UFZWeVhZUzl5dUdBNERoaWxNTXR5OFpTZHRaSWw2THRiV0hjY1Y0WVdEU000ajVac3dkRHZRbUFuYUpsNVNKeU9PeUprd2tieGl4bnd2RDhKVnJPOFdKOFVwbnBEcw?oc=5",
+"source": "Magzter",
+"category": "Developer news",
+"published": "2026-12-19T04:40+04:00",
+"first_seen": "2026-12-19",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "The Grounds",
+"developer": "Aldar",
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
