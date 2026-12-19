@@ -16,27 +16,28 @@
    "headline": "RTA closes Sheikh Mohammed Bin Zayed Road exit temporarily",
    "summary": "Motorists must use alternative routes due to the temporary closure leading to Al Khail Road until Monday. This traffic alteration may affect daily commutes across the emirate.",
    "why": "Road network changes directly impact accessibility and local neighborhood convenience.",
-   "age_hours": 14.5,
+   "age_hours": 17.0,
    "topic": "Infrastructure"
   },
   {
-   "id": "7bc26b60704e",
-   "title": "IRTH and Rove aim to shake up Dubai property ownership with new \u2018Managed Living\u2019 model",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmdaWFQyQnNJSWlNREZQckZQaVA3V1hMT3ZXMTI1d1phWG5RbEZjTjU5R1JOVkhYQzFoUUFLanJ4MllpV1FFRjFWRDE0WGJHOF9RQW5GajRtd0YyNEtpUjVGYWduRDFVUW0zRDVpLTJ1N0FNX3hzaUllNmUzSVhDcndzX0NOYzMycU1Qb3QzaFp0blZaVUp0cE9keEFHbEpFUlEzaVNodUpnaXN2NFBQczNpNHpQOGx1Y1QxNWRLc1E4SzdtZ25z?oc=5",
-   "source": "Arabian Business",
+   "id": "3d8e4c492832",
+   "title": "Dubai Property Prices Are Holding, but Sales Have Not Recovered",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xSTVVOHd1bFZuLXpVdTZ0aUgtS05vNlphMk1IbnMyMG40Ulh5LW9iZHVGOVA3YkVLQUlFMm1pZTctTk5HaE9hM252M3lmOXY4TDFrclkyQ0JrNExDY2hnbGlXM1JucWx0YzgyR2t6MFpWMDNDUGxxeDJoaUE4dw?oc=5",
+   "source": "Dubai Chronicle",
    "kind": "search",
-   "published": "2026-12-18T10:26+04:00",
+   "published": "2026-12-19T11:08+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Developer news",
+   "category": "Supply & market reports",
    "impact": "Medium",
-   "impact_reason": "Offers buyers a new investment and living model.",
+   "impact_reason": "Reflects current market stability and buyer demand trends.",
    "watch": false,
-   "headline": "IRTH and Rove launch new Managed Living property model",
-   "summary": "IRTH and Rove introduce a fresh ownership concept aimed at transforming Dubai real estate.",
-   "why": "It introduces a new property ownership and management model to the market.",
-   "age_hours": 23.7,
-   "topic": "Developer news"
+   "headline": "Dubai Property Prices Remain Stable Despite Slower Sales Volumes",
+   "summary": "Property values in Dubai are holding steady while transaction volumes have not yet bounced back.",
+   "why": "It provides critical market health insights for buyers and sellers.",
+   "age_hours": 1.5,
+   "topic": "Supply & market reports",
+   "more": 1
   },
   {
    "id": "8407dd817162",
@@ -54,7 +55,7 @@
    "headline": "Aldar introduces massive Dhs30b project called The Grounds",
    "summary": "The major developer has launched a substantial multi-billion-dirham real estate project in Dubai. This massive undertaking adds significant inventory to the local property pipeline.",
    "why": "Major developer launches directly affect market supply and investment opportunities.",
-   "age_hours": 5.5,
+   "age_hours": 8.0,
    "topic": "aldar"
   },
   {
@@ -73,7 +74,7 @@
    "headline": "Dubai property prices decrease as new supply concerns grow",
    "summary": "Market data reveals a 6.8 percent year-on-year drop in property values alongside an ongoing housing construction boom. This combination raises questions about future supply absorption and pricing trends.",
    "why": "Property price movements and supply trends are core market indicators for agents.",
-   "age_hours": 16.7,
+   "age_hours": 19.2,
    "topic": "Supply & market reports"
   },
   {
@@ -92,9 +93,28 @@
    "headline": "India tax department tracks overseas property assets",
    "summary": "India's Income Tax Department is tracking foreign assets including Dubai real estate ahead of the December deadline. This affects Indian expats and NRIs holding overseas property investments.",
    "why": "It directly impacts NRI buyers and investors holding Dubai property who must comply with foreign asset reporting.",
-   "age_hours": 20.4,
+   "age_hours": 22.9,
    "topic": "Macro & geopolitics",
-   "more": 1
+   "more": 2
+  },
+  {
+   "id": "82489186d02f",
+   "title": "Dubai tenders Gold Line metro",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
+   "source": "MEED",
+   "kind": "search",
+   "published": "2026-12-18T12:59+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves long-term community connectivity and property values.",
+   "watch": false,
+   "headline": "Dubai Issues Tenders for the New Gold Line Metro",
+   "summary": "Authorities have launched the tender process for the upcoming Gold Line metro project in Dubai.",
+   "why": "New transit lines typically boost property values and demand in connected areas.",
+   "age_hours": 23.7,
+   "topic": "gold line"
   },
   {
    "id": "c483ab67c455",
@@ -112,7 +132,7 @@
    "headline": "New Speed Limits Imposed on Dubai Commercial Motorcycles",
    "summary": "Dubai RTA has introduced new maximum speed limits specifically for commercial motorcycles. Private motorbikes are exempt from these updated traffic regulations.",
    "why": "This update impacts commercial delivery operations across the city's infrastructure.",
-   "age_hours": 19.8,
+   "age_hours": 22.3,
    "topic": "Infrastructure"
   },
   {
@@ -131,7 +151,7 @@
    "headline": "Summit explores cross-border property investment prospects in Dubai",
    "summary": "The Dubai Meets Mangalore event brought together stakeholders to discuss international capital flows and investment opportunities. Such summits help drive foreign buyer interest into the local market.",
    "why": "International investment summits influence foreign buyer demand and capital inflows.",
-   "age_hours": 12.3,
+   "age_hours": 14.8,
    "topic": "Macro & geopolitics"
   },
   {
@@ -150,17 +170,17 @@
    "headline": "Tabreed and SAAS Properties partner for green Abu Dhabi infrastructure",
    "summary": "Tabreed and SAAS Properties have joined forces to boost sustainable infrastructure within Abu Dhabi's luxury real estate market. The agreement focuses on advancing eco-friendly cooling and utilities for high-end properties.",
    "why": "This partnership impacts the luxury real estate sector by integrating sustainable infrastructure into high-end developments.",
-   "age_hours": 19.9,
+   "age_hours": 22.3,
    "topic": "abu dhabi"
   }
  ],
  "window_hours": 24,
- "count_relevant": 11,
- "count_fetched": 413,
+ "count_relevant": 13,
+ "count_fetched": 403,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-19T10:10+04:00",
- "saved_at": "2026-12-19T10:10+04:00"
+ "as_of": "2026-12-19T12:39+04:00",
+ "saved_at": "2026-12-19T12:39+04:00"
 }

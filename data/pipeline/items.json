@@ -4566,5 +4566,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"82489186d02f": {
+"id": "82489186d02f",
+"title": "Dubai Issues Tenders for the New Gold Line Metro",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUDdreWlIMGNzY2ltNWdTOExCa1NRNU9mZEJfcG1iRUNpUWNSRVhvUm8xWmRiamgtLV8ycmF2MFRUWUxLTTdGVkJxSG5sVlFOYmRrMEVJOU5rR2RKRURF?oc=5",
+"source": "MEED",
+"category": "Infrastructure",
+"published": "2026-12-18T12:59+04:00",
+"first_seen": "2026-12-19",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

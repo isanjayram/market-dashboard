@@ -289,6 +289,69 @@
    "category": "Infrastructure",
    "impact": "Low",
    "impact_reason": "Specific luxury partnership with limited wider market impact."
+  },
+  "e645f07bb2c5": {
+   "relevant": false,
+   "headline": "Weekend digest covers UAE weather, rail, and celebrity updates",
+   "summary": "A weekly round-up highlights weather changes, Etihad Rail updates, and various lifestyle news across the UAE.",
+   "why": "This is a general lifestyle roundup with no direct real estate or market news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "General lifestyle news without property impact."
+  },
+  "3d8e4c492832": {
+   "relevant": true,
+   "headline": "Dubai Property Prices Remain Stable Despite Slower Sales Volumes",
+   "summary": "Property values in Dubai are holding steady while transaction volumes have not yet bounced back.",
+   "why": "It provides critical market health insights for buyers and sellers.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects current market stability and buyer demand trends."
+  },
+  "82489186d02f": {
+   "relevant": true,
+   "headline": "Dubai Issues Tenders for the New Gold Line Metro",
+   "summary": "Authorities have launched the tender process for the upcoming Gold Line metro project in Dubai.",
+   "why": "New transit lines typically boost property values and demand in connected areas.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves long-term community connectivity and property values."
+  },
+  "9516149c1c0f": {
+   "relevant": false,
+   "headline": "HBMSU and Dubai Land Department Partner for Higher Education",
+   "summary": "The Dubai Land Department and HBMSU join forces to help government employees pursue higher education.",
+   "why": "This is an internal educational partnership with no direct impact on property markets.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Administrative training partnership with no market impact."
+  },
+  "194f375b7928": {
+   "relevant": true,
+   "headline": "Indian Tax Department Tracks Offshore Assets and Dubai Properties",
+   "summary": "Tax authorities are monitoring overseas assets and Dubai real estate holdings ahead of a December deadline.",
+   "why": "This tracking could influence investment behavior among Indian nationals buying property abroad.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Involves overseas tax tracking rather than local market rules."
+  },
+  "efda1c61e20b": {
+   "relevant": true,
+   "headline": "Dubai Rental Enquiries Surge Ahead of January Moving Season",
+   "summary": "Rental demand in Dubai reaches record levels as tenants prepare for the upcoming moving period.",
+   "why": "High rental enquiry volumes signal strong leasing activity and potential price movements.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Indicates strong leasing demand ahead of the moving season."
+  },
+  "96ce5f94a944": {
+   "relevant": false,
+   "headline": "Dubai Land Department and Partners Boost Emirati Businesses",
+   "summary": "DLD, Dubai Holding, and Dubai SME collaborate to increase Emirati business participation in local communities.",
+   "why": "This is an SME development initiative rather than a direct real estate market update.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Local business initiative with no direct property impact."
   }
  }
 }
