@@ -224,5 +224,23 @@
 "Gulf News"
 ],
 "topic": "Supply & market reports"
+},
+{
+"id": "3da66182f3b0",
+"headline": "AI Revolutionizes Dubai Residential Property Operations",
+"summary": "Artificial intelligence tools are transforming Dubai real estate by managing multilingual tenant inquiries, viewings, and resident support 24/7. This tech integration is streamlining daily operations as the local population expands.",
+"why": "It shows how technology is improving efficiency in the local housing market.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/dubai/how-ai-is-transforming-dubais-residential-property-sector-1.500790381",
+"published": "2026-12-20T14:10+04:00",
+"category": "Developer news",
+"impact": "Low",
+"impact_reason": "Improves operational efficiency without altering market fundamentals.",
+"watch": false,
+"also": [
+"Gulf News",
+"Gulf News"
+],
+"topic": "Developer news"
 }
 ]

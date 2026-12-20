@@ -298,6 +298,15 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Highlights shifting buyer demand toward central Dubai communities."
+  },
+  "3da66182f3b0": {
+   "relevant": true,
+   "headline": "AI Revolutionizes Dubai Residential Property Operations",
+   "summary": "Artificial intelligence tools are transforming Dubai real estate by managing multilingual tenant inquiries, viewings, and resident support 24/7. This tech integration is streamlining daily operations as the local population expands.",
+   "why": "It shows how technology is improving efficiency in the local housing market.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Improves operational efficiency without altering market fundamentals."
   }
  }
 }

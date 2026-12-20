@@ -21,7 +21,7 @@
    "headline": "Dubai residential property market gains strong momentum",
    "summary": "Central homes near business hubs and transport links attract discerning buyers. Jumeirah Garden City is emerging as a notable hotspot.",
    "why": "It highlights shifting buyer preferences toward centrally located communities in Dubai.",
-   "age_hours": 0.3,
+   "age_hours": 0.6,
    "topic": "Supply & market reports"
   },
   {
@@ -43,7 +43,7 @@
    "headline": "Abu Dhabi branded residences surge 316 percent as Dubai cools",
    "summary": "Branded residence sales in Abu Dhabi jumped significantly while the Dubai market experienced a slowdown. This indicates a shift in luxury buyer focus between the emirates.",
    "why": "It shows capital shifting toward Abu Dhabi luxury real estate.",
-   "age_hours": 0.6,
+   "age_hours": 0.9,
    "topic": "abu dhabi"
   },
   {
@@ -62,7 +62,7 @@
    "headline": "Dubai property market hits 4.5 billion dollars in weekly deals",
    "summary": "Transactions reached 4.5 billion dollars last week in Dubai, which included 1.7 billion dollars in property gifts. The figures highlight ongoing high-value activity across the sector.",
    "why": "It demonstrates continued robust transaction volumes in Dubai.",
-   "age_hours": 1.5,
+   "age_hours": 1.7,
    "topic": "Supply & market reports"
   },
   {
@@ -81,7 +81,7 @@
    "headline": "Delhi Metro pursues UAE expansion through Dubai royal partnership",
    "summary": "The Delhi Metro is looking to expand into the UAE via an agreement with a Dubai royal family member. This transit development could improve regional connectivity.",
    "why": "Transport expansions directly affect urban connectivity and surrounding property values.",
-   "age_hours": 4.1,
+   "age_hours": 4.3,
    "topic": "metro"
   },
   {
@@ -100,7 +100,7 @@
    "headline": "Updated UAE Golden Visa Requirements Announced for 2026",
    "summary": "An overview outlines the updated qualifying criteria for obtaining the UAE Golden Visa by 2026. This residency pathway directly influences long-term investor retention in the local property sector.",
    "why": "Residency rules affect investor commitment and long-term buyer demographics in Dubai.",
-   "age_hours": 1.8,
+   "age_hours": 2.0,
    "topic": "golden visa"
   },
   {
@@ -122,7 +122,7 @@
    "headline": "Aldar Properties unveils massive AED 30 billion Dubai masterplan",
    "summary": "Aldar Properties has launched a major new masterplan in Dubai valued at AED 30 billion. This project adds significant supply and investment options to the market.",
    "why": "Large-scale masterplan launches reshape local housing supply and developer competition.",
-   "age_hours": 15.7,
+   "age_hours": 16.0,
    "topic": "aldar"
   },
   {
@@ -141,9 +141,34 @@
    "headline": "Indian Buyers Projected to Lead Dubai Real Estate Demand in 2027",
    "summary": "Forecasts indicate that international interest in Dubai real estate will be primarily propelled by Indian purchasers in 2027. This anticipated cross-border activity highlights continuing foreign capital inflows into the emirate.",
    "why": "Cross-border buyer trends shape overall market demand and sales volumes.",
-   "age_hours": 3.0,
+   "age_hours": 3.2,
    "topic": "Macro & geopolitics",
    "more": 1
+  },
+  {
+   "id": "3da66182f3b0",
+   "title": "How AI is transforming Dubai\u2019s residential property sector",
+   "link": "https://gulfnews.com/uae/dubai/how-ai-is-transforming-dubais-residential-property-sector-1.500790381",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-20T14:10+04:00",
+   "tags": [
+    "Dubai"
+   ],
+   "teaser": "Dubai: From answering tenant enquiries in multiple languages to arranging property viewings and addressing residents\u2019 concerns around the clock, artificial intelligence is reshaping the way property businesses operate in the UAE. As Dubai\u2019s residential population continues to grow and diversify, property owners and operators are increasingly exploring AI-powered solutions to improve customer servi",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Improves operational efficiency without altering market fundamentals.",
+   "watch": false,
+   "also": [
+    "Gulf News",
+    "Gulf News"
+   ],
+   "headline": "AI Revolutionizes Dubai Residential Property Operations",
+   "summary": "Artificial intelligence tools are transforming Dubai real estate by managing multilingual tenant inquiries, viewings, and resident support 24/7. This tech integration is streamlining daily operations as the local population expands.",
+   "why": "It shows how technology is improving efficiency in the local housing market.",
+   "age_hours": 0.3,
+   "topic": "Developer news"
   },
   {
    "id": "94680a1862dc",
@@ -164,7 +189,7 @@
    "headline": "Interest rates and property demand to shape UAE stocks",
    "summary": "Market analysts predict that property demand and borrowing costs will heavily influence UAE stock trends in 2027. Real estate remains a key pillar for broader economic performance.",
    "why": "It links macroeconomic drivers and property trends for future forecasting.",
-   "age_hours": 3.2,
+   "age_hours": 3.4,
    "topic": "Macro & geopolitics"
   },
   {
@@ -183,17 +208,17 @@
    "headline": "Dubai tenants face strict bans on subletting rooms or beds",
    "summary": "Renters in Dubai are prohibited from subletting individual rooms or bed spaces in their apartments. This regulation enforces stricter occupancy controls across residential areas.",
    "why": "Tenancy regulations impact rental market dynamics and property usage rules.",
-   "age_hours": 22.5,
+   "age_hours": 22.8,
    "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 11,
- "count_fetched": 350,
+ "count_relevant": 12,
+ "count_fetched": 351,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-20T14:13+04:00",
- "saved_at": "2026-12-20T14:13+04:00"
+ "as_of": "2026-12-20T14:27+04:00",
+ "saved_at": "2026-12-20T14:27+04:00"
 }
