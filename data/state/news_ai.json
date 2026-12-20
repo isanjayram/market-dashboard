@@ -262,6 +262,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Identifies key macroeconomic drivers for the market."
+  },
+  "6c8b271f0ebd": {
+   "relevant": true,
+   "headline": "Abu Dhabi branded residences surge 316 percent as Dubai cools",
+   "summary": "Branded residence sales in Abu Dhabi jumped significantly while the Dubai market experienced a slowdown. This indicates a shift in luxury buyer focus between the emirates.",
+   "why": "It shows capital shifting toward Abu Dhabi luxury real estate.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Shifts buyer demand across UAE luxury sectors."
+  },
+  "c1b85a44eef8": {
+   "relevant": true,
+   "headline": "Dubai property market hits 4.5 billion dollars in weekly deals",
+   "summary": "Transactions reached 4.5 billion dollars last week in Dubai, which included 1.7 billion dollars in property gifts. The figures highlight ongoing high-value activity across the sector.",
+   "why": "It demonstrates continued robust transaction volumes in Dubai.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong investor confidence and capital flow."
+  },
+  "94680a1862dc": {
+   "relevant": true,
+   "headline": "Interest rates and property demand to shape UAE stocks",
+   "summary": "Market analysts predict that property demand and borrowing costs will heavily influence UAE stock trends in 2027. Real estate remains a key pillar for broader economic performance.",
+   "why": "It links macroeconomic drivers and property trends for future forecasting.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Offers long-term macroeconomic outlook without immediate changes."
   }
  }
 }

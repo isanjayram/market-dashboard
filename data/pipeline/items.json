@@ -4632,5 +4632,27 @@
 "starting_price": "AED 30 billion",
 "payment_plan": null
 }
+},
+"6c8b271f0ebd": {
+"id": "6c8b271f0ebd",
+"title": "Abu Dhabi branded residences surge 316 percent as Dubai cools",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXc5M0J5cEVnblYtUC03OGhOYkJUWWcybTJ1dFlHbDdOYkc2UXhMMXM1ZzFPcTYzODhWd1BzZFlhc00tcFBmT2dBdlRGRDFaRUlmeGVIbG5aR3ZxdUoyVDlYR3hqZ0RGOHdBV2YzLXY5S0NrTVN4RG0wR3kwX3lqaHNIWE9wU2RhdFducFQzMUdDcUNWQlQ3WndWNkNGTEV3NUgxdmlDLXd0QTZnaThZODducW5qaFpKVjFVeWFzZw?oc=5",
+"source": "Arabian Business",
+"category": "Developer news",
+"published": "2026-12-20T13:36+04:00",
+"first_seen": "2026-12-20",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
