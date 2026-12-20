@@ -235,6 +235,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Historical overview with no current market impact."
+  },
+  "286f317bac1e": {
+   "relevant": true,
+   "headline": "Updated UAE Golden Visa Requirements Announced for 2026",
+   "summary": "An overview outlines the updated qualifying criteria for obtaining the UAE Golden Visa by 2026. This residency pathway directly influences long-term investor retention in the local property sector.",
+   "why": "Residency rules affect investor commitment and long-term buyer demographics in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Influences long-term investor retention and residency decisions."
+  },
+  "6d39c3132ae9": {
+   "relevant": true,
+   "headline": "Indian Buyers Projected to Lead Dubai Real Estate Demand in 2027",
+   "summary": "Forecasts indicate that international interest in Dubai real estate will be primarily propelled by Indian purchasers in 2027. This anticipated cross-border activity highlights continuing foreign capital inflows into the emirate.",
+   "why": "Cross-border buyer trends shape overall market demand and sales volumes.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Highlights expected cross-border capital inflows."
+  },
+  "d3b4503adc5c": {
+   "relevant": true,
+   "headline": "Property Demand and Interest Rates to Shape UAE Markets in 2027",
+   "summary": "Market projections for 2027 show that local stock performance will rely heavily on property demand and shifting interest rates. Both factors serve as primary drivers for broader financial and real estate trends.",
+   "why": "Interest rates and property demand dictate broader market performance and buyer sentiment.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Identifies key macroeconomic drivers for the market."
   }
  }
 }

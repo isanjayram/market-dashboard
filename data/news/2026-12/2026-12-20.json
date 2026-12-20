@@ -113,5 +113,51 @@
 "impact_reason": "Enforces existing rental rules without altering buyer costs.",
 "watch": false,
 "topic": "Regulation & fees"
+},
+{
+"id": "286f317bac1e",
+"headline": "Updated UAE Golden Visa Requirements Announced for 2026",
+"summary": "An overview outlines the updated qualifying criteria for obtaining the UAE Golden Visa by 2026. This residency pathway directly influences long-term investor retention in the local property sector.",
+"why": "Residency rules affect investor commitment and long-term buyer demographics in Dubai.",
+"source": "Legal Desire",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUURKM1ZJdUpGOW83ZDhiZGltSUNwQlJZVm5HUHFCQ0tiSlAtTko5Y1gtenR5LUVCVndDOTl2RmxnODVGMXBRd215MFo0aXhzZG5VS2JOOHVsR1RGR1VBQjFn?oc=5",
+"published": "2026-12-20T12:28+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Influences long-term investor retention and residency decisions.",
+"watch": false,
+"topic": "golden visa"
+},
+{
+"id": "6d39c3132ae9",
+"headline": "Indian Buyers Projected to Lead Dubai Real Estate Demand in 2027",
+"summary": "Forecasts indicate that international interest in Dubai real estate will be primarily propelled by Indian purchasers in 2027. This anticipated cross-border activity highlights continuing foreign capital inflows into the emirate.",
+"why": "Cross-border buyer trends shape overall market demand and sales volumes.",
+"source": "PropNewsTime",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1ItWkdzSDBUdUpsMENoMThBZ3VOT0lqWjJlUWd3cXE2VWpzUlFSMWI2M2JkQlQ0Z3lmZmxuVURFVmwxUDctUHlzUWtqVFNVV3ZUQVFsTWE2Q25sbzJhaUo5ZUpzRXRiZ0FUeWhVZGtkT3RpZVdENHZheVBHWV9RQjlqRUM4UEk2TnJzME9fbzd2VGdLa0VsMEdVLURWelZNSWdzRllwdkpaWi0zaVJaSXZlNE90MVlOUlJOTjZNU3RGeEk0Y2dtc1o3UQ?oc=5",
+"published": "2026-12-20T11:15+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "Highlights expected cross-border capital inflows.",
+"watch": true,
+"more": 1,
+"topic": "Macro & geopolitics"
+},
+{
+"id": "d3b4503adc5c",
+"headline": "Property Demand and Interest Rates to Shape UAE Markets in 2027",
+"summary": "Market projections for 2027 show that local stock performance will rely heavily on property demand and shifting interest rates. Both factors serve as primary drivers for broader financial and real estate trends.",
+"why": "Interest rates and property demand dictate broader market performance and buyer sentiment.",
+"source": "Khaleej Times",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODB3bUdsVFlRdXZmYm5lR2gxWDlLWUhTYkhPSGJ3cWdqTHZBRjdiYWhZSHRfX3paczhOX2M5Z2JfVEVwUjBCUnNaanVBeEJmSS1RbzhvWjZQY1EwbFJEV0VRM0plOXZ5OXBpUVZfWllKOGtnU3NrNklsUEEwVzV4dzFPVUZnUHdtZ3VsWEtDTmx1TGpWTldWVGxjT0NsMGFiRUpqZk5NT2piNEVKS1lz0gG3AUFVX3lxTE9Cc3J4NWgzVXZKM2JMTFpHVi05Y00xZHhETUt0eUJDWE00dEQzeGVtZTZPclFqZmJlVndDVmRNUGZDV1ZFUGhVdVRkUU5Sa0ZBYWFsSFlnNklPN2ZRWTNEN2lockFxdmNxQ0hXdzdDVkp0aW9icVZuZUhzTnpUZ2l4WEdveFhPOU5LdGpsMDdWem9EcUFycTFybHJkbGpSbTNtbU55WHhwYXBTV3hqdWItQnhzYmVRcw?oc=5",
+"published": "2026-12-20T11:03+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "Identifies key macroeconomic drivers for the market.",
+"watch": false,
+"also": [
+"Khaleej Times"
+],
+"topic": "Macro & geopolitics"
 }
 ]
