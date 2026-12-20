@@ -4588,5 +4588,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"caebcf31f557": {
+"id": "caebcf31f557",
+"title": "Delhi Metro pursues UAE expansion through Dubai royal partnership",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObU43WGI2eklUWkN2akZZQVhXOWtXTzU0cVlwMnNSYlc5djFETzJCSHNOenloN3Z0S0c2VUdna1pKX2w4YUd2TU5xZEgzYTFHWFUwZ1huVTN6YnQ0N2NNd3Uxa2txS1I5TjdrNmJFaUhuM2FVMU5BUVJWZHVRWk1pRXFMSWxLV2dUOElXRUI1SGg1NmNEQ1hTcjlPZFFhNDJ5SlRqZDZZczZXNVBUV3hKYUoyVQ?oc=5",
+"source": "Arabian Business",
+"category": "Infrastructure",
+"published": "2026-12-20T10:09+04:00",
+"first_seen": "2026-12-20",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"478da1de67ee": {
+"id": "478da1de67ee",
+"title": "Aldar Properties unveils massive AED 30 billion Dubai masterplan",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelJhV2xOdlNEY2hFd09IV0NURmJyTWJ6ZUtyMmhzUkd6NlFEUTFicXNQd0dUZ0lRckxNNkEzQllmT2RNV2U1X256VXVBWFZGMVVucTVabTB2Q2lxZlY5ZVlpNm1vMWZubWk3WnNrZDJyajFpYUpkRURCZ091Z0pLSnNkYVo2b0lUeFdNOTRZT3VxYThHbWFaRnJ4ZGhfWFIzQ1pPRjV4cS1TZm1VS0M5X21ubktOVlYxbk9LNQ?oc=5",
+"source": "PropNewsTime",
+"category": "Developer news",
+"published": "2026-12-19T22:30+04:00",
+"first_seen": "2026-12-20",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar Properties",
+"location": "Dubai",
+"type": "masterplan",
+"launch_date": null,
+"handover": null,
+"starting_price": "AED 30 billion",
+"payment_plan": null
+}
 }
 }
