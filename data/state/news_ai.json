@@ -1,168 +1,4 @@
 {
- "2026-12-19": {
-  "3d408b9de666": {
-   "relevant": true,
-   "headline": "RTA closes Sheikh Mohammed Bin Zayed Road exit temporarily",
-   "summary": "Motorists must use alternative routes due to the temporary closure leading to Al Khail Road until Monday. This traffic alteration may affect daily commutes across the emirate.",
-   "why": "Road network changes directly impact accessibility and local neighborhood convenience.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Alters local traffic and community accessibility."
-  },
-  "60b315d26795": {
-   "relevant": false,
-   "headline": "Studio versus one-bedroom investment debate in Dubai",
-   "summary": "Investors weigh the lower entry cost and higher yields of studios against the strong tenant demand for one-bedroom apartments. The comparison helps buyers align acquisitions with their financial goals.",
-   "why": "This is an agent opinion or lifestyle piece with no hard news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General advice piece offering no new market data."
-  },
-  "942fdbafa5ed": {
-   "relevant": false,
-   "headline": "UAE central bank addresses financial stability and digital currencies",
-   "summary": "Banking officials gathered in Morocco to discuss regulatory priorities and potential risks associated with digital currency and artificial intelligence. The discussions center on broader regional financial stability.",
-   "why": "The meeting focuses on general banking stability rather than direct property or mortgage rules.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Broad financial policy with no direct property link."
-  },
-  "5469ce040032": {
-   "relevant": false,
-   "headline": "RTA hosts distinctive number plate auction in Dubai",
-   "summary": "Motor vehicle enthusiasts can bid on sixty special license plates during the upcoming auction scheduled for December 26. These events are regularly organized by the road authority.",
-   "why": "Vehicle license plate auctions are unrelated to real estate or mortgages.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Car plate auction unrelated to property market."
-  },
-  "8407dd817162": {
-   "relevant": true,
-   "headline": "Aldar introduces massive Dhs30b project called The Grounds",
-   "summary": "The major developer has launched a substantial multi-billion-dirham real estate project in Dubai. This massive undertaking adds significant inventory to the local property pipeline.",
-   "why": "Major developer launches directly affect market supply and investment opportunities.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Major project launch expands regional property supply."
-  },
-  "54b019250f5d": {
-   "relevant": true,
-   "headline": "Summit explores cross-border property investment prospects in Dubai",
-   "summary": "The Dubai Meets Mangalore event brought together stakeholders to discuss international capital flows and investment opportunities. Such summits help drive foreign buyer interest into the local market.",
-   "why": "International investment summits influence foreign buyer demand and capital inflows.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Networking summit with no immediate policy changes."
-  },
-  "0f9ab05873f2": {
-   "relevant": true,
-   "headline": "Dubai property prices decrease as new supply concerns grow",
-   "summary": "Market data reveals a 6.8 percent year-on-year drop in property values alongside an ongoing housing construction boom. This combination raises questions about future supply absorption and pricing trends.",
-   "why": "Property price movements and supply trends are core market indicators for agents.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Price shifts and supply warnings affect buyer sentiment."
-  },
-  "caa8e5e8e880": {
-   "relevant": true,
-   "headline": "UAE property stocks resilient against future borrowing costs",
-   "summary": "Analysts examine how strong buyer demand could surpass the impact of high interest rates on UAE real estate equities by 2027. Sector performance remains closely tied to broader economic momentum.",
-   "why": "Market forecasts regarding buyer demand and borrowing costs affect investor sentiment.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Long-term market outlook without immediate policy shifts."
-  },
-  "d65faaa775ca": {
-   "relevant": true,
-   "headline": "Tabreed and SAAS Properties partner for green Abu Dhabi infrastructure",
-   "summary": "Tabreed and SAAS Properties have joined forces to boost sustainable infrastructure within Abu Dhabi's luxury real estate market. The agreement focuses on advancing eco-friendly cooling and utilities for high-end properties.",
-   "why": "This partnership impacts the luxury real estate sector by integrating sustainable infrastructure into high-end developments.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Specific luxury partnership with limited wider market impact."
-  },
-  "e645f07bb2c5": {
-   "relevant": false,
-   "headline": "Weekend digest covers UAE weather, rail, and celebrity updates",
-   "summary": "A weekly round-up highlights weather changes, Etihad Rail updates, and various lifestyle news across the UAE.",
-   "why": "This is a general lifestyle roundup with no direct real estate or market news.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "General lifestyle news without property impact."
-  },
-  "3d8e4c492832": {
-   "relevant": true,
-   "headline": "Dubai Property Prices Remain Stable Despite Slower Sales Volumes",
-   "summary": "Property values in Dubai are holding steady while transaction volumes have not yet bounced back.",
-   "why": "It provides critical market health insights for buyers and sellers.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Reflects current market stability and buyer demand trends."
-  },
-  "82489186d02f": {
-   "relevant": true,
-   "headline": "Dubai Issues Tenders for the New Gold Line Metro",
-   "summary": "Authorities have launched the tender process for the upcoming Gold Line metro project in Dubai.",
-   "why": "New transit lines typically boost property values and demand in connected areas.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves long-term community connectivity and property values."
-  },
-  "9516149c1c0f": {
-   "relevant": false,
-   "headline": "HBMSU and Dubai Land Department Partner for Higher Education",
-   "summary": "The Dubai Land Department and HBMSU join forces to help government employees pursue higher education.",
-   "why": "This is an internal educational partnership with no direct impact on property markets.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Administrative training partnership with no market impact."
-  },
-  "194f375b7928": {
-   "relevant": true,
-   "headline": "Indian Tax Department Tracks Offshore Assets and Dubai Properties",
-   "summary": "Tax authorities are monitoring overseas assets and Dubai real estate holdings ahead of a December deadline.",
-   "why": "This tracking could influence investment behavior among Indian nationals buying property abroad.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Involves overseas tax tracking rather than local market rules."
-  },
-  "efda1c61e20b": {
-   "relevant": true,
-   "headline": "Dubai Rental Enquiries Surge Ahead of January Moving Season",
-   "summary": "Rental demand in Dubai reaches record levels as tenants prepare for the upcoming moving period.",
-   "why": "High rental enquiry volumes signal strong leasing activity and potential price movements.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Indicates strong leasing demand ahead of the moving season."
-  },
-  "96ce5f94a944": {
-   "relevant": false,
-   "headline": "Dubai Land Department and Partners Boost Emirati Businesses",
-   "summary": "DLD, Dubai Holding, and Dubai SME collaborate to increase Emirati business participation in local communities.",
-   "why": "This is an SME development initiative rather than a direct real estate market update.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Local business initiative with no direct property impact."
-  },
-  "9baadec579c9": {
-   "relevant": true,
-   "headline": "Digital Property Identity Transforms Dubai Sales",
-   "summary": "Arabian Gulf Properties introduces digital property identities to reshape the local sales market. This innovation streamlines transactions and modernizes the buying experience.",
-   "why": "It introduces technological changes to property sales processes in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Modernizes transaction processes and market efficiency."
-  },
-  "f492df216abb": {
-   "relevant": true,
-   "headline": "Tabreed and SAAS Properties Partner on Abu Dhabi Infrastructure",
-   "summary": "Tabreed and SAAS Properties have joined forces to boost sustainable infrastructure within Abu Dhabi's luxury property market. The collaboration aims to advance eco-friendly cooling and building standards for upscale developments.",
-   "why": "This partnership impacts high-end real estate development and sustainability standards in the capital.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Drives sustainable luxury development standards."
-  }
- },
  "2026-12-20": {
   "caebcf31f557": {
    "relevant": true,
@@ -307,6 +143,98 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Improves operational efficiency without altering market fundamentals."
+  }
+ },
+ "2026-12-21": {
+  "4aee9e4e1274": {
+   "relevant": true,
+   "headline": "Essential documents needed for Abu Dhabi graduate Golden Visas",
+   "summary": "Foreign graduates must prepare two key documents to apply for the ten-year residency. This process facilitates long-term settlement for skilled professionals in the capital.",
+   "why": "It outlines the specific paperwork required for foreign graduates to secure long-term UAE residency.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Affects residency eligibility for professional buyers."
+  },
+  "f88bea65efa7": {
+   "relevant": true,
+   "headline": "Dubai rental rates decline for incoming tenants",
+   "summary": "New tenants are seeing falling rental prices across Dubai. Residents are now weighing up whether to renegotiate leases, move, or purchase property by 2027.",
+   "why": "It highlights shifting rental trends that influence tenant decisions to buy or lease.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Shifts tenant decisions between renting and buying."
+  },
+  "5cb8bdad7346": {
+   "relevant": true,
+   "headline": "Oil prices surge past ninety dollars amid regional tensions",
+   "summary": "Brent crude climbed to $90.53 a barrel due to Middle East conflicts. Meanwhile, the UAE's Murban grade also experienced significant price gains.",
+   "why": "It reports macroeconomic oil price movements driven by regional geopolitical events.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Indirect macro influence on broader economic sentiment."
+  },
+  "5530b95e8548": {
+   "relevant": true,
+   "headline": "Dubai landlord uncovers unauthorized forged tenancy agreement",
+   "summary": "A property owner in Dubai recently discovered a fake lease agreement created entirely without their knowledge. This incident exposes vulnerabilities in tenancy management.",
+   "why": "It highlights legal and security risks related to local property leasing.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Individual fraud case with limited broad market impact."
+  },
+  "18cf5a946ea1": {
+   "relevant": false,
+   "headline": "Artificial intelligence transforms Dubai residential real estate sector",
+   "summary": "Artificial intelligence is reshaping residential real estate operations in Dubai. Tech integration is changing how properties are marketed and managed.",
+   "why": "It discusses general technology adoption rather than actionable market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General industry trend with no immediate transactional impact."
+  },
+  "f75686d4f6d3": {
+   "relevant": true,
+   "headline": "Dubai residential property sector builds strong market momentum",
+   "summary": "Dubai's residential real estate market is continuing to gather pace. Demand remains robust across various segments of the emirate.",
+   "why": "It provides a general update on the positive trajectory of local real estate.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing buyer demand and market sentiment."
+  },
+  "cf94060654a6": {
+   "relevant": true,
+   "headline": "Dubai positioned to retain top global investment hub status",
+   "summary": "Dubai is projected to maintain its position as a leading international property investment destination through 2027. Strong investor confidence supports this outlook.",
+   "why": "It forecasts sustained global capital inflows into the local property market.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Boosts long-term investor confidence and capital inflows."
+  },
+  "65c177fb0e12": {
+   "relevant": false,
+   "headline": "Stunning rental villas currently available across the UAE",
+   "summary": "A showcase highlights the most visually impressive villas available for lease in the UAE. These properties feature high-end amenities and locations.",
+   "why": "It is a lifestyle and luxury rental showcase rather than hard market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle feature with no direct impact on buyers."
+  },
+  "f62bef176056": {
+   "relevant": false,
+   "headline": "Dubai and Mangalore Summit Highlights Property Opportunities",
+   "summary": "An event showcased international property investment opportunities between Dubai and Mangalore.",
+   "why": "This is promotional event news with no direct market impact.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional event lacks direct market impact."
+  },
+  "960e4e68bbae": {
+   "relevant": true,
+   "headline": "Interest Rates and Property Demand to Shape UAE Stocks",
+   "summary": "Analyses indicate that housing demand and borrowing costs will steer UAE market trends by 2027.",
+   "why": "It connects macroeconomic factors directly to real estate trends.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Signals future economic trends affecting property."
   }
  }
 }
