@@ -307,6 +307,51 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Tech overview without new regulatory or financial developments."
+  },
+  "26cac0a42c8c": {
+   "relevant": true,
+   "headline": "Golden Visas and First-Time Buyer Schemes Drive Dubai Property",
+   "summary": "Seventy percent of local residents report that long-term residency rules and newcomer initiatives heavily influenced their real estate choices. These government incentives continue to act as primary catalysts for purchasing activity.",
+   "why": "It shows how government residency and buyer incentives directly shape residential purchasing behavior.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly influences buyer sentiment and purchasing decisions."
+  },
+  "c8b9b6c40031": {
+   "relevant": false,
+   "headline": "Top 12 Best UAE Golden Visa Consultants in Dubai",
+   "summary": "A list of advisory firms helping clients navigate UAE residency applications in Dubai.",
+   "why": "This is a promotional directory rather than hard industry news.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Merely a promotional consultant directory."
+  },
+  "0223ce7c5a88": {
+   "relevant": true,
+   "headline": "Sharjah Issues New Regulations for Lost and Abandoned Property",
+   "summary": "The Ruler of Sharjah has enacted a framework to manage unclaimed assets and secure property rights. These procedures outline official handling methods for finders and rightful owners.",
+   "why": "It establishes official legal protocols for handling abandoned assets within the UAE.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Affects legal management of abandoned assets."
+  },
+  "d3807bc19d8a": {
+   "relevant": false,
+   "headline": "Indo-UAE Property Expo Dubai 2026 Focuses on Global Investment",
+   "summary": "An upcoming exhibition highlighting international real estate investment trends and cross-border buyer mindsets.",
+   "why": "This is a promotional event piece rather than breaking market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional event coverage lacking hard news."
+  },
+  "99c04c1690d9": {
+   "relevant": true,
+   "headline": "Grovy Developers Starts Superstructure Work at Dubai's RIVO Project",
+   "summary": "Construction has officially moved to the superstructure phase for the RIVO residential development in Dubai. The milestone marks physical progress on the scheduled residential supply.",
+   "why": "It indicates active construction progress on upcoming residential supply in the local market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates active construction progress on new supply."
   }
  }
 }

@@ -226,5 +226,58 @@
 "Gulf News"
 ],
 "topic": "sharjah"
+},
+{
+"id": "26cac0a42c8c",
+"headline": "Golden Visas and First-Time Buyer Schemes Drive Dubai Property",
+"summary": "Seventy percent of local residents report that long-term residency rules and newcomer initiatives heavily influenced their real estate choices. These government incentives continue to act as primary catalysts for purchasing activity.",
+"why": "It shows how government residency and buyer incentives directly shape residential purchasing behavior.",
+"source": "Khaleej Times",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NwbUtBc0dCSHh0R2NoejBBanBCUjBvVjRQSmQzcHd1ck1qZURmSG5oTURacm1YTUhUNHpsUUh3NkMtQUowZWhwMnQ2S21zM2pYYTNKMVFxT2QtTjhVVEgzV1IyRERiaVliVktxSHBwb2FpZTBzTnUxU25KZWc3aF9sQS1xVTl6cTZoMEM2OE5UMlVZZ04xMkJBb1MyVGJhZDZkOElUb2h0THA1Nk8zT2FmMHRfb21VME1KbtIBxAFBVV95cUxOX0VmQTdib0hGYkg2T0Qwa0dMcGNMVThnamJLSXRHUURCa2ZELWt1aXRMZENSTUwzWWtUZVRoMV9Da2xncDVWSDBTQTVjZThfNUQ5cTZETmxPVDhXN01RT3gyTDNYZTBMNVNQWVVoRGtobVpuM3ZYa3BMZzIxNnR1QVFvUWw2bEpaTlBBem9oZ0liN3F0VUQwS3JaSzNldUNtX29lT2lZMWpZelM4dTJoYnc0a0tUZHpaUU9ZOXNQQ2ZTMlEz?oc=5",
+"published": "2026-12-21T14:55+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Directly influences buyer sentiment and purchasing decisions.",
+"watch": false,
+"also": [
+"Khaleej Times"
+],
+"topic": "golden visa"
+},
+{
+"id": "99c04c1690d9",
+"headline": "Grovy Developers Starts Superstructure Work at Dubai's RIVO Project",
+"summary": "Construction has officially moved to the superstructure phase for the RIVO residential development in Dubai. The milestone marks physical progress on the scheduled residential supply.",
+"why": "It indicates active construction progress on upcoming residential supply in the local market.",
+"source": "Middle East Construction News",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1NnLXFsSi1hREZSSUptekdybHNmOU5BTXEydUVkSkxrTVdLRjVPblpPdEdyejFrRlIxck1EN1BHNEJZMUh1aFZTbjNaVUNhN0RpdWdZY011XzFBelUtVnoyNFJDZXBkODFHNWxMZl9KVy1haXBKb2VON2UzenZCdjN5UXFod0VxQl96azA0c1psdENfRE1XSm1rcEtRRkdYbGp2N0o4a2dWNzRyVkVjYW9RQWwzYUxvdUE?oc=5",
+"published": "2026-12-21T12:28+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Demonstrates active construction progress on new supply.",
+"watch": false,
+"also": [
+"Middle East Construction News"
+],
+"topic": "Developer news"
+},
+{
+"id": "0223ce7c5a88",
+"headline": "Sharjah Issues New Regulations for Lost and Abandoned Property",
+"summary": "The Ruler of Sharjah has enacted a framework to manage unclaimed assets and secure property rights. These procedures outline official handling methods for finders and rightful owners.",
+"why": "It establishes official legal protocols for handling abandoned assets within the UAE.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/government/sharjah-ruler-issues-law-regulating-lost-and-abandoned-property-1.500791271",
+"published": "2026-12-21T13:24+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Affects legal management of abandoned assets.",
+"watch": true,
+"also": [
+"Gulf News",
+"Gulf News",
+"Sharjah24"
+],
+"topic": "sharjah"
 }
 ]
