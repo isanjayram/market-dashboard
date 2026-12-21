@@ -235,6 +235,78 @@
    "category": "Macro & geopolitics",
    "impact": "Medium",
    "impact_reason": "Signals future economic trends affecting property."
+  },
+  "d1cd70275446": {
+   "relevant": true,
+   "headline": "U.S. Dollar Holds Steady Ahead of Inflation Data",
+   "summary": "The dollar rebounded as investors awaited key inflation data and central bank updates. These releases will guide future interest rate expectations during the holiday week.",
+   "why": "Currency movements and interest rate trends directly impact foreign property investment costs and financing conditions in Dubai.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Shapes global interest rate expectations and currency values."
+  },
+  "54c5144ec614": {
+   "relevant": true,
+   "headline": "UAE Outlines Six Golden Visa Rules for Skilled Workers",
+   "summary": "Authorities have detailed six mandatory criteria that foreign skilled professionals must fulfill to secure the 10-year residency visa.",
+   "why": "Residency rules influence long-term expat housing demand and buyer stability in the local market.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Affects long-term residency eligibility for foreign professionals."
+  },
+  "cb7052f12fca": {
+   "relevant": true,
+   "headline": "Sharjah Issues New Rules for Abandoned Properties",
+   "summary": "The Ruler of Sharjah has enacted a new law governing the handling and management of lost and abandoned real estate.",
+   "why": "Regulatory updates regarding property management affect local legal frameworks and asset security.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Establishes administrative procedures for unclaimed assets."
+  },
+  "e5645528b487": {
+   "relevant": false,
+   "headline": "Dubai Predicted to Remain Top Investment Hub in 2027",
+   "summary": "Projections indicate Dubai will maintain its status as a premier global destination for real estate investment through 2027.",
+   "why": "This is an opinion-based market outlook with no immediate news or policy change.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market sentiment with no actionable news."
+  },
+  "15def94d30db": {
+   "relevant": false,
+   "headline": "Evaluating Fractional Property Ownership Options in the UAE",
+   "summary": "Digital platforms allow investors to purchase smaller shares of real estate and split rental income if they cannot afford a full property.",
+   "why": "This is an educational lifestyle piece rather than a breaking news update.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General explainer article without new policy or data."
+  },
+  "c3215c0832a0": {
+   "relevant": false,
+   "headline": "Dubai Property Sector Generates $68 Billion in 2026",
+   "summary": "The Dubai real estate market achieved a total turnover of $68 billion over the course of 2026.",
+   "why": "This is a general retrospective milestone lacking specific transactional context.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Broad market statistic without fresh operational news."
+  },
+  "125b7bc2f0cb": {
+   "relevant": false,
+   "headline": "Renewed Growth Observed Across Dubai Property Market",
+   "summary": "Dubai's real estate sector is experiencing a fresh wave of expansion and market activity.",
+   "why": "This is a broad statement with no concrete data or new developments.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market observation lacking specific news."
+  },
+  "8b1e956bb371": {
+   "relevant": false,
+   "headline": "AI and Digital Data Transform Dubai Real Estate",
+   "summary": "Artificial intelligence and digital property data are reshaping how investors make decisions in Dubai's real estate market for 2026.",
+   "why": "This is a general trend analysis rather than a news announcement.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Tech overview without new regulatory or financial developments."
   }
  }
 }

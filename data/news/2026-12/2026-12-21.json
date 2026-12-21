@@ -181,5 +181,50 @@
 "impact_reason": "Provides historical buyer demographic data without changing rules.",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "d1cd70275446",
+"headline": "U.S. Dollar Holds Steady Ahead of Inflation Data",
+"summary": "The dollar rebounded as investors awaited key inflation data and central bank updates. These releases will guide future interest rate expectations during the holiday week.",
+"why": "Currency movements and interest rate trends directly impact foreign property investment costs and financing conditions in Dubai.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/us-dollar-steadies-as-traders-await-inflation-data-and-central-bank-minutes/?utm_source=rss&utm_medium=rss&utm_campaign=us-dollar-steadies-as-traders-await-inflation-data-and-central-bank-minutes",
+"published": "2026-12-21T13:14+04:00",
+"category": "Rates & mortgages",
+"impact": "Medium",
+"impact_reason": "Shapes global interest rate expectations and currency values.",
+"watch": false,
+"topic": "Rates & mortgages"
+},
+{
+"id": "54c5144ec614",
+"headline": "UAE Outlines Six Golden Visa Rules for Skilled Workers",
+"summary": "Authorities have detailed six mandatory criteria that foreign skilled professionals must fulfill to secure the 10-year residency visa.",
+"why": "Residency rules influence long-term expat housing demand and buyer stability in the local market.",
+"source": "Yen News",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWpfUG90MVhLQWtNNFlUeUozazdGbUdsaTFZbkJMem5QV3BLM0hSWk1RN2hpYS1LcHI3cjQ1US01QWxJZmpHZm9NQkt6ODF2ekY0Z2VJaGMwZktZSU9nT0ZUWVY0OEZCd3M3cllBc1hJaGdwZk5BV1RJcjdrM19PcmVIM1VrcTlhcWRvMHVGLXNGcnlaMUZwY19vREotek4wekFNS1VlYW9oOWIySW9KbA?oc=5",
+"published": "2026-12-21T11:12+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Affects long-term residency eligibility for foreign professionals.",
+"watch": false,
+"topic": "golden visa"
+},
+{
+"id": "cb7052f12fca",
+"headline": "Sharjah Issues New Rules for Abandoned Properties",
+"summary": "The Ruler of Sharjah has enacted a new law governing the handling and management of lost and abandoned real estate.",
+"why": "Regulatory updates regarding property management affect local legal frameworks and asset security.",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemFoVDVxcW5TeS1zaTNhMi1GbDZlWDhXeWlKd05ZUTUyWlpJcTJ6VW5TajY4WTYtLVlrZkRHeEhxRC1IZWEyTHd4aVBuaFV0WGd3aFVIRlozRTEtU0M3QmtQUXFVaUJ2bFhoS21uSnBOcUxQZVZrYzdyeFFxbTdjS0xCWmlFLW9CcFoxaHlvazFESDhSLWo1azFFZ0pOSmswRUhRYkQyeWItVUhTZmlxeNIBwwFBVV95cUxNNWNyUWV5N0NObFVlcW4tZ0gyNXJLYmRFMDc1VTYyME9UU0owd0M0U2kxRmUwbmNMVlJFckNlTW92NlZIbXhUVFpjRk5LRVRUb2FRbHdsVEp2WkhIVzRreHE2OVRmY2JWMDhkMU0xM242S01GQklXazFQWGEwQ3N3WVJfcVNHQXRUU0tjVlhUUkxoNVJ0YTVieDQyUlluN3RFQXJUaDFWVFZuTzBDMmx5Um9LS3hIWUQwdHFncmluejIwWDg?oc=5",
+"published": "2026-12-21T13:24+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Establishes administrative procedures for unclaimed assets.",
+"watch": true,
+"also": [
+"Gulf News"
+],
+"topic": "sharjah"
 }
 ]
