@@ -397,6 +397,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Promotional expo content with no direct regulatory or market impact."
+  },
+  "67d849bb757d": {
+   "relevant": true,
+   "headline": "Dubai real estate values hold steady over four months",
+   "summary": "Property prices in the emirate show no declines across a consistent four-month period. Values remain stable following previous market adjustments.",
+   "why": "It shows current price stability which guides client purchasing timing.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Reflects steady values without altering immediate costs or supply."
+  },
+  "79b6c2c3087d": {
+   "relevant": true,
+   "headline": "Dubai housing sector projected for robust 2027 growth",
+   "summary": "The property market anticipates strong performance by 2027 driven by decreasing inventory. Investor maturity is also expected to support future demand.",
+   "why": "It highlights long-term market forecasts useful for investor planning.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Focuses on long-term forecasts rather than immediate market changes."
+  },
+  "22033534ae71": {
+   "relevant": true,
+   "headline": "Regional real estate faces key questions ahead of 2027",
+   "summary": "Gulf property sectors across four distinct markets evaluate emerging strategic questions. Investors analyze regional economic shifts impacting future allocations.",
+   "why": "It provides regional context for broader investment trends.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Offers broad regional analysis without direct local market impact."
   }
  }
 }
