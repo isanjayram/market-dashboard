@@ -352,6 +352,51 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Demonstrates active construction progress on new supply."
+  },
+  "11123592fb39": {
+   "relevant": false,
+   "headline": "Sharjah Ruler enacts new lost property legislation",
+   "summary": "Sharjah residents must surrender found belongings to police within two days. Unclaimed items may be auctioned off later.",
+   "why": "This is a general legal update rather than a real estate or economic news item.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Not directly related to real estate transactions or finance."
+  },
+  "2c66d1d397f6": {
+   "relevant": false,
+   "headline": "Sharjah introduces strict lost property handover rules",
+   "summary": "Finders in Sharjah face a 48-hour deadline to deliver lost items to authorities, with rewards reaching Dh50,000.",
+   "why": "This news pertains to general civil law rather than the property market.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "No direct bearing on property costs or housing supply."
+  },
+  "97eee5248797": {
+   "relevant": false,
+   "headline": "Sharjah enforces 48-hour rule for reported lost items",
+   "summary": "New legislation in Sharjah mandates surrendering found valuables promptly, offering finder rewards up to AED 50,000.",
+   "why": "The regulation applies to general lost goods rather than property market specifics.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Irrelevant to property values, mortgages, or real estate rules."
+  },
+  "cd01e7dce63b": {
+   "relevant": true,
+   "headline": "Abu Dhabi plans massive robotics rollout for properties",
+   "summary": "Abu Dhabi intends to deploy 330 robots across 35 different properties. This initiative highlights technological integration in regional real estate management.",
+   "why": "PropTech adoption affects property management and operational costs.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Innovations in property management influence operational standards."
+  },
+  "c36b0514eb9c": {
+   "relevant": false,
+   "headline": "Indo-UAE Property Expo highlights global investment trends",
+   "summary": "Upcoming Dubai expo focuses on shifting mindsets toward global real estate investments.",
+   "why": "This is an event promotion and opinion piece lacking concrete hard news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional expo content with no direct regulatory or market impact."
   }
  }
 }

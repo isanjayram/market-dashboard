@@ -19,7 +19,7 @@
    "headline": "Golden Visas and First-Time Buyer Schemes Drive Dubai Property",
    "summary": "Seventy percent of local residents report that long-term residency rules and newcomer initiatives heavily influenced their real estate choices. These government incentives continue to act as primary catalysts for purchasing activity.",
    "why": "It shows how government residency and buyer incentives directly shape residential purchasing behavior.",
-   "age_hours": 0.3,
+   "age_hours": 1.0,
    "topic": "golden visa"
   },
   {
@@ -44,7 +44,7 @@
    "headline": "U.S. Dollar Holds Steady Ahead of Inflation Data",
    "summary": "The dollar rebounded as investors awaited key inflation data and central bank updates. These releases will guide future interest rate expectations during the holiday week.",
    "why": "Currency movements and interest rate trends directly impact foreign property investment costs and financing conditions in Dubai.",
-   "age_hours": 2.0,
+   "age_hours": 2.7,
    "topic": "Rates & mortgages"
   },
   {
@@ -63,8 +63,27 @@
    "headline": "Dubai rental rates decline for incoming tenants",
    "summary": "New tenants are seeing falling rental prices across Dubai. Residents are now weighing up whether to renegotiate leases, move, or purchase property by 2027.",
    "why": "It highlights shifting rental trends that influence tenant decisions to buy or lease.",
-   "age_hours": 6.2,
+   "age_hours": 6.9,
    "topic": "rents"
+  },
+  {
+   "id": "cd01e7dce63b",
+   "title": "Robotics in Real Estate: Abu Dhabi Plans Deployment of 330 Robots Across 35 Properties",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWtFQzA5ZlJHbjFZcFlscUNISVNaRTc1cDB5Zm9pMFFrOE1OYWQ1WVRtMHYtMFFlSTVYdHRvejVKZzBzclVGeFZacU9Uem05bE1nVHV6X2d0QmVlVlV4SjRFYUJUMm9SWktUMnh1WEFvUlV1UnBvX1NEWXlBa2lUQUg1WDN4d3AxN1FSMlM1cjFHTVFYaDIwQXJNNUF4YXl5WTJpUjFMZVVBRkU2X0Q1MHlRR2RrNTdpVVpFQ2wzWjRJUmZYN0gw?oc=5",
+   "source": "businessnewsthisweek.com",
+   "kind": "search",
+   "published": "2026-12-21T15:44+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Innovations in property management influence operational standards.",
+   "watch": false,
+   "headline": "Abu Dhabi plans massive robotics rollout for properties",
+   "summary": "Abu Dhabi intends to deploy 330 robots across 35 different properties. This initiative highlights technological integration in regional real estate management.",
+   "why": "PropTech adoption affects property management and operational costs.",
+   "age_hours": 0.2,
+   "topic": "abu dhabi"
   },
   {
    "id": "99c04c1690d9",
@@ -85,7 +104,7 @@
    "headline": "Grovy Developers Starts Superstructure Work at Dubai's RIVO Project",
    "summary": "Construction has officially moved to the superstructure phase for the RIVO residential development in Dubai. The milestone marks physical progress on the scheduled residential supply.",
    "why": "It indicates active construction progress on upcoming residential supply in the local market.",
-   "age_hours": 2.8,
+   "age_hours": 3.5,
    "topic": "Developer news"
   },
   {
@@ -104,7 +123,7 @@
    "headline": "UAE Outlines Six Golden Visa Rules for Skilled Workers",
    "summary": "Authorities have detailed six mandatory criteria that foreign skilled professionals must fulfill to secure the 10-year residency visa.",
    "why": "Residency rules influence long-term expat housing demand and buyer stability in the local market.",
-   "age_hours": 4.0,
+   "age_hours": 4.7,
    "topic": "golden visa"
   },
   {
@@ -123,7 +142,7 @@
    "headline": "Essential documents needed for Abu Dhabi graduate Golden Visas",
    "summary": "Foreign graduates must prepare two key documents to apply for the ten-year residency. This process facilitates long-term settlement for skilled professionals in the capital.",
    "why": "It outlines the specific paperwork required for foreign graduates to secure long-term UAE residency.",
-   "age_hours": 4.4,
+   "age_hours": 5.1,
    "topic": "abu dhabi"
   },
   {
@@ -144,12 +163,12 @@
    "also": [
     "Gulf News",
     "Gulf News",
-    "Sharjah24"
+    "UrduPoint"
    ],
    "headline": "Sharjah Issues New Regulations for Lost and Abandoned Property",
    "summary": "The Ruler of Sharjah has enacted a framework to manage unclaimed assets and secure property rights. These procedures outline official handling methods for finders and rightful owners.",
    "why": "It establishes official legal protocols for handling abandoned assets within the UAE.",
-   "age_hours": 1.8,
+   "age_hours": 2.5,
    "topic": "sharjah"
   },
   {
@@ -171,17 +190,17 @@
    "headline": "Dubai landlord uncovers unauthorized forged tenancy agreement",
    "summary": "A property owner in Dubai recently discovered a fake lease agreement created entirely without their knowledge. This incident exposes vulnerabilities in tenancy management.",
    "why": "It highlights legal and security risks related to local property leasing.",
-   "age_hours": 6.7,
+   "age_hours": 7.4,
    "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 11,
- "count_fetched": 398,
+ "count_relevant": 12,
+ "count_fetched": 397,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-21T15:13+04:00",
- "saved_at": "2026-12-21T15:13+04:00"
+ "as_of": "2026-12-21T15:56+04:00",
+ "saved_at": "2026-12-21T15:56+04:00"
 }
