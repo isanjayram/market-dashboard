@@ -496,6 +496,33 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "No direct effect on the property market."
+  },
+  "1865a3e680e4": {
+   "relevant": false,
+   "headline": "World Realty Congress 2026 Celebrates UAE Property Leaders",
+   "summary": "The upcoming congress will honor leaders shaping the next decade of the property sector.",
+   "why": "This is an event celebration with no direct impact on market fundamentals.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Industry event with no direct market impact."
+  },
+  "af5760230850": {
+   "relevant": false,
+   "headline": "Indo-UAE Property Expo Draws Huge Crowds in Dubai",
+   "summary": "NKN Media hosted an exhibition featuring twenty-three exhibitors and over fifteen hundred visitors.",
+   "why": "This is a standard promotional property expo lacking significant market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional expo with no policy changes."
+  },
+  "3816a4180d0c": {
+   "relevant": true,
+   "headline": "Dubai Property Market Expected to Surge in 2027",
+   "summary": "The market anticipates a strong performance by 2027 as supply tightens and investor sophistication grows.",
+   "why": "Market outlook and supply dynamics directly influence buyer and investor sentiment.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Supply tightening influences long-term buyer sentiment."
   }
  }
 }
