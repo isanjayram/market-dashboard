@@ -334,6 +334,114 @@
    "category": "Supply & market reports",
    "impact": "Low",
    "impact_reason": "General market observation with limited new transactional data."
+  },
+  "23330d1f9236": {
+   "relevant": true,
+   "headline": "Sharjah Ruler Introduces New Abandoned Property Law",
+   "summary": "The ruler of Sharjah has enacted new legislation concerning lost and abandoned items. The legal framework establishes formal procedures for handling such property.",
+   "why": "It sets clear legal protocols for property management within the region.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes property handling regulations and legal compliance requirements."
+  },
+  "89cffc1a65c3": {
+   "relevant": true,
+   "headline": "US Dollar Surges Near 21-Month High Ahead of Inflation Data",
+   "summary": "The dollar climbed as markets priced in high probabilities of a Federal Reserve rate hike. Investors are closely watching upcoming inflation figures to gauge future monetary policy.",
+   "why": "Global currency and interest rate shifts directly influence pegged UAE mortgage costs.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Affects borrowing costs and mortgage pricing for property buyers."
+  },
+  "a65246280554": {
+   "relevant": false,
+   "headline": "Fitch Projects Qatar Economy to Grow Significantly",
+   "summary": "Fitch Ratings forecasts rapid economic expansion for Qatar through 2028. This growth is driven by easing geopolitical tensions and increased hydrocarbon production.",
+   "why": "The news focuses on macroeconomic forecasts for Qatar rather than UAE real estate.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides broader regional economic growth data."
+  },
+  "f13f6a1d86d1": {
+   "relevant": true,
+   "headline": "Aldar Generates $1.36 Billion at Dubai Project Launch",
+   "summary": "Aldar achieved massive sales figures during the debut of its new Dubai development. Buyer demand prompted the release of additional residential units.",
+   "why": "It highlights strong investor demand and capital absorption in the Dubai property market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates strong market sentiment and high developer absorption."
+  },
+  "cd3d96cf1e34": {
+   "relevant": true,
+   "headline": "Aldar Sells Dh5.5 Billion at New Dubai Project",
+   "summary": "Abu Dhabi developer Aldar recorded billions in home sales during the launch of The Grounds. High demand led to the release of extra units beyond the initial offering.",
+   "why": "It demonstrates robust buyer appetite and liquidity in the local property sector.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong investor confidence and significant primary market sales."
+  },
+  "2fb4aa9e9c94": {
+   "relevant": false,
+   "headline": "GCC Round-up Features Sharjah Law and Museum Updates",
+   "summary": "A lifestyle roundup details recent regional developments including new Sharjah property regulations and cultural attractions. The compilation highlights five notable updates from across the GCC.",
+   "why": "It is a general lifestyle roundup without specific actionable real estate news.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Offers general regional highlights rather than direct property insights."
+  },
+  "ce833af51475": {
+   "relevant": false,
+   "headline": "World Realty Congress Honors UAE Real Estate Leaders",
+   "summary": "The event celebrated prominent figures influencing the future direction of the domestic property sector. Industry leaders gathered to discuss upcoming trends for the next decade.",
+   "why": "It covers an industry awards event rather than actionable market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Focuses on celebrations and leadership recognition without market changes."
+  },
+  "b59ae72f6264": {
+   "relevant": true,
+   "headline": "Dubai Developer Azizi Explores $900 Million Financing",
+   "summary": "Azizi Developments is reportedly looking into substantial funding options to support its pipeline. The move involves raising significant capital for ongoing projects.",
+   "why": "Large developer financing rounds indicate upcoming project liquidity and expansion plans.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Reflects corporate funding strategy rather than immediate market changes."
+  },
+  "fb85058d1f5d": {
+   "relevant": true,
+   "headline": "Wasl and Emirates Partner for Crew Housing",
+   "summary": "Wasl Group and Emirates Group will build a residential community for six thousand cabin crew members. This project adds significant housing capacity to the local market.",
+   "why": "It increases residential supply for aviation personnel in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands local residential supply."
+  },
+  "7edd98cdd5a6": {
+   "relevant": true,
+   "headline": "Dubai Glydways Trial Shows Positive Results",
+   "summary": "The RTA reports zero accidents and a ninety-eight percent user recommendation rate for the trial. This transport initiative could enhance connectivity across the city.",
+   "why": "Improves urban transport infrastructure, boosting surrounding property appeal.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Enhances transport connectivity."
+  },
+  "cb7e1c3e0c3a": {
+   "relevant": true,
+   "headline": "New Beachfront Resort Planned for Al Reem",
+   "summary": "Abu Dhabi is welcoming a brand new beachfront residential resort development on Al Reem Island. This project expands luxury housing options in the capital.",
+   "why": "Increases luxury property supply in Abu Dhabi.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expands regional luxury supply."
+  },
+  "b7311e768e1c": {
+   "relevant": true,
+   "headline": "Master Plan Finished for Dubai Villa Project",
+   "summary": "SSH has successfully finalized the master plan for H and H's new villa community. The development will feature six hundred ninety residential units in Dubai.",
+   "why": "Advances a major new residential supply pipeline.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Advances new housing supply."
   }
  }
 }
