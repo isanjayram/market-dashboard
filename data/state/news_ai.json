@@ -442,6 +442,51 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Advances new housing supply."
+  },
+  "0f1198d26eb2": {
+   "relevant": true,
+   "headline": "Aldar Generates 5.5 Billion Dirhams From The Grounds Launch",
+   "summary": "Aldar Real Estate achieved massive sales figures following the unveiling of its new Dubai project. The strong buyer uptake highlights continued robust demand in the local property market.",
+   "why": "It shows strong developer sales performance and high investor appetite in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates strong developer sales and robust buyer demand."
+  },
+  "d024dd1c101c": {
+   "relevant": true,
+   "headline": "UAE Non-Oil Trade Nears 816 Billion Dirhams in 2026",
+   "summary": "The UAE economy displayed strong resilience amid global volatility by driving growth in non-oil sectors. This economic diversification supports long-term stability and investor confidence in the region.",
+   "why": "Broader economic strength underpins overall real estate market sentiment.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Broader economic resilience supports general market sentiment."
+  },
+  "f460a31442e1": {
+   "relevant": true,
+   "headline": "Emirates Airline Develops Six Residential Towers for Crew",
+   "summary": "The airline is planning to construct six new residential buildings in Dubai specifically for cabin crew housing. This project adds specialized residential inventory to the local real estate landscape.",
+   "why": "It directly impacts local residential supply and corporate real estate activity.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Adds specialized residential inventory for corporate housing."
+  },
+  "b14ede51dbf3": {
+   "relevant": false,
+   "headline": "Kazakhstan Joins CBUAE Digital Currency Platform",
+   "summary": "The central banks of the UAE and Kazakhstan signed an agreement for digital currency cooperation. The Jisr platform facilitates cross-border settlements using central bank digital currencies.",
+   "why": "It focuses on interbank digital currency systems rather than direct property financing.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Relates to central bank digital currency infrastructure."
+  },
+  "4543bf61a0bf": {
+   "relevant": false,
+   "headline": "Central Bank RTGS System Aims to Accelerate Transfers",
+   "summary": "The UAE Central Bank is implementing a new real-time gross settlement system to improve transfer speeds. This upgrade enhances overall banking efficiency across the financial sector.",
+   "why": "It concerns general banking infrastructure rather than mortgages or property transactions.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Focuses on general banking settlement infrastructure speeds."
   }
  }
 }

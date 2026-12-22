@@ -470,5 +470,47 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "abu dhabi"
+},
+{
+"id": "0f1198d26eb2",
+"headline": "Aldar Generates 5.5 Billion Dirhams From The Grounds Launch",
+"summary": "Aldar Real Estate achieved massive sales figures following the unveiling of its new Dubai project. The strong buyer uptake highlights continued robust demand in the local property market.",
+"why": "It shows strong developer sales performance and high investor appetite in Dubai.",
+"source": "صوت الإمارات",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlU2NndZWUd4RndMT2l3OTdZd2h2ZkxaUEtNR25mdjZnY0RGMUN2YURyblRWVjdDaVNHcWxnQUUycGpmdXJXeXhKeXZ3OWFkSl9sUm4xaHhra01YaTJsZjJ3alR2el9pWW1sa3RuUUxHQ2tpcWhWUTdsV2dwN0lFRTRkUFVIRXpPWDVHZzUtdFdUbWQ0aVVnWkNpaXM4SmZvZGlJelhfTXltWXl1OUNLZFhiU3RwSUpzM1FYaW0yZDZEQ3ZXam1QLVR5QlJtTmFMeEwydHp0R2xvdndRUDlTYW9B?oc=5",
+"published": "2026-12-22T14:36+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Indicates strong developer sales and robust buyer demand.",
+"watch": false,
+"topic": "Developer news"
+},
+{
+"id": "d024dd1c101c",
+"headline": "UAE Non-Oil Trade Nears 816 Billion Dirhams in 2026",
+"summary": "The UAE economy displayed strong resilience amid global volatility by driving growth in non-oil sectors. This economic diversification supports long-term stability and investor confidence in the region.",
+"why": "Broader economic strength underpins overall real estate market sentiment.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/beyond-oil-how-the-uae-strengthened-its-economic-resilience-in-2026-as-non-oil-trade-neared-816-9-billion/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-oil-how-the-uae-strengthened-its-economic-resilience-in-2026-as-non-oil-trade-neared-816-9-billion",
+"published": "2026-12-22T13:50+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "Broader economic resilience supports general market sentiment.",
+"watch": false,
+"topic": "oil"
+},
+{
+"id": "f460a31442e1",
+"headline": "Emirates Airline Develops Six Residential Towers for Crew",
+"summary": "The airline is planning to construct six new residential buildings in Dubai specifically for cabin crew housing. This project adds specialized residential inventory to the local real estate landscape.",
+"why": "It directly impacts local residential supply and corporate real estate activity.",
+"source": "Arabian Business",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzZRcXJka2pPZkp5bk1NZ0ZyTWtfM2JQcTRTRi1GdEVkSHFHdExQeEt4SG9pZlA5VWdJeWhpUTdMNlNldWt5dUo2WFdlbTNEUm9Ea0JWSzJEQ053dW5rWDNiNjBrUkVXNEJxN1hlWjF1Qm9xNkpDdk1LU0MzWk43YnRhSmZ3aGNrd0czZWkwa0l6eTdvV2NjTXE4U2pvX0Y5bVVPUFRTZXpUZw?oc=5",
+"published": "2026-12-22T13:48+04:00",
+"category": "Developer news",
+"impact": "Low",
+"impact_reason": "Adds specialized residential inventory for corporate housing.",
+"watch": false,
+"topic": "Developer news"
 }
 ]
