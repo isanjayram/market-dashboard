@@ -487,6 +487,15 @@
    "category": "Rates & mortgages",
    "impact": "Low",
    "impact_reason": "Focuses on general banking settlement infrastructure speeds."
+  },
+  "d4a3d9180dbe": {
+   "relevant": false,
+   "headline": "Sharjah introduces new lost property law",
+   "summary": "Sharjah has implemented a fresh legislation requiring found items to be handed over within 48 hours. The update sets clear protocols for managing misplaced belongings across the emirate.",
+   "why": "The new regulation concerns general lost property procedures rather than real estate, mortgages, or the property market.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "No direct effect on the property market."
   }
  }
 }
