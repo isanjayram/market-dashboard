@@ -1,150 +1,4 @@
 {
- "2026-12-20": {
-  "caebcf31f557": {
-   "relevant": true,
-   "headline": "Delhi Metro pursues UAE expansion through Dubai royal partnership",
-   "summary": "The Delhi Metro is looking to expand into the UAE via an agreement with a Dubai royal family member. This transit development could improve regional connectivity.",
-   "why": "Transport expansions directly affect urban connectivity and surrounding property values.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances connectivity and localized property appeal."
-  },
-  "ebc041a3f027": {
-   "relevant": false,
-   "headline": "Weekend Digest covers local weather, Etihad Rail and telecom updates",
-   "summary": "A weekly round-up highlights UAE weather updates alongside Etihad Rail progress and telecom rules.",
-   "why": "General lifestyle and mixed news digests lack specific real estate market impact.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "General news digest lacks direct property impact."
-  },
-  "33a8b742ab44": {
-   "relevant": true,
-   "headline": "Egyptian group bids on massive Dubai metro project",
-   "summary": "Hassan Allam's group has entered a bid for the multi-billion dollar Dubai metro project. Major transit expansions usually boost demand in connected communities.",
-   "why": "Massive transit projects influence urban development and community accessibility.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Major transport initiatives influence regional property values."
-  },
-  "796cb3d63be1": {
-   "relevant": false,
-   "headline": "Expert examines future growth and trends in India real estate",
-   "summary": "An analysis explores upcoming opportunities and challenges within the Indian property market for 2026.",
-   "why": "Focuses on the Indian domestic market rather than UAE property.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Covers overseas property markets rather than Dubai."
-  },
-  "478da1de67ee": {
-   "relevant": true,
-   "headline": "Aldar Properties unveils massive AED 30 billion Dubai masterplan",
-   "summary": "Aldar Properties has launched a major new masterplan in Dubai valued at AED 30 billion. This project adds significant supply and investment options to the market.",
-   "why": "Large-scale masterplan launches reshape local housing supply and developer competition.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Significant supply addition impacts local developer market."
-  },
-  "f4398dfdb019": {
-   "relevant": true,
-   "headline": "Report highlights top foreign nationalities investing in Dubai property",
-   "summary": "A breakdown reveals which international buyers, including Indians and Britons, are driving property purchases in Dubai. Understanding buyer demographics helps target marketing efforts.",
-   "why": "Buyer nationality data reveals demand trends and investor sentiment.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Provides historical buyer demographic data without changing rules."
-  },
-  "9fdc25c4c2ad": {
-   "relevant": true,
-   "headline": "Dubai tenants face strict bans on subletting rooms or beds",
-   "summary": "Renters in Dubai are prohibited from subletting individual rooms or bed spaces in their apartments. This regulation enforces stricter occupancy controls across residential areas.",
-   "why": "Tenancy regulations impact rental market dynamics and property usage rules.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Enforces existing rental rules without altering buyer costs."
-  },
-  "8ef43a54a3c2": {
-   "relevant": false,
-   "headline": "Historical review analyzes impact of long-term property leases in Dubai",
-   "summary": "An educational piece looks at how 99-year property leases historically influenced the local real estate sector.",
-   "why": "Educational and historical retrospectives do not provide current market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Historical overview with no current market impact."
-  },
-  "286f317bac1e": {
-   "relevant": true,
-   "headline": "Updated UAE Golden Visa Requirements Announced for 2026",
-   "summary": "An overview outlines the updated qualifying criteria for obtaining the UAE Golden Visa by 2026. This residency pathway directly influences long-term investor retention in the local property sector.",
-   "why": "Residency rules affect investor commitment and long-term buyer demographics in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Influences long-term investor retention and residency decisions."
-  },
-  "6d39c3132ae9": {
-   "relevant": true,
-   "headline": "Indian Buyers Projected to Lead Dubai Real Estate Demand in 2027",
-   "summary": "Forecasts indicate that international interest in Dubai real estate will be primarily propelled by Indian purchasers in 2027. This anticipated cross-border activity highlights continuing foreign capital inflows into the emirate.",
-   "why": "Cross-border buyer trends shape overall market demand and sales volumes.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Highlights expected cross-border capital inflows."
-  },
-  "d3b4503adc5c": {
-   "relevant": true,
-   "headline": "Property Demand and Interest Rates to Shape UAE Markets in 2027",
-   "summary": "Market projections for 2027 show that local stock performance will rely heavily on property demand and shifting interest rates. Both factors serve as primary drivers for broader financial and real estate trends.",
-   "why": "Interest rates and property demand dictate broader market performance and buyer sentiment.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Identifies key macroeconomic drivers for the market."
-  },
-  "6c8b271f0ebd": {
-   "relevant": true,
-   "headline": "Abu Dhabi branded residences surge 316 percent as Dubai cools",
-   "summary": "Branded residence sales in Abu Dhabi jumped significantly while the Dubai market experienced a slowdown. This indicates a shift in luxury buyer focus between the emirates.",
-   "why": "It shows capital shifting toward Abu Dhabi luxury real estate.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Shifts buyer demand across UAE luxury sectors."
-  },
-  "c1b85a44eef8": {
-   "relevant": true,
-   "headline": "Dubai property market hits 4.5 billion dollars in weekly deals",
-   "summary": "Transactions reached 4.5 billion dollars last week in Dubai, which included 1.7 billion dollars in property gifts. The figures highlight ongoing high-value activity across the sector.",
-   "why": "It demonstrates continued robust transaction volumes in Dubai.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Reflects strong investor confidence and capital flow."
-  },
-  "94680a1862dc": {
-   "relevant": true,
-   "headline": "Interest rates and property demand to shape UAE stocks",
-   "summary": "Market analysts predict that property demand and borrowing costs will heavily influence UAE stock trends in 2027. Real estate remains a key pillar for broader economic performance.",
-   "why": "It links macroeconomic drivers and property trends for future forecasting.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Offers long-term macroeconomic outlook without immediate changes."
-  },
-  "b41854db51d5": {
-   "relevant": true,
-   "headline": "Dubai residential property market gains strong momentum",
-   "summary": "Central homes near business hubs and transport links attract discerning buyers. Jumeirah Garden City is emerging as a notable hotspot.",
-   "why": "It highlights shifting buyer preferences toward centrally located communities in Dubai.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Highlights shifting buyer demand toward central Dubai communities."
-  },
-  "3da66182f3b0": {
-   "relevant": true,
-   "headline": "AI Revolutionizes Dubai Residential Property Operations",
-   "summary": "Artificial intelligence tools are transforming Dubai real estate by managing multilingual tenant inquiries, viewings, and resident support 24/7. This tech integration is streamlining daily operations as the local population expands.",
-   "why": "It shows how technology is improving efficiency in the local housing market.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Improves operational efficiency without altering market fundamentals."
-  }
- },
  "2026-12-21": {
   "4aee9e4e1274": {
    "relevant": true,
@@ -424,6 +278,62 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Offers broad regional analysis without direct local market impact."
+  }
+ },
+ "2026-12-22": {
+  "1ce81d47b8c8": {
+   "relevant": true,
+   "headline": "Emirates and Wasl Partner for New Cabin Crew Housing",
+   "summary": "Emirates teamed up with Wasl Group to build a residential complex for 6,000 crew members. The development in Wadi Al Safa 4 sits strategically between DXB and DWC airports.",
+   "why": "It increases residential development activity near major transport hubs.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Expands residential supply near key airport corridors."
+  },
+  "85dba7a95114": {
+   "relevant": true,
+   "headline": "Dubai Real Estate Sales Reach Dh379 Billion",
+   "summary": "The local property sector experiences renewed momentum as total sales figures climb to Dh379 billion.",
+   "why": "It reflects strong overall market performance and investor demand.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates robust market activity and strong investor confidence."
+  },
+  "2f95dca9172c": {
+   "relevant": true,
+   "headline": "UAE Golden Visa Offers Decade Residency for Investment",
+   "summary": "Investors can secure a 10-year UAE Golden Visa through a property investment valued at 2 million dirhams.",
+   "why": "It highlights visa incentives tied to property purchases.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Encourages high-value property investments from foreign buyers."
+  },
+  "ad56ff84cf39": {
+   "relevant": false,
+   "headline": "Fractional property ownership in the UAE: is it worth it?",
+   "summary": "restored",
+   "why": "Opinion and lifestyle pieces without breaking news are excluded.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece with no direct market impact."
+  },
+  "dd2b7e24a037": {
+   "relevant": false,
+   "headline": "Gold Seed Real Estate Launches Spanish-Language Guide for U.S. Latinos Investing in Dubai",
+   "summary": "Gold Seed Real Estate releases a Spanish-language guide targeting U.S. Latino investors interested in Dubai property.",
+   "why": "Marketing guides and agency promotions are excluded.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Marketing material with no direct policy or market change."
+  },
+  "62827fde8f11": {
+   "relevant": true,
+   "headline": "Dubai Property Market Experiences Renewed Growth",
+   "summary": "The property sector in Dubai registers a fresh wave of growth and activity.",
+   "why": "It provides a broad economic indicator of sector health.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "General market observation with limited new transactional data."
   }
  }
 }
