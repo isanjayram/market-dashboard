@@ -370,6 +370,96 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Outlines long-term supply trends affecting future market sentiment."
+  },
+  "26cac0a42c8c": {
+   "relevant": true,
+   "headline": "Golden Visas and buyer schemes heavily influence Dubai property choices",
+   "summary": "A significant majority of residents report that long-term residency and government buyer initiatives directly drive their real estate purchasing decisions. These programs serve as vital incentives for individuals entering the local housing market.",
+   "why": "Directly impacts buyer sentiment and purchasing eligibility.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Influences buyer eligibility and market demand."
+  },
+  "94bcf73d64e8": {
+   "relevant": true,
+   "headline": "Azizi aims to secure $900 million for Dubai South project",
+   "summary": "Developer Azizi is reportedly seeking substantial capital to fund its upcoming real estate undertaking in the Dubai South area. This funding will support large-scale construction efforts in the growing district.",
+   "why": "Highlights major developer funding moves and upcoming project pipelines.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates major developer activity and supply growth."
+  },
+  "70412403c4ba": {
+   "relevant": true,
+   "headline": "US dollar remains near multi-month peak ahead of inflation data",
+   "summary": "The greenback stays close to a 21-month high as market participants await crucial inflation metrics. These figures will guide future monetary policy decisions from the Federal Reserve.",
+   "why": "A strong US dollar directly affects pegged UAE currencies and foreign investment flows.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Affects currency peg dynamics and investor purchasing power."
+  },
+  "abb311f33d6c": {
+   "relevant": true,
+   "headline": "Dubai buyers in 2027 prioritize construction over marketing promises",
+   "summary": "The local market is shifting focus toward actual building quality and reliable handover dates. With thousands of units approaching completion, track records matter more than initial payment plans.",
+   "why": "Shifts buyer priorities toward completed assets and reliable developers.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Changes buyer expectations and developer competition."
+  },
+  "ba0ff029f231": {
+   "relevant": true,
+   "headline": "Aldar sells 1,575 homes worth AED 5.5 billion at launch",
+   "summary": "Aldar's latest project, The Grounds, achieved massive sales figures immediately upon its release. The strong uptake reflects ongoing high demand for newly launched master developments.",
+   "why": "Demonstrates strong primary market demand and high sales volumes.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong developer sales and high market demand."
+  },
+  "89e05b7a6078": {
+   "relevant": true,
+   "headline": "Azizi considers substantial funding options for expansion",
+   "summary": "The prominent Dubai builder is looking into major financial arrangements to support its pipeline. This move highlights active capital-raising strategies within the development sector.",
+   "why": "Shows corporate financing trends among major Dubai developers.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Corporate financing news with indirect market impact."
+  },
+  "4af13c07f411": {
+   "relevant": true,
+   "headline": "Limitless Real Estate details transaction expenses for property buyers",
+   "summary": "A comprehensive guide has been released outlining all associated fees for purchasing real estate in the emirate. The breakdown helps prospective investors calculate total upfront acquisition costs.",
+   "why": "Provides clarity on purchasing costs for prospective buyers.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Educational content regarding existing transaction costs."
+  },
+  "941d7c528896": {
+   "relevant": true,
+   "headline": "Dubai projected to maintain global real estate investment status",
+   "summary": "The emirate is expected to retain its position as a top international property destination. Continued investor interest supports a positive outlook for the coming year.",
+   "why": "Offers broader market sentiment on future investment appeal.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "General market outlook without immediate actionable changes."
+  },
+  "3c30a870035a": {
+   "relevant": false,
+   "headline": "World Realty Congress 2026 Honors UAE Property Leaders",
+   "summary": "The industry event recognized key figures influencing the future of local real estate.",
+   "why": "This is an industry event and awards piece with no direct market impact.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Award event with no direct market impact."
+  },
+  "8d0a060d180b": {
+   "relevant": false,
+   "headline": "Nolte FZE Hits 7,500 Deliveries, Targets UAE Expansion",
+   "summary": "The company reached a major delivery milestone across the AMEA region and plans further regional growth.",
+   "why": "This is a corporate milestone announcement rather than actionable property news.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Corporate milestone with no direct market effect."
   }
  }
 }

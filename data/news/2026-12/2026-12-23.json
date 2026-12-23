@@ -391,5 +391,99 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "94bcf73d64e8",
+"headline": "Azizi aims to secure $900 million for Dubai South project",
+"summary": "Developer Azizi is reportedly seeking substantial capital to fund its upcoming real estate undertaking in the Dubai South area. This funding will support large-scale construction efforts in the growing district.",
+"why": "Highlights major developer funding moves and upcoming project pipelines.",
+"source": "Zawya",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVhScVhlbzQySkloR21NR3VqSDNmOXpyMHMyeXJjdkhGMGJmNGl0UE5HNHJ2RWJ4dUdpaHR1Yzc4WGs4TzlsRFZTZkVPM0VoaFNzMmFpbUMxNlVIZU1hZHRYZVEwOHdvTHJhdkpqR1NLNzVkUGtrZmUxUnA5bGw5MFdxaVpUYW92b0lPOXNrNjlMRGxDNXFTc2pLdmxJN05HNmxFNzQ1MUFiem1rOUVXYlkwMnk?oc=5",
+"published": "2026-12-23T08:26+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Indicates major developer activity and supply growth.",
+"watch": true,
+"more": 2,
+"topic": "Developer news"
+},
+{
+"id": "70412403c4ba",
+"headline": "US dollar remains near multi-month peak ahead of inflation data",
+"summary": "The greenback stays close to a 21-month high as market participants await crucial inflation metrics. These figures will guide future monetary policy decisions from the Federal Reserve.",
+"why": "A strong US dollar directly affects pegged UAE currencies and foreign investment flows.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/us-dollar-holds-near-21-month-high-ahead-of-final-us-inflation-test-2026/?utm_source=rss&utm_medium=rss&utm_campaign=us-dollar-holds-near-21-month-high-ahead-of-final-us-inflation-test-2026",
+"published": "2026-12-23T12:27+04:00",
+"category": "Macro & geopolitics",
+"impact": "Medium",
+"impact_reason": "Affects currency peg dynamics and investor purchasing power.",
+"watch": false,
+"topic": "Macro & geopolitics"
+},
+{
+"id": "abb311f33d6c",
+"headline": "Dubai buyers in 2027 prioritize construction over marketing promises",
+"summary": "The local market is shifting focus toward actual building quality and reliable handover dates. With thousands of units approaching completion, track records matter more than initial payment plans.",
+"why": "Shifts buyer priorities toward completed assets and reliable developers.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663",
+"published": "2026-12-23T06:07+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Changes buyer expectations and developer competition.",
+"watch": false,
+"also": [
+"Gulf News"
+],
+"topic": "Supply & market reports"
+},
+{
+"id": "ba0ff029f231",
+"headline": "Aldar sells 1,575 homes worth AED 5.5 billion at launch",
+"summary": "Aldar's latest project, The Grounds, achieved massive sales figures immediately upon its release. The strong uptake reflects ongoing high demand for newly launched master developments.",
+"why": "Demonstrates strong primary market demand and high sales volumes.",
+"source": "Global Brands Magazine",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQcXI4V0tfQkNXbG5CUVR2eVpSZUVsVGlKbEdGUllHelJNUmJ3RXNFZEFCeUlGN1pGVmt0c3p2dUhZdnVfb2N4ZnNlekx1OFUwZnJFWlkwdE9LS2k1QUxUSWRJSkFUQnN2d3pRckFn?oc=5",
+"published": "2026-12-23T10:27+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Reflects strong developer sales and high market demand.",
+"watch": false,
+"also": [
+"Global Brands Magazine"
+],
+"topic": "aldar"
+},
+{
+"id": "89e05b7a6078",
+"headline": "Azizi considers substantial funding options for expansion",
+"summary": "The prominent Dubai builder is looking into major financial arrangements to support its pipeline. This move highlights active capital-raising strategies within the development sector.",
+"why": "Shows corporate financing trends among major Dubai developers.",
+"source": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTkyUEVUYUplVWRRejk5aU5QZWpwWTJZejA4M1lrWlZpVk4ta2NpREpfS21QcUNBeEx1d2hObWFvNG9UZlFCc010QlNYTFNlUHoyOGttX1BYZHg1U09LaWd6LTg5Y2RXbTVfZkNWczRySjh6WW1wMHlfRkZBclh4WGt1NUJRYnVrV3FzTHRkY2tZZnJQVU9tSU95ZW1GdVoxMWFoME1BMWw2Y0E?oc=5",
+"published": "2026-12-23T04:00+04:00",
+"category": "Developer news",
+"impact": "Low",
+"impact_reason": "Corporate financing news with indirect market impact.",
+"watch": false,
+"topic": "Developer news"
+},
+{
+"id": "4af13c07f411",
+"headline": "Limitless Real Estate details transaction expenses for property buyers",
+"summary": "A comprehensive guide has been released outlining all associated fees for purchasing real estate in the emirate. The breakdown helps prospective investors calculate total upfront acquisition costs.",
+"why": "Provides clarity on purchasing costs for prospective buyers.",
+"source": "EIN Presswire",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaWkwVFh5bjJ0Q0h2Z2xvNzFGTjdxd3FZMTlpbkh2WkRobEFZYTdYc2ZmaFppZVVHYVdXc1dWUjFfN3RvY1dZRHAwQWJ0UDZtWFNKWnM3aG9GSWx6emZDbWVzMnBOdk8xVjdUb1VPUVlmSWw1LXVmREhpak15anJEYmE4V2VTNUxIR0hjUnFUeGhkWkpLejVBRWVQMUVLbFV1VzY4VnJ1WGFJYWRTY0N5WTU0LU8zM2E2MTI4LWtNdklVdGtRc196MnBudlpIdGFFTWc?oc=5",
+"published": "2026-12-23T11:59+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Educational content regarding existing transaction costs.",
+"watch": false,
+"also": [
+"EIN Presswire"
+],
+"topic": "Regulation & fees"
 }
 ]
