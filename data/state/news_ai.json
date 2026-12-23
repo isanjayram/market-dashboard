@@ -460,6 +460,33 @@
    "category": "Developer news",
    "impact": "Low",
    "impact_reason": "Corporate milestone with no direct market effect."
+  },
+  "501befe1c407": {
+   "relevant": true,
+   "headline": "Royal Development Holding Starts Handover at Dubai Hills",
+   "summary": "Handover operations have begun for the AED 600 million Mallside Hotel & Residence project in Dubai Hills. The development is part of the Curio Collection by Hilton.",
+   "why": "This signals completed project delivery and new inventory readiness in a major Dubai community.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Completion of a major branded residence project."
+  },
+  "b6fcdd1f3dc5": {
+   "relevant": false,
+   "headline": "Albanian Cocaine Money Targets Real Estate",
+   "summary": "Reports discuss illicit funds flowing into global property markets including Dubai.",
+   "why": "This is a general investigative piece rather than direct local property market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Speculative opinion piece without direct market impact."
+  },
+  "964290f4524c": {
+   "relevant": false,
+   "headline": "UAE and Kenya Discuss Digital Currencies",
+   "summary": "Central banks explored bilateral banking cooperation focusing on digital currencies and Islamic finance.",
+   "why": "This covers high-level central bank talks rather than direct real estate or mortgage updates.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Broad financial policy talks without direct property impact."
   }
  }
 }
