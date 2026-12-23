@@ -4698,5 +4698,71 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"0f1a1a8a64eb": {
+"id": "0f1a1a8a64eb",
+"title": "Aldar achieves record-breaking sales with 1,575 Dubai homes sold",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTVzZmhNTFc0cG5LMDNVbVdET29RT3JjbkRWTVpvUnd1WTVMSE9SYkR1YVR1MDZVM19pTnNoTVB5RnhuWkU3Z253ZEY3Y01aeUlKbnpQQVNoc2F1VUE5Q3Z0enJaSV9hQ3BFVnVPS2M1THBic1c2UjV0QXU1MWozN05aNTRHYWxUelJCeDhxaFl6ZnNEQW01UzY3RUZ6YWRJMGJ1Z3MyT3FCMzg3TENSY25iNHhEWk5VSDEtcg?oc=5",
+"source": "Arabian Business",
+"category": "Developer news",
+"published": "2026-12-22T23:25+04:00",
+"first_seen": "2026-12-23",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"64f71fae2d01": {
+"id": "64f71fae2d01",
+"title": "Dubai unveils New Year transit plans and Downtown closures",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGFZMWZRcnlQbi1sRHctLURSUmJBcEIyQVM4ckpDWTVmc0I3V2NRaHVYSU92UkVvZzdSWWxHQXQ3dy1LVTFHcFNTa3BTbHpSaGxKMkRDRUg2UkpkTHZkdzliN3FZRDE1SldGMU1TUVNGZXE3WGl0WVZwVG9Wb1JQU2o4LWpyY1h2c2szMXRyb3U?oc=5",
+"source": "Dubai Week",
+"category": "Infrastructure",
+"published": "2026-12-22T19:02+04:00",
+"first_seen": "2026-12-23",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": "Dubai",
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"0f1198d26eb2": {
+"id": "0f1198d26eb2",
+"title": "Aldar Generates 5.5 Billion Dirhams From The Grounds Launch",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlU2NndZWUd4RndMT2l3OTdZd2h2ZkxaUEtNR25mdjZnY0RGMUN2YURyblRWVjdDaVNHcWxnQUUycGpmdXJXeXhKeXZ3OWFkSl9sUm4xaHhra01YaTJsZjJ3alR2el9pWW1sa3RuUUxHQ2tpcWhWUTdsV2dwN0lFRTRkUFVIRXpPWDVHZzUtdFdUbWQ0aVVnWkNpaXM4SmZvZGlJelhfTXltWXl1OUNLZFhiU3RwSUpzM1FYaW0yZDZEQ3ZXam1QLVR5QlJtTmFMeEwydHp0R2xvdndRUDlTYW9B?oc=5",
+"source": "صوت الإمارات",
+"category": "Developer news",
+"published": "2026-12-22T14:36+04:00",
+"first_seen": "2026-12-23",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": "The Grounds",
+"developer": "Aldar",
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
