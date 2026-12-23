@@ -496,6 +496,24 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Highlights key drivers of resident property buying decisions."
+  },
+  "873ae0cc5dbc": {
+   "relevant": true,
+   "headline": "Limitless Real Estate details Dubai property purchasing costs",
+   "summary": "The developer has released a comprehensive breakdown of all expenses involved in acquiring property locally. This guide helps buyers understand the total financial commitment required.",
+   "why": "Provides transparency on purchasing expenses for prospective buyers.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Informs buyers of standard purchasing costs without changing rules."
+  },
+  "4a6fda217f9a": {
+   "relevant": true,
+   "headline": "Indo-UAE Property Expo 2026 highlights international real estate investment",
+   "summary": "The upcoming event showcases growing cross-border real estate investment trends between India and the UAE. It emphasizes Dubai's strong appeal to global property buyers.",
+   "why": "Demonstrates strong international demand and cross-border investment interest.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Highlights market trends without altering regulations or buyer costs."
   }
  }
 }
