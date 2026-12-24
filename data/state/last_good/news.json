@@ -20,7 +20,7 @@
    "headline": "UAE Central Bank raises base rate to 4.15 percent",
    "summary": "Variable-rate mortgage holders and businesses will feel the immediate impact of the latest central bank rate increase. Meanwhile, savers stand to benefit from the higher base rate.",
    "why": "Directly increases the cost of borrowing for property buyers with variable-rate mortgages.",
-   "age_hours": 8.6,
+   "age_hours": 9.0,
    "topic": "Rates & mortgages"
   },
   {
@@ -41,7 +41,7 @@
    "headline": "Al Ghurair Development launches low-density project in Dubai South",
    "summary": "Al Ghurair Development has introduced a new residential project in Dubai South. It blends townhouse privacy with apartment convenience to meet rising demand.",
    "why": "It shows shifting supply trends toward low-density living in key growth corridors.",
-   "age_hours": 0.8,
+   "age_hours": 1.2,
    "topic": "Developer news"
   },
   {
@@ -60,7 +60,7 @@
    "headline": "RTA issues main tender for Dubai Metro Gold Line",
    "summary": "The RTA has officially issued the main tender for the AED 34 billion Dubai Metro Gold Line project.",
    "why": "Major transit expansions significantly boost nearby property values and community connectivity.",
-   "age_hours": 4.7,
+   "age_hours": 5.0,
    "topic": "gold line"
   },
   {
@@ -79,7 +79,7 @@
    "headline": "Jumeirah property market outlook highlights changing values",
    "summary": "An analysis examines how property values are shifting in Jumeirah, Dubai's original waterfront community. The forecast looks at trends leading into 2026.",
    "why": "It provides valuable pricing insights for prime waterfront property segments.",
-   "age_hours": 20.2,
+   "age_hours": 20.5,
    "topic": "Supply & market reports"
   },
   {
@@ -102,7 +102,7 @@
    "headline": "Bayut data reveals established areas dominate Dubai ultra-luxury villa market",
    "summary": "Bayut reports that traditional prime locations like Palm Jumeirah remain top choices for luxury buyers. Established communities continue to outperform newer areas.",
    "why": "It provides valuable market sentiment and performance data for luxury buyers and investors.",
-   "age_hours": 1.8,
+   "age_hours": 2.1,
    "topic": "Supply & market reports"
   },
   {
@@ -124,17 +124,17 @@
    "headline": "Indians seek Dubai real estate for tax benefits",
    "summary": "Indians are investing in Dubai property to benefit from lower taxes after relocating. This trend highlights the city's appeal for international tax planning.",
    "why": "It affects NRI buyer motivation and cross-border investment trends in Dubai.",
-   "age_hours": 7.1,
+   "age_hours": 7.4,
    "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
  "count_relevant": 9,
- "count_fetched": 406,
+ "count_fetched": 410,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-24T15:38+04:00",
- "saved_at": "2026-12-24T15:38+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2026-12-24T15:59+04:00",
+ "saved_at": "2026-12-24T15:59+04:00"
 }
