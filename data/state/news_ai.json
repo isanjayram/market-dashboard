@@ -1,249 +1,4 @@
 {
- "2026-12-22": {
-  "1ce81d47b8c8": {
-   "relevant": true,
-   "headline": "Emirates and Wasl Partner for New Cabin Crew Housing",
-   "summary": "Emirates teamed up with Wasl Group to build a residential complex for 6,000 crew members. The development in Wadi Al Safa 4 sits strategically between DXB and DWC airports.",
-   "why": "It increases residential development activity near major transport hubs.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Expands residential supply near key airport corridors."
-  },
-  "85dba7a95114": {
-   "relevant": true,
-   "headline": "Dubai Real Estate Sales Reach Dh379 Billion",
-   "summary": "The local property sector experiences renewed momentum as total sales figures climb to Dh379 billion.",
-   "why": "It reflects strong overall market performance and investor demand.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates robust market activity and strong investor confidence."
-  },
-  "2f95dca9172c": {
-   "relevant": true,
-   "headline": "UAE Golden Visa Offers Decade Residency for Investment",
-   "summary": "Investors can secure a 10-year UAE Golden Visa through a property investment valued at 2 million dirhams.",
-   "why": "It highlights visa incentives tied to property purchases.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Encourages high-value property investments from foreign buyers."
-  },
-  "ad56ff84cf39": {
-   "relevant": false,
-   "headline": "Fractional property ownership in the UAE: is it worth it?",
-   "summary": "restored",
-   "why": "Opinion and lifestyle pieces without breaking news are excluded.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Opinion piece with no direct market impact."
-  },
-  "dd2b7e24a037": {
-   "relevant": false,
-   "headline": "Gold Seed Real Estate Launches Spanish-Language Guide for U.S. Latinos Investing in Dubai",
-   "summary": "Gold Seed Real Estate releases a Spanish-language guide targeting U.S. Latino investors interested in Dubai property.",
-   "why": "Marketing guides and agency promotions are excluded.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Marketing material with no direct policy or market change."
-  },
-  "62827fde8f11": {
-   "relevant": true,
-   "headline": "Dubai Property Market Experiences Renewed Growth",
-   "summary": "The property sector in Dubai registers a fresh wave of growth and activity.",
-   "why": "It provides a broad economic indicator of sector health.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "General market observation with limited new transactional data."
-  },
-  "23330d1f9236": {
-   "relevant": true,
-   "headline": "Sharjah Ruler Introduces New Abandoned Property Law",
-   "summary": "The ruler of Sharjah has enacted new legislation concerning lost and abandoned items. The legal framework establishes formal procedures for handling such property.",
-   "why": "It sets clear legal protocols for property management within the region.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes property handling regulations and legal compliance requirements."
-  },
-  "89cffc1a65c3": {
-   "relevant": true,
-   "headline": "US Dollar Surges Near 21-Month High Ahead of Inflation Data",
-   "summary": "The dollar climbed as markets priced in high probabilities of a Federal Reserve rate hike. Investors are closely watching upcoming inflation figures to gauge future monetary policy.",
-   "why": "Global currency and interest rate shifts directly influence pegged UAE mortgage costs.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Affects borrowing costs and mortgage pricing for property buyers."
-  },
-  "a65246280554": {
-   "relevant": false,
-   "headline": "Fitch Projects Qatar Economy to Grow Significantly",
-   "summary": "Fitch Ratings forecasts rapid economic expansion for Qatar through 2028. This growth is driven by easing geopolitical tensions and increased hydrocarbon production.",
-   "why": "The news focuses on macroeconomic forecasts for Qatar rather than UAE real estate.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides broader regional economic growth data."
-  },
-  "f13f6a1d86d1": {
-   "relevant": true,
-   "headline": "Aldar Generates $1.36 Billion at Dubai Project Launch",
-   "summary": "Aldar achieved massive sales figures during the debut of its new Dubai development. Buyer demand prompted the release of additional residential units.",
-   "why": "It highlights strong investor demand and capital absorption in the Dubai property market.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Indicates strong market sentiment and high developer absorption."
-  },
-  "cd3d96cf1e34": {
-   "relevant": true,
-   "headline": "Aldar Sells Dh5.5 Billion at New Dubai Project",
-   "summary": "Abu Dhabi developer Aldar recorded billions in home sales during the launch of The Grounds. High demand led to the release of extra units beyond the initial offering.",
-   "why": "It demonstrates robust buyer appetite and liquidity in the local property sector.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Reflects strong investor confidence and significant primary market sales."
-  },
-  "2fb4aa9e9c94": {
-   "relevant": false,
-   "headline": "GCC Round-up Features Sharjah Law and Museum Updates",
-   "summary": "A lifestyle roundup details recent regional developments including new Sharjah property regulations and cultural attractions. The compilation highlights five notable updates from across the GCC.",
-   "why": "It is a general lifestyle roundup without specific actionable real estate news.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Offers general regional highlights rather than direct property insights."
-  },
-  "ce833af51475": {
-   "relevant": false,
-   "headline": "World Realty Congress Honors UAE Real Estate Leaders",
-   "summary": "The event celebrated prominent figures influencing the future direction of the domestic property sector. Industry leaders gathered to discuss upcoming trends for the next decade.",
-   "why": "It covers an industry awards event rather than actionable market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Focuses on celebrations and leadership recognition without market changes."
-  },
-  "b59ae72f6264": {
-   "relevant": true,
-   "headline": "Dubai Developer Azizi Explores $900 Million Financing",
-   "summary": "Azizi Developments is reportedly looking into substantial funding options to support its pipeline. The move involves raising significant capital for ongoing projects.",
-   "why": "Large developer financing rounds indicate upcoming project liquidity and expansion plans.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Reflects corporate funding strategy rather than immediate market changes."
-  },
-  "fb85058d1f5d": {
-   "relevant": true,
-   "headline": "Wasl and Emirates Partner for Crew Housing",
-   "summary": "Wasl Group and Emirates Group will build a residential community for six thousand cabin crew members. This project adds significant housing capacity to the local market.",
-   "why": "It increases residential supply for aviation personnel in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands local residential supply."
-  },
-  "7edd98cdd5a6": {
-   "relevant": true,
-   "headline": "Dubai Glydways Trial Shows Positive Results",
-   "summary": "The RTA reports zero accidents and a ninety-eight percent user recommendation rate for the trial. This transport initiative could enhance connectivity across the city.",
-   "why": "Improves urban transport infrastructure, boosting surrounding property appeal.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Enhances transport connectivity."
-  },
-  "cb7e1c3e0c3a": {
-   "relevant": true,
-   "headline": "New Beachfront Resort Planned for Al Reem",
-   "summary": "Abu Dhabi is welcoming a brand new beachfront residential resort development on Al Reem Island. This project expands luxury housing options in the capital.",
-   "why": "Increases luxury property supply in Abu Dhabi.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expands regional luxury supply."
-  },
-  "b7311e768e1c": {
-   "relevant": true,
-   "headline": "Master Plan Finished for Dubai Villa Project",
-   "summary": "SSH has successfully finalized the master plan for H and H's new villa community. The development will feature six hundred ninety residential units in Dubai.",
-   "why": "Advances a major new residential supply pipeline.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Advances new housing supply."
-  },
-  "0f1198d26eb2": {
-   "relevant": true,
-   "headline": "Aldar Generates 5.5 Billion Dirhams From The Grounds Launch",
-   "summary": "Aldar Real Estate achieved massive sales figures following the unveiling of its new Dubai project. The strong buyer uptake highlights continued robust demand in the local property market.",
-   "why": "It shows strong developer sales performance and high investor appetite in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Indicates strong developer sales and robust buyer demand."
-  },
-  "d024dd1c101c": {
-   "relevant": true,
-   "headline": "UAE Non-Oil Trade Nears 816 Billion Dirhams in 2026",
-   "summary": "The UAE economy displayed strong resilience amid global volatility by driving growth in non-oil sectors. This economic diversification supports long-term stability and investor confidence in the region.",
-   "why": "Broader economic strength underpins overall real estate market sentiment.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Broader economic resilience supports general market sentiment."
-  },
-  "f460a31442e1": {
-   "relevant": true,
-   "headline": "Emirates Airline Develops Six Residential Towers for Crew",
-   "summary": "The airline is planning to construct six new residential buildings in Dubai specifically for cabin crew housing. This project adds specialized residential inventory to the local real estate landscape.",
-   "why": "It directly impacts local residential supply and corporate real estate activity.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Adds specialized residential inventory for corporate housing."
-  },
-  "b14ede51dbf3": {
-   "relevant": false,
-   "headline": "Kazakhstan Joins CBUAE Digital Currency Platform",
-   "summary": "The central banks of the UAE and Kazakhstan signed an agreement for digital currency cooperation. The Jisr platform facilitates cross-border settlements using central bank digital currencies.",
-   "why": "It focuses on interbank digital currency systems rather than direct property financing.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Relates to central bank digital currency infrastructure."
-  },
-  "4543bf61a0bf": {
-   "relevant": false,
-   "headline": "Central Bank RTGS System Aims to Accelerate Transfers",
-   "summary": "The UAE Central Bank is implementing a new real-time gross settlement system to improve transfer speeds. This upgrade enhances overall banking efficiency across the financial sector.",
-   "why": "It concerns general banking infrastructure rather than mortgages or property transactions.",
-   "category": "Rates & mortgages",
-   "impact": "Low",
-   "impact_reason": "Focuses on general banking settlement infrastructure speeds."
-  },
-  "d4a3d9180dbe": {
-   "relevant": false,
-   "headline": "Sharjah introduces new lost property law",
-   "summary": "Sharjah has implemented a fresh legislation requiring found items to be handed over within 48 hours. The update sets clear protocols for managing misplaced belongings across the emirate.",
-   "why": "The new regulation concerns general lost property procedures rather than real estate, mortgages, or the property market.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "No direct effect on the property market."
-  },
-  "1865a3e680e4": {
-   "relevant": false,
-   "headline": "World Realty Congress 2026 Celebrates UAE Property Leaders",
-   "summary": "The upcoming congress will honor leaders shaping the next decade of the property sector.",
-   "why": "This is an event celebration with no direct impact on market fundamentals.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Industry event with no direct market impact."
-  },
-  "af5760230850": {
-   "relevant": false,
-   "headline": "Indo-UAE Property Expo Draws Huge Crowds in Dubai",
-   "summary": "NKN Media hosted an exhibition featuring twenty-three exhibitors and over fifteen hundred visitors.",
-   "why": "This is a standard promotional property expo lacking significant market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Promotional expo with no policy changes."
-  },
-  "3816a4180d0c": {
-   "relevant": true,
-   "headline": "Dubai Property Market Expected to Surge in 2027",
-   "summary": "The market anticipates a strong performance by 2027 as supply tightens and investor sophistication grows.",
-   "why": "Market outlook and supply dynamics directly influence buyer and investor sentiment.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Supply tightening influences long-term buyer sentiment."
-  }
- },
  "2026-12-23": {
   "41c678e9dc76": {
    "relevant": true,
@@ -514,6 +269,134 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Highlights market trends without altering regulations or buyer costs."
+  }
+ },
+ "2026-12-24": {
+  "5155fa490a73": {
+   "relevant": true,
+   "headline": "Gold rises slightly as US Federal Reserve rate hike odds grow",
+   "summary": "Spot gold increased by 0.4 percent to $3,638.03 per ounce. However, it still faces a weekly loss due to growing expectations of Federal Reserve rate hikes.",
+   "why": "Global interest rate expectations directly influence borrowing costs and mortgage pricing in the UAE.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Shifts global interest rate expectations and influences local borrowing."
+  },
+  "4113bce7b420": {
+   "relevant": true,
+   "headline": "UAE Central Bank raises base rate to 4.15 percent",
+   "summary": "Variable-rate mortgage holders and businesses will feel the immediate impact of the latest central bank rate increase. Meanwhile, savers stand to benefit from the higher base rate.",
+   "why": "Directly increases the cost of borrowing for property buyers with variable-rate mortgages.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Directly raises borrowing costs for property mortgages."
+  },
+  "a379390466bc": {
+   "relevant": true,
+   "headline": "Aldar generates Dh5.5bn from new Dubai project sales",
+   "summary": "Aldar secured Dh5.5 billion in home sales from its newly launched Dh30 billion development in Dubai.",
+   "why": "Demonstrates strong developer sales and robust buyer demand for large-scale Dubai projects.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong developer sales performance and market demand."
+  },
+  "eb1fa8479675": {
+   "relevant": true,
+   "headline": "RTA issues main tender for Dubai Metro Gold Line",
+   "summary": "The RTA has officially issued the main tender for the AED 34 billion Dubai Metro Gold Line project.",
+   "why": "Major transit expansions significantly boost nearby property values and community connectivity.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Major transport infrastructure development boosts surrounding property values."
+  },
+  "7239b0bbb067": {
+   "relevant": false,
+   "headline": "Institutional Investment in India: Commercial vs Residential Real Estate",
+   "summary": "This article discusses institutional investment trends between commercial and residential real estate sectors in India.",
+   "why": "The topic focuses on India rather than the UAE property market.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Irrelevant geography for Dubai real estate agents."
+  },
+  "6b74a0bcf44f": {
+   "relevant": false,
+   "headline": "The Best Residential Towers in Dubai Marina",
+   "summary": "An overview highlighting the top residential towers located in the Dubai Marina area.",
+   "why": "This is a lifestyle piece containing no new market news or data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lifestyle piece with no new market news."
+  },
+  "61679777c0fe": {
+   "relevant": false,
+   "headline": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year",
+   "summary": "An analysis outlining six key trends for buyers and sellers to monitor in the Dubai property market next year.",
+   "why": "This is an agent opinion piece containing no hard news updates.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Agent opinion piece containing no breaking news."
+  },
+  "a36cf49d8d62": {
+   "relevant": false,
+   "headline": "RTA carries out 1,240 inspections of delivery drivers in Dubai",
+   "summary": "The RTA conducted 1,240 inspections of delivery drivers across Dubai and issued 300 violations.",
+   "why": "Delivery regulations do not impact property, mortgages, or real estate development.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Unrelated to real estate, mortgages, or property regulation."
+  },
+  "f3e5d2a29b01": {
+   "relevant": true,
+   "headline": "Indians seek Dubai real estate for tax benefits",
+   "summary": "Indians are investing in Dubai property to benefit from lower taxes after relocating. This trend highlights the city's appeal for international tax planning.",
+   "why": "It affects NRI buyer motivation and cross-border investment trends in Dubai.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Shifts buyer demographics slightly without altering market fundamentals."
+  },
+  "f43d5ace5140": {
+   "relevant": false,
+   "headline": "Dubai attracts global luxury property investors",
+   "summary": "Dubai has emerged as a major global magnet for high-end real estate investors.",
+   "why": "The article is a general lifestyle piece with no specific news or data.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Contains no actionable market news."
+  },
+  "d73e074f1b20": {
+   "relevant": false,
+   "headline": "Leak exposes luxury Dubai properties linked to Ukrainians",
+   "summary": "A data leak reveals luxury Dubai real estate owned by Ukrainians facing corruption charges.",
+   "why": "It is an investigative crime report rather than real estate market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Relates to crime investigations rather than property market changes."
+  },
+  "f185baebcdb3": {
+   "relevant": true,
+   "headline": "Jumeirah property market outlook highlights changing values",
+   "summary": "An analysis examines how property values are shifting in Jumeirah, Dubai's original waterfront community. The forecast looks at trends leading into 2026.",
+   "why": "It provides valuable pricing insights for prime waterfront property segments.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Offers useful valuation insights for prime waterfront areas."
+  },
+  "5a70eae4f26b": {
+   "relevant": false,
+   "headline": "Shah Rukh Khan owns luxury Dubai villa Jannat",
+   "summary": "Actor Shah Rukh Khan owns an 8,500 square foot Dubai villa named Jannat. The property includes six bedrooms and a private pool.",
+   "why": "It is a celebrity lifestyle piece containing no property market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Celebrity trivia with zero impact on real estate."
+  },
+  "ecc78c08c91b": {
+   "relevant": false,
+   "headline": "Entrepreneur discusses Dubai crypto and real estate",
+   "summary": "An entrepreneur reflects on Dubai's global appeal and the connection between crypto and property.",
+   "why": "It is an opinion piece featuring broad commentary rather than concrete news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Provides general commentary instead of actionable market data."
   }
  }
 }

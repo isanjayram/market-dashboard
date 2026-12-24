@@ -4764,5 +4764,54 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"eb1fa8479675": {
+"id": "eb1fa8479675",
+"title": "RTA issues main tender for Dubai Metro Gold Line",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGhzN3Q3aXhxbmVMMkJhUGs2Mnl6SlJLOWp0M1RMczhrZkU2MXpQMFU3WUNRUWRXOVVlX3pnRGFkQVBGSkpHNk5ROTRGd2hjd3hVaEFnYWd4OWh3OEJqTzRfNzlQRUdZcXRlSW5XOThfSUpmSDIxSTBxQ0U3NGJZMjVmVnpzY2V4bDBLOGgyZHJ6RDUyc3A0Xy1sRnFIMmhqaGVneVpOMDVtVGRySm9RTkN4SnV0WS1JV2JsaTgydw?oc=5",
+"source": "Construction Business News Middle East",
+"category": "Infrastructure",
+"published": "2026-12-24T10:57+04:00",
+"first_seen": "2026-12-24",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Gold Line",
+"status": "approved 22 Apr 2026; due 9 Sep 2032 (18 stations, underground)",
+"source": "Dubai Media Office",
+"url": "https://www.mediaoffice.ae/en/news/2026/april/22-04/mohammed-bin-rashid-approves-dubai-metro-gold-line"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"ba0ff029f231": {
+"id": "ba0ff029f231",
+"title": "Aldar sells 1,575 homes worth AED 5.5 billion at launch",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQcXI4V0tfQkNXbG5CUVR2eVpSZUVsVGlKbEdGUllHelJNUmJ3RXNFZEFCeUlGN1pGVmt0c3p2dUhZdnVfb2N4ZnNlekx1OFUwZnJFWlkwdE9LS2k1QUxUSWRJSkFUQnN2d3pRckFn?oc=5",
+"source": "Global Brands Magazine",
+"category": "Developer news",
+"published": "2026-12-23T09:27+04:00",
+"first_seen": "2026-12-24",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": "Aldar",
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
