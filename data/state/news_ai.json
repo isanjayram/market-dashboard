@@ -397,6 +397,24 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Provides general commentary instead of actionable market data."
+  },
+  "0f1198d26eb2": {
+   "relevant": true,
+   "headline": "Aldar achieves 5.5 billion dirhams in Dubai sales",
+   "summary": "Aldar Real Estate brought in 5.5 billion dirhams during the official debut of The Grounds project in Dubai.",
+   "why": "This shows strong buyer demand and high sales volumes for major new developer launches in the city.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong developer sales performance and market demand."
+  },
+  "75ac13137ddb": {
+   "relevant": false,
+   "headline": "World Realty Congress 2026 celebrates leaders shaping UAE real estate",
+   "summary": "The World Realty Congress 2026 concluded its event by honoring industry leaders at an annual awards gala in Dubai.",
+   "why": "Awards events and ceremonies do not provide actionable market data or impact property prices and regulations.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Industry awards have no direct market impact."
   }
  }
 }
