@@ -231,5 +231,19 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "38783bcaf4ea",
+"headline": "Al Ghurair Development launches low-density project in Dubai South",
+"summary": "Al Ghurair Development has introduced a new residential project in Dubai South. It blends townhouse privacy with apartment convenience to meet rising demand.",
+"why": "It shows shifting supply trends toward low-density living in key growth corridors.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+"published": "2026-12-24T14:49+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "New community launch increases supply options.",
+"watch": true,
+"topic": "Developer news"
 }
 ]

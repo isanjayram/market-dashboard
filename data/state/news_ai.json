@@ -415,6 +415,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Industry awards have no direct market impact."
+  },
+  "38783bcaf4ea": {
+   "relevant": true,
+   "headline": "Al Ghurair Development launches low-density project in Dubai South",
+   "summary": "Al Ghurair Development has introduced a new residential project in Dubai South. It blends townhouse privacy with apartment convenience to meet rising demand.",
+   "why": "It shows shifting supply trends toward low-density living in key growth corridors.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "New community launch increases supply options."
+  },
+  "e38a5908bd3b": {
+   "relevant": false,
+   "headline": "Mt K Kapital and Marubeni Launch $450 Million Real Estate Investment Fund in India",
+   "summary": "Mt K Kapital and Marubeni have launched a $450 million real estate investment fund in India.",
+   "why": "This news concerns an international fund based in India rather than the Dubai property market.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Outside the Dubai real estate market."
+  },
+  "a163e45a843b": {
+   "relevant": true,
+   "headline": "Bayut data reveals established areas dominate Dubai ultra-luxury villa market",
+   "summary": "Bayut reports that traditional prime locations like Palm Jumeirah remain top choices for luxury buyers. Established communities continue to outperform newer areas.",
+   "why": "It provides valuable market sentiment and performance data for luxury buyers and investors.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Offers market insights without altering costs or regulations."
+  },
+  "2d599b3ee253": {
+   "relevant": false,
+   "headline": "Dubai’s Rental Market highlights importance of long-term property performance",
+   "summary": "Arabian Gulf Properties emphasizes the importance of long-term property performance in Dubai's rental market.",
+   "why": "This is an opinion piece with no concrete market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General commentary lacking specific market data."
   }
  }
 }
