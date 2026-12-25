@@ -289,6 +289,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "General market forecast without immediate actionable news."
+  },
+  "93730694d77a": {
+   "relevant": true,
+   "headline": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
+   "summary": "Dubai RTA has implemented a short-term traffic diversion along a key stretch of Sheikh Mohammed bin Zayed Road. Motorists should anticipate minor delays in the area.",
+   "why": "It affects accessibility and commuting routes near Dubai communities.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Affects regional accessibility and daily commuting times."
+  },
+  "d2592708d35d": {
+   "relevant": true,
+   "headline": "Aldar Properties achieves AED 5.5 billion sales for Dubai Grounds project",
+   "summary": "Aldar Properties generated AED 5.5 billion in sales from the initial launch of its new Dubai residential development, the Grounds project. This reflects strong ongoing demand for master-planned communities in the emirate.",
+   "why": "It highlights robust investor demand and developer performance in Dubai.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Indicates strong buyer appetite and high developer sales volumes."
+  },
+  "80a5358c9989": {
+   "relevant": true,
+   "headline": "New Dubai laws introduced to regulate landlord-tenant relations and rental disputes",
+   "summary": "The Ruler of Dubai has enacted two new legislative decrees focusing on rental dispute resolution and landlord-tenant dynamics. These rules aim to provide clearer legal frameworks for the local leasing market.",
+   "why": "It directly impacts rental regulations and tenant-landlord legal obligations.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly alters legal rights and dispute processes for landlords."
+  },
+  "bccf19a9b621": {
+   "relevant": true,
+   "headline": "New legislation issued to further regulate Dubai rental sector",
+   "summary": "Two newly enacted laws aim to reshape the oversight of Dubai's rental market and dispute frameworks. The updates provide refreshed governance for leasing contracts.",
+   "why": "It governs the legal framework for Dubai property rentals.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Modifies core legal structures governing Dubai leasing agreements."
   }
  }
 }

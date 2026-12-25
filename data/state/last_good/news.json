@@ -1,8 +1,80 @@
 {
  "top": [
   {
+   "id": "80a5358c9989",
+   "title": "Sheikh Mohammed issues new laws governing Dubai rental disputes, landlord-tenant relations",
+   "link": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-25T14:29+04:00",
+   "tags": [
+    "Government",
+    "Property",
+    "Living-Housing"
+   ],
+   "teaser": "Dubai: In his capacity as Ruler of Dubai, His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice-President and Prime Minister of the UAE, has issued two laws governing rental disputes and the relationship between landlords and tenants in the emirate. Law No. (25) of 2026 concerns the Rental Disputes Center in Dubai, while Law No. (31) of 2026 amends certain provisions of Law No. (26) of 2007 reg",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly alters legal rights and dispute processes for landlords.",
+   "watch": false,
+   "also": [
+    "Gulf News",
+    "www.wam.ae",
+    "ARN News Centre"
+   ],
+   "headline": "New Dubai laws introduced to regulate landlord-tenant relations and rental disputes",
+   "summary": "The Ruler of Dubai has enacted two new legislative decrees focusing on rental dispute resolution and landlord-tenant dynamics. These rules aim to provide clearer legal frameworks for the local leasing market.",
+   "why": "It directly impacts rental regulations and tenant-landlord legal obligations.",
+   "age_hours": 0.6,
+   "topic": "Regulation & fees"
+  },
+  {
+   "id": "bccf19a9b621",
+   "title": "Mohammed bin Rashid issues two new laws regulating Dubai\u2019s rental market",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVRpZk5ic3N0RU5jYXZxRGtFYTRvVGVhdmJ0dE12UkI2dGRiTDBzckQtbDlKWVU3U3ZZLV9ZOVVkdGstS0tneVpWS1dTQ000ZkVCRHM5NGctQmtHTEFMZVV6d0oyQUxSOXhOS1FpVW1jb1FaSGl5dDZZdXJ5X295c3A4YTE0d2JPbUFCamIzOXJxdy1HckdVZlgySU1YOVB1NGlZV29GeEhXdE160gHHAUFVX3lxTE11YnFuVzRzQ25MTzNoZ05kSG5PZ2FjVVZ3YWZ5RmhtRFVPeXdZVmw4Vm1GV240Y0ZBNF9QdmpVcnM3bV9zN2pfSV9vSjlaRkJLWHVWbmdrNXN6S3VncU56S1I0ZVJOMzVFVmNJUkdGRmtrMFp3UE1fZFRSZ1c3N3RtMVNwS1Ywd090SHF5bTEtNHFUMGdGeHY1ZmVONmQzUF9UYmZzM2t5bWRxczN0TzY4ZmdrSS1CYUJwNVBzbnJUeU5yYU9tMlk?oc=5",
+   "source": "Emirates 24|7",
+   "kind": "search",
+   "published": "2026-12-25T14:09+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Modifies core legal structures governing Dubai leasing agreements.",
+   "watch": false,
+   "also": [
+    "Emirates 24|7"
+   ],
+   "headline": "New legislation issued to further regulate Dubai rental sector",
+   "summary": "Two newly enacted laws aim to reshape the oversight of Dubai's rental market and dispute frameworks. The updates provide refreshed governance for leasing contracts.",
+   "why": "It governs the legal framework for Dubai property rentals.",
+   "age_hours": 1.0,
+   "topic": "Regulation & fees"
+  },
+  {
+   "id": "93730694d77a",
+   "title": "Dubai RTA announces temporary traffic diversion on Sheikh Mohammed bin Zayed Road",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDdKSk5GanI1QUNwTllDazhkVlFFWENOMmpqQU9wcWgtTGNGMHRCRk1rTkFKaHBRb2FONmYxZjltUDZZSzYwRlpqRnJubDJCS2RuN0ZvX1FVYnJmZ2FET013SWxacER3MFFmTTBybGdEdG84T3pTOVdrQ3BtLTBoRTRNcGM5QWpzUklYUHhMV01tN3VPZm04aHBKT2lGcEx6TUtIWklKWDFVaVFSMlBlTmhFS2FudV9LNHfSAdQBQVVfeXFMUFhSeWtUb3huWnliaGRSMXJxaWVMM3h3bkkxOFFxUmotbjZoUTNrQ2dzZDFrN1EtanMyY3k0bFBqOXVMQ3o0bFNuRG9MQkYwamY4QmJ6MzByZlNCenFBOVQyWGxGbHNXdXpEV3dLSFp1STM2MXM4bXlFTnE5V0s4dlV0Ri00THhqalcyMG9sbG53VG9hbEZGclROcExtajBkT2R4Zk5kLTVKamo1Z2c1MXgza2pLOXhsVXp2ekFibHh0TERRWHQ5MGZhZGpzdzk4N1UyYnU?oc=5",
+   "source": "Emirates 24|7",
+   "kind": "search",
+   "published": "2026-12-25T14:14+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Affects regional accessibility and daily commuting times.",
+   "watch": false,
+   "also": [
+    "Emirates 24|7"
+   ],
+   "headline": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
+   "summary": "Dubai RTA has implemented a short-term traffic diversion along a key stretch of Sheikh Mohammed bin Zayed Road. Motorists should anticipate minor delays in the area.",
+   "why": "It affects accessibility and commuting routes near Dubai communities.",
+   "age_hours": 0.9,
+   "topic": "Infrastructure"
+  },
+  {
    "id": "8a6cd39c6fc4",
-   "title": "Etihad Rail boosts access to Liwa International Festival with special timetable",
+   "title": "Etihad Rail keeps visitors moving as Liwa International Festival heads into its final week with special timetable",
    "link": "https://gulfnews.com/uae/abu-dhabi/etihad-rail-boosts-access-to-liwa-international-festival-with-special-timetable-1.500795923",
    "source": "Gulf News",
    "kind": "outlet",
@@ -10,7 +82,7 @@
    "tags": [
     "Abu Dhabi"
    ],
-   "teaser": "Abu Dhabi: Etihad Rail is making it easier for visitors to reach Al Dhafra Region, introducing a special timetable for the Liwa International Festival with eight daily services between Abu Dhabi, Madinat Zayed and Liwa stations. The dedicated schedule, with four outbound and four return trips, started on December 10, a day before the festival opened. The event continues until January 2, 2027. The ",
+   "teaser": "Abu Dhabi: Etihad Rail is making it easier for visitors to reach Al Dhafra Region, introducing a special timetable for the Liwa International Festival with eight daily services between Abu Dhabi, Madinat Zayed and Liwa stations. With the festival entering its final week, there is still plenty in store before it closes on January 2, 2027. The Tal Moreeb car championship, is set to bring the event t",
    "category": "Infrastructure",
    "impact": "Medium",
    "impact_reason": "Improves regional transport connectivity and accessibility.",
@@ -18,29 +90,8 @@
    "headline": "Etihad Rail introduces special timetable for Liwa International Festival",
    "summary": "Etihad Rail now offers eight daily train services connecting Abu Dhabi, Madinat Zayed, and Liwa. This schedule improves regional accessibility during the festival.",
    "why": "Transport connectivity enhancements influence regional accessibility and long-term infrastructure value.",
-   "age_hours": 0.4,
+   "age_hours": 2.0,
    "topic": "etihad rail"
-  },
-  {
-   "id": "55ac3a6f4112",
-   "title": "Dubai commuters to help redesign spaces around Metro, marine transport stations",
-   "link": "https://gulfnews.com/uae/transport/dubai-commuters-to-help-redesign-spaces-around-metro-marine-transport-stations-1.500795790",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-25T10:06+04:00",
-   "tags": [
-    "Transport"
-   ],
-   "teaser": "Dubai: Dubai\u2019s Roads and Transport Authority (RTA) has launched \u2018Shape this Place\u2019, a community initiative that gives public transport users and residents a direct role in designing and developing spaces around the emirate\u2019s transport facilities. More than 1,000 participants at Al Garhoud Metro Station and Al Ghubaiba Marine Transport Station have contributed over 10,000 design priorities and prop",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances local community infrastructure and public spaces.",
-   "watch": false,
-   "headline": "RTA launches community initiative to redesign transport hubs",
-   "summary": "Dubai residents can now participate in shaping public spaces around local transport stations. Over one thousand people have already contributed ideas at Al Garhoud.",
-   "why": "It improves neighborhood infrastructure and accessibility around transit nodes.",
-   "age_hours": 3.4,
-   "topic": "metro"
   },
   {
    "id": "84af26052aef",
@@ -63,31 +114,27 @@
    "headline": "Key trends projected to shape Dubai property market in 2027",
    "summary": "Market analysts outline the primary trends and factors expected to influence the Dubai real estate sector through 2027.",
    "why": "It provides strategic foresight for upcoming industry conditions.",
-   "age_hours": 21.2,
-   "topic": "Supply & market reports",
-   "more": 1
+   "age_hours": 22.8,
+   "topic": "Supply & market reports"
   },
   {
-   "id": "d8b69095f574",
-   "title": "UAE property market set for more disciplined growth in 2027, says expert",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVA5MjRxRjNWNW1FZUtTR3FRRlN1ZllPdEtGSF9TNFZRSFFpSUw1ZWRXZXdHWVVvMEI4dWYwWEItVjFIVGNDWnJDVUxFT1pvcTRQM3JRbm1iTk53S3dGcS1sOVRNaFNnbUpieFR1LXRpX1RqbmVjUXktS2VvdmhaR0hHbm8wMWludWFEYnhtZ28yRHBmcGU5bGxyM2ZuWjZlalY0bDJyZTZqUFE?oc=5",
-   "source": "TradeArabia",
+   "id": "d2592708d35d",
+   "title": "Aldar Properties records AED 5.5 billion in sales from launch of Grounds residential project in Dubai",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVdINTBfV0prS1JPYVRrX3Q5bjljeTJHWmFKNWxqRHVGMVdXREZWRjA4YW5weFB3R2VvLTBicnhxdHJtWWUwMHUtTnY4UHVmcDJqUXZ1WXJPQ3o1WkhYazVsV2xrRHVKMnVrNWFnX2pNOW42eXdaRlJSdW0yejcxcFV4MFFSTThrU2xvOURycjJCcHFTWVI3bUtrZThqLWgxdVVxR2J0WWJYYlBndXNMdE1HZGpaeEpYOG43ZVBWeHluRGVybkpGbmpTSEtRSDBtOWZrUXo2SGZtZnctZmtBSjN0Y2NUOXY1?oc=5",
+   "source": "PropNewsTime",
    "kind": "search",
-   "published": "2026-12-24T13:41+04:00",
+   "published": "2026-12-25T14:00+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Supply & market reports",
+   "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "Shapes investor sentiment and long-term market expectations.",
+   "impact_reason": "Indicates strong buyer appetite and high developer sales volumes.",
    "watch": false,
-   "also": [
-    "TradeArabia"
-   ],
-   "headline": "Expert predicts disciplined growth for UAE property market in 2027",
-   "summary": "Industry experts forecast a more regulated and disciplined growth trajectory for the UAE real estate sector in 2027.",
-   "why": "It provides macro-level sentiment regarding future market maturity.",
-   "age_hours": 23.9,
-   "topic": "Supply & market reports"
+   "headline": "Aldar Properties achieves AED 5.5 billion sales for Dubai Grounds project",
+   "summary": "Aldar Properties generated AED 5.5 billion in sales from the initial launch of its new Dubai residential development, the Grounds project. This reflects strong ongoing demand for master-planned communities in the emirate.",
+   "why": "It highlights robust investor demand and developer performance in Dubai.",
+   "age_hours": 1.1,
+   "topic": "aldar"
   },
   {
    "id": "51b2378d2019",
@@ -108,7 +155,7 @@
    "headline": "Details on UAE Golden Visa costs and property thresholds",
    "summary": "An overview details official fees, property investment minimums, and family pricing for the UAE Golden Visa in 2027.",
    "why": "It affects investor residency eligibility and property purchase thresholds.",
-   "age_hours": 6.4,
+   "age_hours": 8.0,
    "topic": "golden visa"
   },
   {
@@ -127,7 +174,7 @@
    "headline": "Dubai developers request air taxi stops at new projects",
    "summary": "According to the RTA, several property developers in Dubai are expressing interest in integrating air taxi stops within their developments.",
    "why": "It introduces futuristic transit amenities for upcoming properties.",
-   "age_hours": 7.5,
+   "age_hours": 9.1,
    "topic": "Infrastructure"
   },
   {
@@ -146,17 +193,17 @@
    "headline": "Azizi chairman denies seeking $900 million for project completion",
    "summary": "The chairman of Azizi has formally refuted allegations that the company requested $900 million in funding to finish its developments.",
    "why": "It clarifies the financial standing of a prominent local developer.",
-   "age_hours": 21.1,
+   "age_hours": 22.7,
    "topic": "Developer news"
   }
  ],
  "window_hours": 24,
- "count_relevant": 10,
- "count_fetched": 395,
+ "count_relevant": 11,
+ "count_fetched": 387,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-25T13:32+04:00",
- "saved_at": "2026-12-25T13:32+04:00"
+ "as_of": "2026-12-25T15:06+04:00",
+ "saved_at": "2026-12-25T15:06+04:00"
 }
