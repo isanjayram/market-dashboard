@@ -2,7 +2,7 @@
  "top": [
   {
    "id": "224c58b55a89",
-   "title": "Dubai mandates registered leases, three-month eviction notices under new rental law",
+   "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
    "source": "Khaleej Times",
    "kind": "search",
@@ -16,9 +16,9 @@
    "headline": "Dubai introduces new rental law mandating registered leases and notices",
    "summary": "The updated regulation requires formal lease registration and three-month eviction notices. This brings more structure to landlord-tenant relations across the emirate.",
    "why": "It directly changes legal compliance requirements for renting properties in Dubai.",
-   "age_hours": 0.4,
+   "age_hours": 0.6,
    "topic": "Regulation & fees",
-   "more": 2
+   "more": 3
   },
   {
    "id": "80a5358c9989",
@@ -39,13 +39,13 @@
    "watch": false,
    "also": [
     "Gulf News",
-    "www.wam.ae",
-    "ARN News Centre"
+    "ARN News Centre",
+    "Gulf Today"
    ],
    "headline": "New Dubai laws introduced to regulate landlord-tenant relations and rental disputes",
    "summary": "The Ruler of Dubai has enacted two new legislative decrees focusing on rental dispute resolution and landlord-tenant dynamics. These rules aim to provide clearer legal frameworks for the local leasing market.",
    "why": "It directly impacts rental regulations and tenant-landlord legal obligations.",
-   "age_hours": 1.1,
+   "age_hours": 1.4,
    "topic": "Regulation & fees"
   },
   {
@@ -67,7 +67,7 @@
    "headline": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
    "summary": "Dubai RTA has implemented a short-term traffic diversion along a key stretch of Sheikh Mohammed bin Zayed Road. Motorists should anticipate minor delays in the area.",
    "why": "It affects accessibility and commuting routes near Dubai communities.",
-   "age_hours": 1.4,
+   "age_hours": 1.6,
    "topic": "Infrastructure"
   },
   {
@@ -88,7 +88,7 @@
    "headline": "Etihad Rail introduces special timetable for Liwa International Festival",
    "summary": "Etihad Rail now offers eight daily train services connecting Abu Dhabi, Madinat Zayed, and Liwa. This schedule improves regional accessibility during the festival.",
    "why": "Transport connectivity enhancements influence regional accessibility and long-term infrastructure value.",
-   "age_hours": 2.5,
+   "age_hours": 2.7,
    "topic": "etihad rail"
   },
   {
@@ -112,7 +112,7 @@
    "headline": "Key trends projected to shape Dubai property market in 2027",
    "summary": "Market analysts outline the primary trends and factors expected to influence the Dubai real estate sector through 2027.",
    "why": "It provides strategic foresight for upcoming industry conditions.",
-   "age_hours": 23.3,
+   "age_hours": 23.5,
    "topic": "Supply & market reports"
   },
   {
@@ -131,7 +131,7 @@
    "headline": "Aldar Properties achieves AED 5.5 billion sales for Dubai Grounds project",
    "summary": "Aldar Properties generated AED 5.5 billion in sales from the initial launch of its new Dubai residential development, the Grounds project. This reflects strong ongoing demand for master-planned communities in the emirate.",
    "why": "It highlights robust investor demand and developer performance in Dubai.",
-   "age_hours": 1.6,
+   "age_hours": 1.8,
    "topic": "aldar"
   },
   {
@@ -153,7 +153,7 @@
    "headline": "Details on UAE Golden Visa costs and property thresholds",
    "summary": "An overview details official fees, property investment minimums, and family pricing for the UAE Golden Visa in 2027.",
    "why": "It affects investor residency eligibility and property purchase thresholds.",
-   "age_hours": 8.5,
+   "age_hours": 8.7,
    "topic": "golden visa"
   },
   {
@@ -172,7 +172,7 @@
    "headline": "Dubai developers request air taxi stops at new projects",
    "summary": "According to the RTA, several property developers in Dubai are expressing interest in integrating air taxi stops within their developments.",
    "why": "It introduces futuristic transit amenities for upcoming properties.",
-   "age_hours": 9.6,
+   "age_hours": 9.8,
    "topic": "Infrastructure"
   },
   {
@@ -191,17 +191,17 @@
    "headline": "Azizi chairman denies seeking $900 million for project completion",
    "summary": "The chairman of Azizi has formally refuted allegations that the company requested $900 million in funding to finish its developments.",
    "why": "It clarifies the financial standing of a prominent local developer.",
-   "age_hours": 23.2,
+   "age_hours": 23.4,
    "topic": "Developer news"
   }
  ],
  "window_hours": 24,
- "count_relevant": 14,
- "count_fetched": 391,
+ "count_relevant": 15,
+ "count_fetched": 392,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-25T15:36+04:00",
- "saved_at": "2026-12-25T15:36+04:00"
+ "as_of": "2026-12-25T15:50+04:00",
+ "saved_at": "2026-12-25T15:50+04:00"
 }

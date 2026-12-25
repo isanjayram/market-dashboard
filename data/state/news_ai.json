@@ -343,6 +343,15 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Alters compliance rules for rental market participants."
+  },
+  "6db86113156d": {
+   "relevant": true,
+   "headline": "Dubai landlords must provide three months' eviction notice",
+   "summary": "A new Dubai law requires landlords to give tenants a three-month notice prior to eviction. The Rental Disputes Centre can also issue immediate eviction orders in specific urgent cases.",
+   "why": "It introduces a mandatory notice period that directly alters legal obligations for Dubai landlords and tenants.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes legal notice requirements for Dubai rental properties."
   }
  }
 }
