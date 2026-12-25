@@ -325,6 +325,24 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Modifies core legal structures governing Dubai leasing agreements."
+  },
+  "224c58b55a89": {
+   "relevant": true,
+   "headline": "Dubai introduces new rental law mandating registered leases and notices",
+   "summary": "The updated regulation requires formal lease registration and three-month eviction notices. This brings more structure to landlord-tenant relations across the emirate.",
+   "why": "It directly changes legal compliance requirements for renting properties in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes legal obligations for landlords and tenants."
+  },
+  "64c40d1f9856": {
+   "relevant": true,
+   "headline": "Dubai implements stricter rental regulations for landlords and tenants",
+   "summary": "Authorities have enforced tighter rules governing the local rental market. These measures aim to organize leasing procedures more strictly.",
+   "why": "It alters the regulatory framework governing Dubai rental transactions.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Alters compliance rules for rental market participants."
   }
  }
 }
