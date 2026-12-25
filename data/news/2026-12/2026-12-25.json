@@ -163,5 +163,19 @@
 "impact_reason": "Educational content regarding existing transaction costs.",
 "watch": false,
 "topic": "Regulation & fees"
+},
+{
+"id": "8a6cd39c6fc4",
+"headline": "Etihad Rail introduces special timetable for Liwa International Festival",
+"summary": "Etihad Rail now offers eight daily train services connecting Abu Dhabi, Madinat Zayed, and Liwa. This schedule improves regional accessibility during the festival.",
+"why": "Transport connectivity enhancements influence regional accessibility and long-term infrastructure value.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/abu-dhabi/etihad-rail-boosts-access-to-liwa-international-festival-with-special-timetable-1.500795923",
+"published": "2026-12-25T13:08+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Improves regional transport connectivity and accessibility.",
+"watch": false,
+"topic": "etihad rail"
 }
 ]

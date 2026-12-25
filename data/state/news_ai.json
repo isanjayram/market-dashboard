@@ -262,6 +262,33 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Award event with no market impact"
+  },
+  "8a6cd39c6fc4": {
+   "relevant": true,
+   "headline": "Etihad Rail introduces special timetable for Liwa International Festival",
+   "summary": "Etihad Rail now offers eight daily train services connecting Abu Dhabi, Madinat Zayed, and Liwa. This schedule improves regional accessibility during the festival.",
+   "why": "Transport connectivity enhancements influence regional accessibility and long-term infrastructure value.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves regional transport connectivity and accessibility."
+  },
+  "beb671a81d30": {
+   "relevant": false,
+   "headline": "Best agents to sell luxury villas in Dubai",
+   "summary": "An editorial list naming top luxury real estate agents in Dubai for 2026.",
+   "why": "This is an agent opinion piece and promotional content without underlying news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Promotional agent opinion piece with no market data."
+  },
+  "282304168728": {
+   "relevant": false,
+   "headline": "Dubai property investment outlook for 2027",
+   "summary": "Predictions indicate Dubai will stay a major global property investment hub through 2027.",
+   "why": "This contains general market predictions and opinion without breaking news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market forecast without immediate actionable news."
   }
  }
 }

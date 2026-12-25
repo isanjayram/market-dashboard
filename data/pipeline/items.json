@@ -4884,5 +4884,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"8a6cd39c6fc4": {
+"id": "8a6cd39c6fc4",
+"title": "Etihad Rail introduces special timetable for Liwa International Festival",
+"link": "https://gulfnews.com/uae/abu-dhabi/etihad-rail-boosts-access-to-liwa-international-festival-with-special-timetable-1.500795923",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-25T13:08+04:00",
+"first_seen": "2026-12-25",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
