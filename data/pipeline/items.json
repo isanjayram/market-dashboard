@@ -4950,5 +4950,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"37285d9d394d": {
+"id": "37285d9d394d",
+"title": "New Metro lines, 72 bridges and flying taxis: How the UAE is building its future",
+"link": "https://gulfnews.com/uae/dubai/new-metro-lines-72-bridges-and-flying-taxis-how-the-uae-is-building-its-future-1.500796607",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-26T12:39+04:00",
+"first_seen": "2026-12-26",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
