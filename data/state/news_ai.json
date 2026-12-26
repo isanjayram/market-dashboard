@@ -1,186 +1,4 @@
 {
- "2026-12-24": {
-  "5155fa490a73": {
-   "relevant": true,
-   "headline": "Gold rises slightly as US Federal Reserve rate hike odds grow",
-   "summary": "Spot gold increased by 0.4 percent to $3,638.03 per ounce. However, it still faces a weekly loss due to growing expectations of Federal Reserve rate hikes.",
-   "why": "Global interest rate expectations directly influence borrowing costs and mortgage pricing in the UAE.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Shifts global interest rate expectations and influences local borrowing."
-  },
-  "4113bce7b420": {
-   "relevant": true,
-   "headline": "UAE Central Bank raises base rate to 4.15 percent",
-   "summary": "Variable-rate mortgage holders and businesses will feel the immediate impact of the latest central bank rate increase. Meanwhile, savers stand to benefit from the higher base rate.",
-   "why": "Directly increases the cost of borrowing for property buyers with variable-rate mortgages.",
-   "category": "Rates & mortgages",
-   "impact": "High",
-   "impact_reason": "Directly raises borrowing costs for property mortgages."
-  },
-  "a379390466bc": {
-   "relevant": true,
-   "headline": "Aldar generates Dh5.5bn from new Dubai project sales",
-   "summary": "Aldar secured Dh5.5 billion in home sales from its newly launched Dh30 billion development in Dubai.",
-   "why": "Demonstrates strong developer sales and robust buyer demand for large-scale Dubai projects.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Reflects strong developer sales performance and market demand."
-  },
-  "eb1fa8479675": {
-   "relevant": true,
-   "headline": "RTA issues main tender for Dubai Metro Gold Line",
-   "summary": "The RTA has officially issued the main tender for the AED 34 billion Dubai Metro Gold Line project.",
-   "why": "Major transit expansions significantly boost nearby property values and community connectivity.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Major transport infrastructure development boosts surrounding property values."
-  },
-  "7239b0bbb067": {
-   "relevant": false,
-   "headline": "Institutional Investment in India: Commercial vs Residential Real Estate",
-   "summary": "This article discusses institutional investment trends between commercial and residential real estate sectors in India.",
-   "why": "The topic focuses on India rather than the UAE property market.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Irrelevant geography for Dubai real estate agents."
-  },
-  "6b74a0bcf44f": {
-   "relevant": false,
-   "headline": "The Best Residential Towers in Dubai Marina",
-   "summary": "An overview highlighting the top residential towers located in the Dubai Marina area.",
-   "why": "This is a lifestyle piece containing no new market news or data.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Lifestyle piece with no new market news."
-  },
-  "61679777c0fe": {
-   "relevant": false,
-   "headline": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year",
-   "summary": "An analysis outlining six key trends for buyers and sellers to monitor in the Dubai property market next year.",
-   "why": "This is an agent opinion piece containing no hard news updates.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Agent opinion piece containing no breaking news."
-  },
-  "a36cf49d8d62": {
-   "relevant": false,
-   "headline": "RTA carries out 1,240 inspections of delivery drivers in Dubai",
-   "summary": "The RTA conducted 1,240 inspections of delivery drivers across Dubai and issued 300 violations.",
-   "why": "Delivery regulations do not impact property, mortgages, or real estate development.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Unrelated to real estate, mortgages, or property regulation."
-  },
-  "f3e5d2a29b01": {
-   "relevant": true,
-   "headline": "Indians seek Dubai real estate for tax benefits",
-   "summary": "Indians are investing in Dubai property to benefit from lower taxes after relocating. This trend highlights the city's appeal for international tax planning.",
-   "why": "It affects NRI buyer motivation and cross-border investment trends in Dubai.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Shifts buyer demographics slightly without altering market fundamentals."
-  },
-  "f43d5ace5140": {
-   "relevant": false,
-   "headline": "Dubai attracts global luxury property investors",
-   "summary": "Dubai has emerged as a major global magnet for high-end real estate investors.",
-   "why": "The article is a general lifestyle piece with no specific news or data.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Contains no actionable market news."
-  },
-  "d73e074f1b20": {
-   "relevant": false,
-   "headline": "Leak exposes luxury Dubai properties linked to Ukrainians",
-   "summary": "A data leak reveals luxury Dubai real estate owned by Ukrainians facing corruption charges.",
-   "why": "It is an investigative crime report rather than real estate market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Relates to crime investigations rather than property market changes."
-  },
-  "f185baebcdb3": {
-   "relevant": true,
-   "headline": "Jumeirah property market outlook highlights changing values",
-   "summary": "An analysis examines how property values are shifting in Jumeirah, Dubai's original waterfront community. The forecast looks at trends leading into 2026.",
-   "why": "It provides valuable pricing insights for prime waterfront property segments.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Offers useful valuation insights for prime waterfront areas."
-  },
-  "5a70eae4f26b": {
-   "relevant": false,
-   "headline": "Shah Rukh Khan owns luxury Dubai villa Jannat",
-   "summary": "Actor Shah Rukh Khan owns an 8,500 square foot Dubai villa named Jannat. The property includes six bedrooms and a private pool.",
-   "why": "It is a celebrity lifestyle piece containing no property market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Celebrity trivia with zero impact on real estate."
-  },
-  "ecc78c08c91b": {
-   "relevant": false,
-   "headline": "Entrepreneur discusses Dubai crypto and real estate",
-   "summary": "An entrepreneur reflects on Dubai's global appeal and the connection between crypto and property.",
-   "why": "It is an opinion piece featuring broad commentary rather than concrete news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Provides general commentary instead of actionable market data."
-  },
-  "0f1198d26eb2": {
-   "relevant": true,
-   "headline": "Aldar achieves 5.5 billion dirhams in Dubai sales",
-   "summary": "Aldar Real Estate brought in 5.5 billion dirhams during the official debut of The Grounds project in Dubai.",
-   "why": "This shows strong buyer demand and high sales volumes for major new developer launches in the city.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Reflects strong developer sales performance and market demand."
-  },
-  "75ac13137ddb": {
-   "relevant": false,
-   "headline": "World Realty Congress 2026 celebrates leaders shaping UAE real estate",
-   "summary": "The World Realty Congress 2026 concluded its event by honoring industry leaders at an annual awards gala in Dubai.",
-   "why": "Awards events and ceremonies do not provide actionable market data or impact property prices and regulations.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Industry awards have no direct market impact."
-  },
-  "38783bcaf4ea": {
-   "relevant": true,
-   "headline": "Al Ghurair Development launches low-density project in Dubai South",
-   "summary": "Al Ghurair Development has introduced a new residential project in Dubai South. It blends townhouse privacy with apartment convenience to meet rising demand.",
-   "why": "It shows shifting supply trends toward low-density living in key growth corridors.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "New community launch increases supply options."
-  },
-  "e38a5908bd3b": {
-   "relevant": false,
-   "headline": "Mt K Kapital and Marubeni Launch $450 Million Real Estate Investment Fund in India",
-   "summary": "Mt K Kapital and Marubeni have launched a $450 million real estate investment fund in India.",
-   "why": "This news concerns an international fund based in India rather than the Dubai property market.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Outside the Dubai real estate market."
-  },
-  "a163e45a843b": {
-   "relevant": true,
-   "headline": "Bayut data reveals established areas dominate Dubai ultra-luxury villa market",
-   "summary": "Bayut reports that traditional prime locations like Palm Jumeirah remain top choices for luxury buyers. Established communities continue to outperform newer areas.",
-   "why": "It provides valuable market sentiment and performance data for luxury buyers and investors.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Offers market insights without altering costs or regulations."
-  },
-  "2d599b3ee253": {
-   "relevant": false,
-   "headline": "Dubai’s Rental Market highlights importance of long-term property performance",
-   "summary": "Arabian Gulf Properties emphasizes the importance of long-term property performance in Dubai's rental market.",
-   "why": "This is an opinion piece with no concrete market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General commentary lacking specific market data."
-  }
- },
  "2026-12-25": {
   "55ac3a6f4112": {
    "relevant": true,
@@ -352,6 +170,143 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Changes legal notice requirements for Dubai rental properties."
+  }
+ },
+ "2026-12-26": {
+  "3390f0f80c2e": {
+   "relevant": true,
+   "headline": "UAE Markets Stay Quiet Amid US Interest Rate Expectations",
+   "summary": "Local financial markets remained subdued due to shifting expectations surrounding American interest rates.",
+   "why": "Interest rate shifts directly impact mortgage pricing and broader real estate borrowing costs in the UAE.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Changes financing costs and buyer sentiment."
+  },
+  "de04777914fc": {
+   "relevant": true,
+   "headline": "US Investors Flock to Dubai for Yields and Visas",
+   "summary": "American buyers are increasingly drawn to the emirate by attractive rental returns and Golden Visa provisions.",
+   "why": "Inflows from international buyers shape property demand and sustain local market momentum.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Boosts foreign buyer demand and market sentiment."
+  },
+  "6f2882bd7602": {
+   "relevant": true,
+   "headline": "Dubai Reduces Tenancy Eviction Notice Period",
+   "summary": "Landlords are now required to provide a three-month notice before evicting tenants under updated regulations.",
+   "why": "Changes to tenant eviction rules directly impact rental market dynamics and landlord rights.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Modifies landlord rights and rental market operations."
+  },
+  "175390450b32": {
+   "relevant": true,
+   "headline": "Sharjah Enhances Local Citizen Participation in Property",
+   "summary": "New measures have been introduced to strengthen the involvement of local citizens within the property sector.",
+   "why": "Local property policy updates influence regional market participation and development focus.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Focuses on local citizen market participation."
+  },
+  "dcdbf0d817ea": {
+   "relevant": true,
+   "headline": "Overview of Dubai's Latest Rental Regulations",
+   "summary": "Recent legislative updates outline new legal obligations for both property owners and renters in Dubai.",
+   "why": "New rental frameworks alter the operational landscape for leasing properties.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Updates legal framework for rental agreements."
+  },
+  "b43dfdba6353": {
+   "relevant": true,
+   "headline": "Updated Dubai Legislation Mandates Three-Month Eviction Notice",
+   "summary": "Property owners must now give tenants a three-month notice period prior to executing an eviction.",
+   "why": "Eviction notice duration directly impacts tenancy stability and landlord management strategies.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Alters rental dispute and eviction timelines."
+  },
+  "5cc619b2198d": {
+   "relevant": true,
+   "headline": "New Dubai Decrees Shape Rental Disputes and Relations",
+   "summary": "Fresh laws issued by leadership aim to better govern landlord and tenant relations alongside rental disputes.",
+   "why": "Regulatory overhauls alter how leasing conflicts are handled across the emirate.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Redefines dispute resolution and landlord-tenant rules."
+  },
+  "b5dea814530c": {
+   "relevant": true,
+   "headline": "Dubai Enforces Legislation to Mandate Tenancy Registration",
+   "summary": "A new law has been implemented to properly regulate the registration of all tenancy contracts.",
+   "why": "Mandatory tenancy registration brings greater transparency and oversight to the rental sector.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Increases transparency in lease administration."
+  },
+  "5cde62a490c1": {
+   "relevant": true,
+   "headline": "Dubai Alters Eviction Notice Rules For Landlords",
+   "summary": "Dubai shortens the notice period for property evictions to three months. This legislative change directly impacts tenant and landlord relations across the emirate.",
+   "why": "It alters landlord and tenant rights regarding property possession.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes tenant eviction timelines and landlord options."
+  },
+  "9807aa10fadc": {
+   "relevant": true,
+   "headline": "Mandatory Tenancy Contract Registration Introduced In Dubai",
+   "summary": "Dubai authorities now require official registration for all rental agreements. The directive enforces stricter compliance within the local leasing market.",
+   "why": "It establishes mandatory administrative procedures for all leases.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Increases administrative compliance for landlords and tenants."
+  },
+  "727d4bef46f0": {
+   "relevant": true,
+   "headline": "Landlords Must Register All Dubai Tenancy Contracts",
+   "summary": "New regulations make registering every tenancy contract compulsory for landlords in Dubai. This move aims to increase transparency in the rental sector.",
+   "why": "It mandates formal contract registration for rental properties.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Affects lease validation and rental market transparency."
+  },
+  "154de4583a34": {
+   "relevant": true,
+   "headline": "Dubai Enforces Strict Lease Registration And Rental Rules",
+   "summary": "The emirate has implemented mandatory lease registration alongside updated judicial rental guidelines. These measures aim to streamline dispute resolution.",
+   "why": "It introduces formal legal frameworks for tenancy management.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Strengthens enforcement of rental contracts and disputes."
+  },
+  "a62357235963": {
+   "relevant": true,
+   "headline": "Dubai Updates Rental Regulations And Lease Registration",
+   "summary": "New directives require mandatory registration of all lease agreements in Dubai. The changes aim to tighten oversight of the local rental market.",
+   "why": "It increases regulatory oversight on property leasing.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Imposes stricter controls on rental documentation."
+  },
+  "e02a887d4e53": {
+   "relevant": true,
+   "headline": "New Judicial Framework Established For Dubai Rental Disputes",
+   "summary": "Dubai has set up a specialized judicial system to handle rental disagreements. The framework is designed to speed up resolutions between landlords and tenants.",
+   "why": "It creates new legal mechanisms for property dispute resolution.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Streamlines how rental conflicts are legally resolved."
+  },
+  "1cfe0662fecf": {
+   "relevant": true,
+   "headline": "Nakheel Launches Palm Springs And Awards Villa Contract",
+   "summary": "Master developer Nakheel has introduced the Palm Springs project. It also awarded a major contract for villa construction.",
+   "why": "It announces a new real estate project and construction deal.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Expeds new housing supply in the luxury sector."
   }
  }
 }

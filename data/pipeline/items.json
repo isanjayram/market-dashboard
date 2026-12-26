@@ -4906,5 +4906,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"93730694d77a": {
+"id": "93730694d77a",
+"title": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDdKSk5GanI1QUNwTllDazhkVlFFWENOMmpqQU9wcWgtTGNGMHRCRk1rTkFKaHBRb2FONmYxZjltUDZZSzYwRlpqRnJubDJCS2RuN0ZvX1FVYnJmZ2FET013SWxacER3MFFmTTBybGdEdG84T3pTOVdrQ3BtLTBoRTRNcGM5QWpzUklYUHhMV01tN3VPZm04aHBKT2lGcEx6TUtIWklKWDFVaVFSMlBlTmhFS2FudV9LNHfSAdQBQVVfeXFMUFhSeWtUb3huWnliaGRSMXJxaWVMM3h3bkkxOFFxUmotbjZoUTNrQ2dzZDFrN1EtanMyY3k0bFBqOXVMQ3o0bFNuRG9MQkYwamY4QmJ6MzByZlNCenFBOVQyWGxGbHNXdXpEV3dLSFp1STM2MXM4bXlFTnE5V0s4dlV0Ri00THhqalcyMG9sbG53VG9hbEZGclROcExtajBkT2R4Zk5kLTVKamo1Z2c1MXgza2pLOXhsVXp2ekFibHh0TERRWHQ5MGZhZGpzdzk4N1UyYnU?oc=5",
+"source": "Emirates 24|7",
+"category": "Infrastructure",
+"published": "2026-12-25T14:14+04:00",
+"first_seen": "2026-12-26",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"1cfe0662fecf": {
+"id": "1cfe0662fecf",
+"title": "Nakheel Launches Palm Springs And Awards Villa Contract",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnZnYXEtcGlRUVZDcUxxQVo3dDN5dnFKZ1lWelRESFhRcW1qTmdhb1hXcmRUSF9VM1dSTWh2TzZNUG1lWHpkZHkzc25YTDlzMjBiaWRWaUJZdDFZUGtFT3FFTVRvVW5rQ0FyX2JrMDhVNkhwVk5VVnM3ay1CT25iNFVjVENQZWN5X2JMbm9qR2E5NktScmNwRWZCZlJkWEI0TXZQdUZsRk84SXc?oc=5",
+"source": "Magzter",
+"category": "Developer news",
+"published": "2026-12-25T13:04+04:00",
+"first_seen": "2026-12-26",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Palm Springs",
+"developer": "Nakheel",
+"location": null,
+"type": "Villa",
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
