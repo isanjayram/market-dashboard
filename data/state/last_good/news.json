@@ -20,7 +20,7 @@
    "headline": "UAE Markets Stay Quiet Amid US Interest Rate Expectations",
    "summary": "Local financial markets remained subdued due to shifting expectations surrounding American interest rates.",
    "why": "Interest rate shifts directly impact mortgage pricing and broader real estate borrowing costs in the UAE.",
-   "age_hours": 22.3,
+   "age_hours": 22.5,
    "topic": "Rates & mortgages"
   },
   {
@@ -42,28 +42,8 @@
    "headline": "US Investors Flock to Dubai for Yields and Visas",
    "summary": "American buyers are increasingly drawn to the emirate by attractive rental returns and Golden Visa provisions.",
    "why": "Inflows from international buyers shape property demand and sustain local market momentum.",
-   "age_hours": 23.1,
+   "age_hours": 23.4,
    "topic": "golden visa"
-  },
-  {
-   "id": "224c58b55a89",
-   "title": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
-   "source": "Khaleej Times",
-   "kind": "search",
-   "published": "2026-12-25T15:12+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes legal obligations for landlords and tenants.",
-   "watch": false,
-   "headline": "Dubai introduces new rental law mandating registered leases and notices",
-   "summary": "The updated regulation requires formal lease registration and three-month eviction notices. This brings more structure to landlord-tenant relations across the emirate.",
-   "why": "It directly changes legal compliance requirements for renting properties in Dubai.",
-   "age_hours": 23.8,
-   "topic": "Regulation & fees",
-   "more": 13
   },
   {
    "id": "07c4dfea38db",
@@ -78,10 +58,33 @@
    "impact": "High",
    "impact_reason": "Restructures the legal process for rental disputes.",
    "watch": false,
+   "also": [
+    "Mena FN"
+   ],
    "headline": "Dubai overhauls rental dispute system with judges and lease registration",
    "summary": "Rental dispute mechanisms have been restructured to feature judges-only panels alongside mandatory lease registration.",
    "why": "It transforms how property disputes and legal matters are handled in Dubai.",
-   "age_hours": 0.3,
+   "age_hours": 0.6,
+   "topic": "Regulation & fees",
+   "more": 15
+  },
+  {
+   "id": "3d8fecf0dfbf",
+   "title": "Dubai reduces tenant eviction notice from 12 months to 3 months",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTERPMEJPbUpmcklUWi1QNi1ucFpWbENSRExucHJJWDFGTWdUR19iNHZFZ3plbUFtT1MyVm1udGZZSVBDVUQ4ckVQT3JwZ3RmendiY1I4blZlNjF3VWt2Z3pkR3AxT0JVWmI5YVBjY1hjMzVQWnFMY2MydTQyUndFUE5TQzlzNUlmYnBJaUE4R0p1NTNLVnc?oc=5",
+   "source": "What's On",
+   "kind": "search",
+   "published": "2026-12-26T12:21+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly changes rental contract and eviction terms.",
+   "watch": false,
+   "headline": "Dubai shortens tenant eviction notice period to three months",
+   "summary": "Dubai has officially reduced the required timeframe for tenant eviction notices down to three months.",
+   "why": "It significantly changes tenancy laws and rental market dynamics.",
+   "age_hours": 3.0,
    "topic": "Regulation & fees"
   },
   {
@@ -106,7 +109,7 @@
    "headline": "UAE advances strategic infrastructure with new metro lines and bridges",
    "summary": "The UAE is enhancing national development through major transport projects including flying taxis and bridges. These 2026 initiatives aim to improve connectivity across the Emirates.",
    "why": "Infrastructure enhancements directly affect regional property values and accessibility.",
-   "age_hours": 2.4,
+   "age_hours": 2.7,
    "topic": "metro"
   },
   {
@@ -125,7 +128,7 @@
    "headline": "Sharjah Enhances Local Citizen Participation in Property",
    "summary": "New measures have been introduced to strengthen the involvement of local citizens within the property sector.",
    "why": "Local property policy updates influence regional market participation and development focus.",
-   "age_hours": 4.0,
+   "age_hours": 4.2,
    "topic": "sharjah"
   },
   {
@@ -144,7 +147,7 @@
    "headline": "UAE cheque usage drops as electronic transfers surge",
    "summary": "Central Bank figures show that the use of cheques in the UAE has declined for the first time since 2020. Meanwhile, electronic payment methods have experienced a significant surge.",
    "why": "Shift in payment methods impacts rental transactions and financial settlements.",
-   "age_hours": 12.4,
+   "age_hours": 12.7,
    "topic": "Rates & mortgages"
   },
   {
@@ -160,33 +163,10 @@
    "impact": "Low",
    "impact_reason": "General market context",
    "watch": false,
-   "also": [
-    "Sharjah24"
-   ],
    "headline": "Mohammed bin Rashid issues 2 laws regulating Dubai\u2019s rental market",
    "summary": "",
    "why": "can move investor sentiment; expect questions about where the market is heading.",
-   "age_hours": 23.2,
-   "topic": "Macro & geopolitics",
-   "more": 1
-  },
-  {
-   "id": "64c40d1f9856",
-   "title": "Dubai tightens rental regulations with new rules for landlords and tenants",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3VSel8xSVdCOFB1UnJEc1BIb1dQdXpwdnQ1V3hQS1hZbzNpazRUUEJvRnlIVXhuQnl4dnhaVVdMbVk5Q0hnc2RsWnNqak5sb3d3eHVOekV1Q2JaZTJRb1YxeTdJTmJPYkJLbVJCRm9WS1Y5bTNlYnljd0xZc2Q4eHpsaTZNeTUzakgzR3JGTDlLdlo0VzFEamxQbjlWOENQaVZsSXNJT2NqUnFlblhJd2h2Z0xzMGd1b0I5Tg?oc=5",
-   "source": "Travels Dubai",
-   "kind": "search",
-   "published": "2026-12-25T15:10+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General market context",
-   "watch": false,
-   "headline": "Dubai tightens rental regulations with new rules for landlords and tenants",
-   "summary": "",
-   "why": "can move investor sentiment; expect questions about where the market is heading.",
-   "age_hours": 23.9,
+   "age_hours": 23.5,
    "topic": "Macro & geopolitics"
   }
  ],
@@ -197,6 +177,6 @@
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-26T15:02+04:00",
- "saved_at": "2026-12-26T15:02+04:00"
+ "as_of": "2026-12-26T15:18+04:00",
+ "saved_at": "2026-12-26T15:18+04:00"
 }
