@@ -361,6 +361,60 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Restructures the legal process for rental disputes."
+  },
+  "37285d9d394d": {
+   "relevant": true,
+   "headline": "UAE advances strategic infrastructure with new metro lines and bridges",
+   "summary": "The UAE is enhancing national development through major transport projects including flying taxis and bridges. These 2026 initiatives aim to improve connectivity across the Emirates.",
+   "why": "Infrastructure enhancements directly affect regional property values and accessibility.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Better connectivity boosts surrounding property appeal."
+  },
+  "5d96b5b762f9": {
+   "relevant": true,
+   "headline": "Understanding shorter property eviction rules for Dubai landlords and tenants",
+   "summary": "Recent updates to Dubai rental regulations introduce shorter timelines for property eviction. Landlords and tenants must navigate these modified notice periods.",
+   "why": "Rental regulations directly impact landlord-tenant relations and leasing strategies.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes tenant turnover timelines and rental stability."
+  },
+  "15d8045d64d6": {
+   "relevant": false,
+   "headline": "UAE Central Bank warns public of nine global online scams",
+   "summary": "The UAE Central Bank has highlighted nine online scams to watch out for globally. Residents are advised to stay vigilant against digital fraud.",
+   "why": "This is a general financial security warning rather than a real estate or mortgage update.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Does not affect property transactions or financing directly."
+  },
+  "44849850befb": {
+   "relevant": true,
+   "headline": "UAE cheque usage drops as electronic transfers surge",
+   "summary": "Central Bank figures show that the use of cheques in the UAE has declined for the first time since 2020. Meanwhile, electronic payment methods have experienced a significant surge.",
+   "why": "Shift in payment methods impacts rental transactions and financial settlements.",
+   "category": "Rates & mortgages",
+   "impact": "Low",
+   "impact_reason": "Reflects digitalization trends in financial transactions."
+  },
+  "7ed1cae44a4b": {
+   "relevant": false,
+   "headline": "Emirati Broker programme prepares national talent for real estate",
+   "summary": "A new initiative called the Emirati Broker programme is training national talent for the local property brokerage sector. The scheme aims to increase local participation in real estate.",
+   "why": "Training programs for brokers do not alter market fundamentals or buyer costs.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Focuses on workforce training rather than market economics."
+  },
+  "1842cfc315b3": {
+   "relevant": true,
+   "headline": "Dubai introduces new rental law requiring three-month eviction notice",
+   "summary": "Dubai has enacted new rental legislation that mandates a three-month notice period for property evictions. This update modifies the legal framework for landlords and tenants.",
+   "why": "Changes to rental laws directly impact property management and tenant rights.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Alters legal timelines for ending tenancy contracts."
   }
  }
 }
