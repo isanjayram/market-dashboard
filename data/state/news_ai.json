@@ -307,6 +307,60 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Expeds new housing supply in the luxury sector."
+  },
+  "95e6e3dc66e4": {
+   "relevant": true,
+   "headline": "New UAE property rules introduced to support tenants and investors",
+   "summary": "Recent policy updates aim to benefit both investors and renters. Notably, a new Dubai law shortens tenant eviction notice periods to three months.",
+   "why": "It directly impacts landlord-tenant relations and investor strategies.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Alters landlord and tenant eviction rules."
+  },
+  "e211ccc2ef1e": {
+   "relevant": false,
+   "headline": "Dubai New Year transport guide",
+   "summary": "Dubai outlines road closures, continuous Metro schedules, and free buses for New Year's Eve celebrations.",
+   "why": "It is a temporary holiday transport guide rather than real estate news.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary holiday transport advisory."
+  },
+  "a163e45a843b": {
+   "relevant": true,
+   "headline": "Bayut data reveals dominance of established ultra-luxury Dubai villas",
+   "summary": "Traditional prime communities like Palm Jumeirah continue to lead the high-end residential market despite new villa expansions.",
+   "why": "It provides valuable market performance insights for luxury property agents.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Offers market data on luxury communities."
+  },
+  "ac9867eab141": {
+   "relevant": true,
+   "headline": "Emirati Broker programme trains local talent for real estate",
+   "summary": "A specialized initiative is preparing national professionals to enter the local property brokerage sector.",
+   "why": "It focuses on workforce development within the local real estate industry.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Focuses on professional workforce training."
+  },
+  "3d8fecf0dfbf": {
+   "relevant": true,
+   "headline": "Dubai shortens tenant eviction notice period to three months",
+   "summary": "Dubai has officially reduced the required timeframe for tenant eviction notices down to three months.",
+   "why": "It significantly changes tenancy laws and rental market dynamics.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly changes rental contract and eviction terms."
+  },
+  "07c4dfea38db": {
+   "relevant": true,
+   "headline": "Dubai overhauls rental dispute system with judges and lease registration",
+   "summary": "Rental dispute mechanisms have been restructured to feature judges-only panels alongside mandatory lease registration.",
+   "why": "It transforms how property disputes and legal matters are handled in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Restructures the legal process for rental disputes."
   }
  }
 }

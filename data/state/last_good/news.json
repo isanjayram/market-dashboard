@@ -20,7 +20,7 @@
    "headline": "UAE Markets Stay Quiet Amid US Interest Rate Expectations",
    "summary": "Local financial markets remained subdued due to shifting expectations surrounding American interest rates.",
    "why": "Interest rate shifts directly impact mortgage pricing and broader real estate borrowing costs in the UAE.",
-   "age_hours": 18.5,
+   "age_hours": 20.4,
    "topic": "Rates & mortgages"
   },
   {
@@ -42,12 +42,12 @@
    "headline": "US Investors Flock to Dubai for Yields and Visas",
    "summary": "American buyers are increasingly drawn to the emirate by attractive rental returns and Golden Visa provisions.",
    "why": "Inflows from international buyers shape property demand and sustain local market momentum.",
-   "age_hours": 19.4,
+   "age_hours": 21.2,
    "topic": "golden visa"
   },
   {
    "id": "224c58b55a89",
-   "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
+   "title": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
    "source": "Khaleej Times",
    "kind": "search",
@@ -58,15 +58,12 @@
    "impact": "High",
    "impact_reason": "Changes legal obligations for landlords and tenants.",
    "watch": false,
-   "also": [
-    "Daily Voice Of Asia"
-   ],
    "headline": "Dubai introduces new rental law mandating registered leases and notices",
    "summary": "The updated regulation requires formal lease registration and three-month eviction notices. This brings more structure to landlord-tenant relations across the emirate.",
    "why": "It directly changes legal compliance requirements for renting properties in Dubai.",
-   "age_hours": 20.1,
+   "age_hours": 21.9,
    "topic": "Regulation & fees",
-   "more": 12
+   "more": 15
   },
   {
    "id": "bccf19a9b621",
@@ -88,7 +85,7 @@
    "headline": "New legislation issued to further regulate Dubai rental sector",
    "summary": "Two newly enacted laws aim to reshape the oversight of Dubai's rental market and dispute frameworks. The updates provide refreshed governance for leasing contracts.",
    "why": "It governs the legal framework for Dubai property rentals.",
-   "age_hours": 21.1,
+   "age_hours": 23.0,
    "topic": "Regulation & fees"
   },
   {
@@ -110,27 +107,8 @@
    "headline": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
    "summary": "Dubai RTA has implemented a short-term traffic diversion along a key stretch of Sheikh Mohammed bin Zayed Road. Motorists should anticipate minor delays in the area.",
    "why": "It affects accessibility and commuting routes near Dubai communities.",
-   "age_hours": 21.0,
+   "age_hours": 22.9,
    "topic": "Infrastructure"
-  },
-  {
-   "id": "1cfe0662fecf",
-   "title": "Nakheel launches Palm Springs, awards villas deal | Gulf Construction - business",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnZnYXEtcGlRUVZDcUxxQVo3dDN5dnFKZ1lWelRESFhRcW1qTmdhb1hXcmRUSF9VM1dSTWh2TzZNUG1lWHpkZHkzc25YTDlzMjBiaWRWaUJZdDFZUGtFT3FFTVRvVW5rQ0FyX2JrMDhVNkhwVk5VVnM3ay1CT25iNFVjVENQZWN5X2JMbm9qR2E5NktScmNwRWZCZlJkWEI0TXZQdUZsRk84SXc?oc=5",
-   "source": "Magzter",
-   "kind": "search",
-   "published": "2026-12-25T13:04+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Expeds new housing supply in the luxury sector.",
-   "watch": false,
-   "headline": "Nakheel Launches Palm Springs And Awards Villa Contract",
-   "summary": "Master developer Nakheel has introduced the Palm Springs project. It also awarded a major contract for villa construction.",
-   "why": "It announces a new real estate project and construction deal.",
-   "age_hours": 22.2,
-   "topic": "nakheel"
   },
   {
    "id": "175390450b32",
@@ -138,7 +116,7 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EZDNBbUgwam1zcW1NNWVDbFF0Uk10d0FicklLdks1a1lNclhMTlZOQ1EzRkVUay1zUElTdzJQVkw1QjBSQWc5Rm9aOUN3c1NxWDJVQVktUEZndlFv?oc=5",
    "source": "Sharjah24",
    "kind": "search",
-   "published": "2026-12-26T11:02+04:00",
+   "published": "2026-12-26T11:04+04:00",
    "tags": [],
    "teaser": "",
    "category": "Macro & geopolitics",
@@ -148,17 +126,36 @@
    "headline": "Sharjah Enhances Local Citizen Participation in Property",
    "summary": "New measures have been introduced to strengthen the involvement of local citizens within the property sector.",
    "why": "Local property policy updates influence regional market participation and development focus.",
-   "age_hours": 0.2,
+   "age_hours": 2.1,
    "topic": "sharjah"
+  },
+  {
+   "id": "e02a887d4e53",
+   "title": "Dubai establishes new judicial framework for rental disputes",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3dYaGlJTGNtUUNlaXBZTGM5MjlOeEphSWhtRE9tdUFaVmRKenFvQXk4QlcyVlItWTl3WTFhcFZydFgwUVdkM2JfM2RWdHBxbUNkdHBnZzJxMmtDT2xrZ3RKaGpUbDRfSDMzTkY1UkFTMEJWa2JwNmJ1QnhmTElZV0V5Ql9qSGZD?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "kind": "search",
+   "published": "2026-12-25T14:37+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market context",
+   "watch": false,
+   "headline": "Dubai establishes new judicial framework for rental disputes",
+   "summary": "",
+   "why": "can move investor sentiment; expect questions about where the market is heading.",
+   "age_hours": 22.5,
+   "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
- "count_relevant": 21,
- "count_fetched": 367,
+ "count_relevant": 25,
+ "count_fetched": 356,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-26T11:15+04:00",
- "saved_at": "2026-12-26T11:16+04:00"
+ "as_of": "2026-12-26T13:07+04:00",
+ "saved_at": "2026-12-26T13:07+04:00"
 }

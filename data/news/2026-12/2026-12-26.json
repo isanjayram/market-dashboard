@@ -323,5 +323,66 @@
 "impact_reason": "Focuses on local citizen market participation.",
 "watch": true,
 "topic": "sharjah"
+},
+{
+"id": "3d8fecf0dfbf",
+"headline": "Dubai shortens tenant eviction notice period to three months",
+"summary": "Dubai has officially reduced the required timeframe for tenant eviction notices down to three months.",
+"why": "It significantly changes tenancy laws and rental market dynamics.",
+"source": "What's On",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTERPMEJPbUpmcklUWi1QNi1ucFpWbENSRExucHJJWDFGTWdUR19iNHZFZ3plbUFtT1MyVm1udGZZSVBDVUQ4ckVQT3JwZ3RmendiY1I4blZlNjF3VWt2Z3pkR3AxT0JVWmI5YVBjY1hjMzVQWnFMY2MydTQyUndFUE5TQzlzNUlmYnBJaUE4R0p1NTNLVnc?oc=5",
+"published": "2026-12-26T12:21+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Directly changes rental contract and eviction terms.",
+"watch": false,
+"topic": "Regulation & fees"
+},
+{
+"id": "07c4dfea38db",
+"headline": "Dubai overhauls rental dispute system with judges and lease registration",
+"summary": "Rental dispute mechanisms have been restructured to feature judges-only panels alongside mandatory lease registration.",
+"why": "It transforms how property disputes and legal matters are handled in Dubai.",
+"source": "Daily Voice Of Asia",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2dwWnF1WnBoYU9aQWtsYTlIRzVYT3VHZElDVzJaWENCVXF5N0VxWEx5eHgwWVZVR29VWkNfZUtXXy1MWmpQbm5IbnJCLUx1djItWDBkTEZQdmQzQm1pczdHOW01UkdfX01PVFpsdWttM3BNSUM2dkd2YWp6NjZuSlZRbzJ5R1Qxc084bW1MLW4wUmtOQklrYmNGSGNKd0FhTjI3SEwyeE1SVVVkWVE?oc=5",
+"published": "2026-12-26T08:42+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Restructures the legal process for rental disputes.",
+"watch": false,
+"topic": "Regulation & fees"
+},
+{
+"id": "95e6e3dc66e4",
+"headline": "New UAE property rules introduced to support tenants and investors",
+"summary": "Recent policy updates aim to benefit both investors and renters. Notably, a new Dubai law shortens tenant eviction notice periods to three months.",
+"why": "It directly impacts landlord-tenant relations and investor strategies.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/business/property/2026/12/26/uae-property-regulations-what-changed-this-year/",
+"published": "2026-12-26T12:16+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Alters landlord and tenant eviction rules.",
+"watch": false,
+"also": [
+"The National",
+"The National",
+"The National (property)"
+],
+"topic": "Regulation & fees"
+},
+{
+"id": "ac9867eab141",
+"headline": "Emirati Broker programme trains local talent for real estate",
+"summary": "A specialized initiative is preparing national professionals to enter the local property brokerage sector.",
+"why": "It focuses on workforce development within the local real estate industry.",
+"source": "Big News Network.com",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnZzMUdrUTJTdC0xeUFxVlUzcktkVTUxY0F3cDRKdFlWTkxlMDRqTmRKNjZicjNkZEZyNTF1eUliMTNLSlN0SXljM3BaOHJvRG1wR2lvZFFrMG1VNWEwTDRBY3lKZDdOT2xlWkJVTF8zSTZZdy1UUTg4dC1ydXZfc3AtekgxbkJKVXhsalNRVHhhM3pEdC1QNEdXUkxDdkN6amFodUU5Z24yTmFZdkxKZVNSUXNOMWUyNXpSVmtNRzBBLVN3UWF3?oc=5",
+"published": "2026-12-26T12:31+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Focuses on professional workforce training.",
+"watch": false,
+"topic": "Regulation & fees"
 }
 ]
