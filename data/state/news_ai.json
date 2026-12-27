@@ -388,6 +388,24 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "No direct effect on the local Dubai market."
+  },
+  "3b03669156c0": {
+   "relevant": true,
+   "headline": "Dubai introduces new regulations for tenancy contracts and evictions",
+   "summary": "Updated legal frameworks govern rental contracts and eviction procedures in the emirate. These changes aim to streamline landlord and tenant relations.",
+   "why": "New rental laws directly affect property management, landlord rights, and tenant stability in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes legal framework for tenancies and evictions."
+  },
+  "60baaf242210": {
+   "relevant": true,
+   "headline": "Dubai makes lease registration mandatory and assigns judges to rental disputes",
+   "summary": "Lease registrations are now compulsory under the latest legal updates. Additionally, rental disputes will be handled directly by judges.",
+   "why": "Mandatory lease registration and judicial oversight alter how rental agreements and disputes are handled.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Alters lease registration and dispute resolution processes."
   }
  }
 }
