@@ -1,177 +1,4 @@
 {
- "2026-12-25": {
-  "55ac3a6f4112": {
-   "relevant": true,
-   "headline": "RTA launches community initiative to redesign transport hubs",
-   "summary": "Dubai residents can now participate in shaping public spaces around local transport stations. Over one thousand people have already contributed ideas at Al Garhoud.",
-   "why": "It improves neighborhood infrastructure and accessibility around transit nodes.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Enhances local community infrastructure and public spaces."
-  },
-  "51b2378d2019": {
-   "relevant": true,
-   "headline": "Details on UAE Golden Visa costs and property thresholds",
-   "summary": "An overview details official fees, property investment minimums, and family pricing for the UAE Golden Visa in 2027.",
-   "why": "It affects investor residency eligibility and property purchase thresholds.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Directly impacts investor residency costs and property requirements."
-  },
-  "be35e589a2cf": {
-   "relevant": true,
-   "headline": "Aldar achieves record sales with Dubai residential launch",
-   "summary": "Aldar successfully sold 1,575 homes in Dubai for a total of $1.5 billion during a major project launch.",
-   "why": "It highlights robust buyer demand and strong developer performance.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates strong market demand and major developer sales."
-  },
-  "cbe2d430b426": {
-   "relevant": false,
-   "headline": "Engineer turns tycoon and treats classmates to Gulf tour",
-   "summary": "A Kerala civil engineer treated his former classmates to a luxury Gulf tour after forty years.",
-   "why": "This is a lifestyle and personal interest story with no market relevance.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Lifestyle story with no real estate relevance."
-  },
-  "324f7c5645ee": {
-   "relevant": true,
-   "headline": "Dubai developers request air taxi stops at new projects",
-   "summary": "According to the RTA, several property developers in Dubai are expressing interest in integrating air taxi stops within their developments.",
-   "why": "It introduces futuristic transit amenities for upcoming properties.",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Early-stage infrastructure concept with minimal immediate market impact."
-  },
-  "813bb0d7b826": {
-   "relevant": true,
-   "headline": "Azizi chairman denies seeking $900 million for project completion",
-   "summary": "The chairman of Azizi has formally refuted allegations that the company requested $900 million in funding to finish its developments.",
-   "why": "It clarifies the financial standing of a prominent local developer.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Addresses developer financials and market rumors."
-  },
-  "84af26052aef": {
-   "relevant": true,
-   "headline": "Key trends projected to shape Dubai property market in 2027",
-   "summary": "Market analysts outline the primary trends and factors expected to influence the Dubai real estate sector through 2027.",
-   "why": "It provides strategic foresight for upcoming industry conditions.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Offers directional insight for future market conditions."
-  },
-  "d8b69095f574": {
-   "relevant": true,
-   "headline": "Expert predicts disciplined growth for UAE property market in 2027",
-   "summary": "Industry experts forecast a more regulated and disciplined growth trajectory for the UAE real estate sector in 2027.",
-   "why": "It provides macro-level sentiment regarding future market maturity.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Shapes investor sentiment and long-term market expectations."
-  },
-  "7aca4b1a81e8": {
-   "relevant": false,
-   "headline": "World Realty Congress 2026 Honors UAE Property Leaders",
-   "summary": "The event celebrated prominent figures influencing the local real estate sector. No significant policy or market changes were announced.",
-   "why": "The item is an industry celebration and awards piece containing no actionable market news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Award event with no market impact"
-  },
-  "8a6cd39c6fc4": {
-   "relevant": true,
-   "headline": "Etihad Rail introduces special timetable for Liwa International Festival",
-   "summary": "Etihad Rail now offers eight daily train services connecting Abu Dhabi, Madinat Zayed, and Liwa. This schedule improves regional accessibility during the festival.",
-   "why": "Transport connectivity enhancements influence regional accessibility and long-term infrastructure value.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves regional transport connectivity and accessibility."
-  },
-  "beb671a81d30": {
-   "relevant": false,
-   "headline": "Best agents to sell luxury villas in Dubai",
-   "summary": "An editorial list naming top luxury real estate agents in Dubai for 2026.",
-   "why": "This is an agent opinion piece and promotional content without underlying news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Promotional agent opinion piece with no market data."
-  },
-  "282304168728": {
-   "relevant": false,
-   "headline": "Dubai property investment outlook for 2027",
-   "summary": "Predictions indicate Dubai will stay a major global property investment hub through 2027.",
-   "why": "This contains general market predictions and opinion without breaking news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General market forecast without immediate actionable news."
-  },
-  "93730694d77a": {
-   "relevant": true,
-   "headline": "Temporary traffic diversion announced on Sheikh Mohammed bin Zayed Road",
-   "summary": "Dubai RTA has implemented a short-term traffic diversion along a key stretch of Sheikh Mohammed bin Zayed Road. Motorists should anticipate minor delays in the area.",
-   "why": "It affects accessibility and commuting routes near Dubai communities.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Affects regional accessibility and daily commuting times."
-  },
-  "d2592708d35d": {
-   "relevant": true,
-   "headline": "Aldar Properties achieves AED 5.5 billion sales for Dubai Grounds project",
-   "summary": "Aldar Properties generated AED 5.5 billion in sales from the initial launch of its new Dubai residential development, the Grounds project. This reflects strong ongoing demand for master-planned communities in the emirate.",
-   "why": "It highlights robust investor demand and developer performance in Dubai.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Indicates strong buyer appetite and high developer sales volumes."
-  },
-  "80a5358c9989": {
-   "relevant": true,
-   "headline": "New Dubai laws introduced to regulate landlord-tenant relations and rental disputes",
-   "summary": "The Ruler of Dubai has enacted two new legislative decrees focusing on rental dispute resolution and landlord-tenant dynamics. These rules aim to provide clearer legal frameworks for the local leasing market.",
-   "why": "It directly impacts rental regulations and tenant-landlord legal obligations.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Directly alters legal rights and dispute processes for landlords."
-  },
-  "bccf19a9b621": {
-   "relevant": true,
-   "headline": "New legislation issued to further regulate Dubai rental sector",
-   "summary": "Two newly enacted laws aim to reshape the oversight of Dubai's rental market and dispute frameworks. The updates provide refreshed governance for leasing contracts.",
-   "why": "It governs the legal framework for Dubai property rentals.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Modifies core legal structures governing Dubai leasing agreements."
-  },
-  "224c58b55a89": {
-   "relevant": true,
-   "headline": "Dubai introduces new rental law mandating registered leases and notices",
-   "summary": "The updated regulation requires formal lease registration and three-month eviction notices. This brings more structure to landlord-tenant relations across the emirate.",
-   "why": "It directly changes legal compliance requirements for renting properties in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes legal obligations for landlords and tenants."
-  },
-  "64c40d1f9856": {
-   "relevant": true,
-   "headline": "Dubai implements stricter rental regulations for landlords and tenants",
-   "summary": "Authorities have enforced tighter rules governing the local rental market. These measures aim to organize leasing procedures more strictly.",
-   "why": "It alters the regulatory framework governing Dubai rental transactions.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Alters compliance rules for rental market participants."
-  },
-  "6db86113156d": {
-   "relevant": true,
-   "headline": "Dubai landlords must provide three months' eviction notice",
-   "summary": "A new Dubai law requires landlords to give tenants a three-month notice prior to eviction. The Rental Disputes Centre can also issue immediate eviction orders in specific urgent cases.",
-   "why": "It introduces a mandatory notice period that directly alters legal obligations for Dubai landlords and tenants.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Changes legal notice requirements for Dubai rental properties."
-  }
- },
  "2026-12-26": {
   "3390f0f80c2e": {
    "relevant": true,
@@ -424,6 +251,98 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Changes tenant and landlord legal rights and rental stability."
+  }
+ },
+ "2026-12-27": {
+  "2945001299c4": {
+   "relevant": true,
+   "headline": "NRIs face a fast-approaching December 31 Indian tax deadline.",
+   "summary": "Non-resident Indians owning Dubai real estate must address tax compliance before the year ends. Failing to meet the deadline could trigger regulatory penalties.",
+   "why": "It directly affects Indian nationals investing in Dubai property regarding overseas tax compliance.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Affects tax compliance and financial penalties for NRI investors."
+  },
+  "e467407c8b59": {
+   "relevant": true,
+   "headline": "Rental yields and Golden Visas attract US buyers to Dubai.",
+   "summary": "American investors are increasingly targeting the Dubai property market driven by strong rental returns and residency benefits. These factors continue to boost foreign buyer demand.",
+   "why": "It highlights key investor drivers shaping current market demand from American nationals.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights key demand drivers from a specific investor segment."
+  },
+  "557d939978b0": {
+   "relevant": true,
+   "headline": "Dubai implements fresh rental laws with mandatory lease registration.",
+   "summary": "The updated regulations introduce exclusive judge hearings, fee refunds up to 50 percent, and compulsory lease registrations. These changes aim to streamline tenancy dispute resolutions.",
+   "why": "It updates landlords and tenants on significant legal changes regarding lease agreements and dispute procedures.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes legal procedures and fees for landlords and tenants."
+  },
+  "6e17a466b56c": {
+   "relevant": true,
+   "headline": "Dubai International Airport relocation to Al Maktoum targets 2032.",
+   "summary": "Full closure of Dubai International is not imminent, but a phased transition to Al Maktoum International is scheduled for 2032. This long-term aviation shift will transform surrounding urban planning.",
+   "why": "It provides clarity on major aviation infrastructure shifts affecting long-term city development.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Outlines long-term infrastructure shifts impacting future urban growth."
+  },
+  "4189ee094a77": {
+   "relevant": true,
+   "headline": "New transport links will influence Dubai property buying spots by 2027.",
+   "summary": "Upcoming road, rail, and metro expansions are set to redefine high-demand residential areas across the emirate. Buyers should evaluate transit connectivity when picking future locations.",
+   "why": "It connects upcoming infrastructure projects directly to real estate investment decisions.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Helps buyers identify high-potential areas based on transit access."
+  },
+  "c8db385db722": {
+   "relevant": true,
+   "headline": "Addressing bank account requirements for overseas Dubai property buyers.",
+   "summary": "Non-residents often question whether a local bank account is mandatory to finalize property transactions in Dubai. Clear guidance helps international purchasers navigate remote buying requirements.",
+   "why": "It answers a practical transaction question for overseas buyers looking to invest locally.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Provides general guidance for an individual overseas buyer scenario."
+  },
+  "55833de0078b": {
+   "relevant": false,
+   "headline": "Family reaps rewards from timely Ajman townhouse purchase.",
+   "summary": "A family successfully bought a five-bedroom Ajman townhouse for over Dh1 million, seeing strong value appreciation.",
+   "why": "It is a personal human-interest story focused on a specific end-user purchase outside Dubai.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Single personal anecdote with no broader market impact."
+  },
+  "d323318d3e84": {
+   "relevant": true,
+   "headline": "Dubai introduces new legislation governing rental disputes and contracts.",
+   "summary": "The emirate has rolled out updated legal frameworks targeting tenancy agreements and dispute resolutions. These rules provide clearer guidelines for both property owners and renters.",
+   "why": "It informs stakeholders of new legal frameworks impacting rental agreements and dispute resolutions.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Updates legal processes for tenancy contracts and dispute resolution."
+  },
+  "f4c4d0b07510": {
+   "relevant": true,
+   "headline": "Dubai Real Estate Trends for 2027",
+   "summary": "Analysts outline the major market shifts anticipated to influence Dubai property in 2027. These projected trends will help investors prepare for upcoming market cycles.",
+   "why": "Provides a forward-looking perspective on future market conditions and trends.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Outlines future market direction for strategic planning."
+  },
+  "cc176be88ef0": {
+   "relevant": true,
+   "headline": "New Dubai Rental Eviction Notice Rules",
+   "summary": "Landlords must provide a three-month eviction notice starting January 1st under updated rental regulations. This change alters the legal timeline for tenant removals.",
+   "why": "Directly impacts tenancy regulations and landlord-tenant legal obligations.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes legal timelines for tenant evictions."
   }
  }
 }
