@@ -343,6 +343,42 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Changes legal timelines for tenant evictions."
+  },
+  "d58dd2015e62": {
+   "relevant": true,
+   "headline": "Builders in Dubai make health and wellness a priority",
+   "summary": "Real estate developers across Dubai are integrating health-focused features into upcoming residential projects. This design shift aims to attract buyers seeking healthier living environments.",
+   "why": "Wellness amenities are becoming a major selling point for new properties.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Influences buyer preferences and project design trends."
+  },
+  "8e3e7bf809e3": {
+   "relevant": true,
+   "headline": "Dubai updates rental legislation ahead of 2027 changes",
+   "summary": "Authorities have revised local tenancy laws impacting both property owners and renters. The updates outline new rules that will take full effect by 2027.",
+   "why": "Rental law updates directly alter landlord and tenant obligations.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly impacts leasing rules and tenant stability."
+  },
+  "224c58b55a89": {
+   "relevant": true,
+   "headline": "Dubai moves rental disputes to judges and sets eviction notice",
+   "summary": "The emirate has transitioned rent dispute handling to court judges. Additionally, landlords must now provide a 90-day notice period for tenant evictions.",
+   "why": "Changes the legal process for resolving tenancy disputes and evictions.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Alters legal dispute procedures and eviction timelines."
+  },
+  "43860c744500": {
+   "relevant": true,
+   "headline": "New decree regulates Dubai rental disputes and landlord relations",
+   "summary": "A fresh legislative decree governs the Rental Disputes Centre in Dubai. The framework provides clearer guidelines for managing relations between property owners and tenants.",
+   "why": "Establishes formal governance for tenancy relationships and dispute resolution.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Redefines dispute resolution and landlord-tenant legal frameworks."
   }
  }
 }

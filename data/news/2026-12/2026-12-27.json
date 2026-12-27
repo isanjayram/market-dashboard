@@ -340,5 +340,65 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "Regulation & fees"
+},
+{
+"id": "8e3e7bf809e3",
+"headline": "Dubai updates rental legislation ahead of 2027 changes",
+"summary": "Authorities have revised local tenancy laws impacting both property owners and renters. The updates outline new rules that will take full effect by 2027.",
+"why": "Rental law updates directly alter landlord and tenant obligations.",
+"source": "Gulf Business",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFJJU0FmOHRGNHZMTDYzUUxtQVFtOWRiVGRzQnRMTFdZV2ZpNjBsZ1FHLXJvRG5CaE5JTENsMTZzUDRjRVJIanV1VWx2YmQ1VFVVUkU0MHhlekM5VjBZcC0zNEhWX0tVTl9MX2FMeE9zMGk0MVpORzd6eGlzYkt6eFlpQ0xuaTFMR0tGdjF1YWtMSmlxWmZVNzZqdVVxU2I5LUd0cFBuUnBOcjVSUTFxek5YVFpicmkzLThRbzF0Y28zNm5uNVB3Q3BEeF9XMEU?oc=5",
+"published": "2026-12-27T12:10+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Directly impacts leasing rules and tenant stability.",
+"watch": false,
+"also": [
+"Gulf Business",
+"Gulf Business"
+],
+"topic": "Regulation & fees"
+},
+{
+"id": "d58dd2015e62",
+"headline": "Builders in Dubai make health and wellness a priority",
+"summary": "Real estate developers across Dubai are integrating health-focused features into upcoming residential projects. This design shift aims to attract buyers seeking healthier living environments.",
+"why": "Wellness amenities are becoming a major selling point for new properties.",
+"source": "Zawya",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeENoTFd6QWdMXzBhTXBMVldEcElpdHhsYm54OWVPNDdRcjhqLVZDSi1hajA0eFlIYklDdF9iSlROeGNxQ1dMNDNUdGZOMjJZRFRra1FZLTBHNFV6aVRPLVh3dndvbjQwSXpvRWZ3bjZ5a2dDcDdOQ0tRaFdpYXFmOVNCamtiTDhmU2FSbjZ4cE5OZDBhRWxNYWxJc0FlMVlpWDc4cVJZNy1XUExUODRiR1R6c1BSUk9JU0s1R21CdUpIdw?oc=5",
+"published": "2026-12-27T12:38+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Influences buyer preferences and project design trends.",
+"watch": false,
+"topic": "Developer news"
+},
+{
+"id": "b43dfdba6353",
+"headline": "Updated Dubai Legislation Mandates Three-Month Eviction Notice",
+"summary": "Property owners must now give tenants a three-month notice period prior to executing an eviction.",
+"why": "Eviction notice duration directly impacts tenancy stability and landlord management strategies.",
+"source": "Arabian Business",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1pkelRzTDYwVk15WndoZWdkZl9ieks1UGoycjdyZUY4WnNVT3Nibk5Cc1AyVHQ2Y3JFaWJZU1NEUW1kZmpiN2tzTkRIZVlvV1V6dTlwUExfLTdUUlFpN0Z3SjhJU0l4c0JzMWdLc2dIa3lhNU9kT3VRNXhfdlZ0c29KMHkxbWYzU3ZWbG1QaTNfdzR3a0diaklsaE1FMWd5eFRIUmZPYnhvWHdWMm9tNXVnc19JUDg?oc=5",
+"published": "2026-12-25T16:56+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Alters rental dispute and eviction timelines.",
+"watch": false,
+"topic": "Regulation & fees"
+},
+{
+"id": "a62357235963",
+"headline": "Dubai Updates Rental Regulations And Lease Registration",
+"summary": "New directives require mandatory registration of all lease agreements in Dubai. The changes aim to tighten oversight of the local rental market.",
+"why": "It increases regulatory oversight on property leasing.",
+"source": "BeritaJejaring.co.id",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mMnR5Nmlwel85QjN5Vy01VnNqZE92THJGVFA0VHRSTFVNd05KNnU5cFBSNmJhNmxINVZWQzhsSmp0c2xoNE80RVMxSWhiYlNtQ2E2Sy1vZmswcWxqMHV2OUJPQmt6b0xZ?oc=5",
+"published": "2026-12-25T17:40+04:00",
+"category": "Regulation & fees",
+"impact": "Medium",
+"impact_reason": "Imposes stricter controls on rental documentation.",
+"watch": false,
+"topic": "Regulation & fees"
 }
 ]
