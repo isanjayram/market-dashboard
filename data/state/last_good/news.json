@@ -16,7 +16,7 @@
    "headline": "NRIs face a fast-approaching December 31 Indian tax deadline.",
    "summary": "Non-resident Indians owning Dubai real estate must address tax compliance before the year ends. Failing to meet the deadline could trigger regulatory penalties.",
    "why": "It directly affects Indian nationals investing in Dubai property regarding overseas tax compliance.",
-   "age_hours": 10.0,
+   "age_hours": 10.5,
    "topic": "Regulation & fees",
    "more": 3
   },
@@ -40,7 +40,7 @@
    "headline": "Dubai updates rental legislation ahead of 2027 changes",
    "summary": "Authorities have revised local tenancy laws impacting both property owners and renters. The updates outline new rules that will take full effect by 2027.",
    "why": "Rental law updates directly alter landlord and tenant obligations.",
-   "age_hours": 2.6,
+   "age_hours": 3.1,
    "topic": "Regulation & fees"
   },
   {
@@ -59,7 +59,7 @@
    "headline": "Builders in Dubai make health and wellness a priority",
    "summary": "Real estate developers across Dubai are integrating health-focused features into upcoming residential projects. This design shift aims to attract buyers seeking healthier living environments.",
    "why": "Wellness amenities are becoming a major selling point for new properties.",
-   "age_hours": 2.1,
+   "age_hours": 2.6,
    "topic": "Developer news"
   },
   {
@@ -78,7 +78,7 @@
    "headline": "Rental yields and Golden Visas attract US buyers to Dubai.",
    "summary": "American investors are increasingly targeting the Dubai property market driven by strong rental returns and residency benefits. These factors continue to boost foreign buyer demand.",
    "why": "It highlights key investor drivers shaping current market demand from American nationals.",
-   "age_hours": 4.7,
+   "age_hours": 5.2,
    "topic": "golden visa"
   },
   {
@@ -97,7 +97,7 @@
    "headline": "Dubai Real Estate Trends for 2027",
    "summary": "Analysts outline the major market shifts anticipated to influence Dubai property in 2027. These projected trends will help investors prepare for upcoming market cycles.",
    "why": "Provides a forward-looking perspective on future market conditions and trends.",
-   "age_hours": 4.7,
+   "age_hours": 5.2,
    "topic": "Supply & market reports"
   },
   {
@@ -116,7 +116,7 @@
    "headline": "Dubai International Airport relocation to Al Maktoum targets 2032.",
    "summary": "Full closure of Dubai International is not imminent, but a phased transition to Al Maktoum International is scheduled for 2032. This long-term aviation shift will transform surrounding urban planning.",
    "why": "It provides clarity on major aviation infrastructure shifts affecting long-term city development.",
-   "age_hours": 17.9,
+   "age_hours": 18.4,
    "topic": "airport"
   },
   {
@@ -138,17 +138,17 @@
    "headline": "Addressing bank account requirements for overseas Dubai property buyers.",
    "summary": "Non-residents often question whether a local bank account is mandatory to finalize property transactions in Dubai. Clear guidance helps international purchasers navigate remote buying requirements.",
    "why": "It answers a practical transaction question for overseas buyers looking to invest locally.",
-   "age_hours": 4.4,
+   "age_hours": 4.9,
    "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
  "count_relevant": 21,
- "count_fetched": 296,
+ "count_fetched": 297,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (saved from an earlier run)",
- "as_of": "2026-12-27T14:43+04:00",
- "saved_at": "2026-12-27T14:43+04:00"
+ "mode": "AI summaries (gemini)",
+ "as_of": "2026-12-27T15:13+04:00",
+ "saved_at": "2026-12-27T15:13+04:00"
 }
