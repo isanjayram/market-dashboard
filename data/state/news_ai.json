@@ -253,6 +253,87 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Directly alters property recovery timelines for landlords."
+  },
+  "fc891b321fbe": {
+   "relevant": true,
+   "headline": "UAE Corporate Tax Exemptions Set for Foreign Transport Firms",
+   "summary": "International airlines and shipping operators can secure tax exemptions if reciprocal treatment exists. The Federal Tax Authority outlined these conditions for global transport income.",
+   "why": "It clarifies corporate tax rules for international transport companies operating in the UAE.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Affects tax obligations for specific international transport operators."
+  },
+  "756df79ed4af": {
+   "relevant": true,
+   "headline": "Dubai Shortens Landlord Eviction Notice Period to Three Months",
+   "summary": "Landlords in Dubai must now provide a three-month eviction notice under updated legislation. This change alters the timeline for reclaiming properties.",
+   "why": "It directly alters tenant-landlord regulations and notice requirements in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Significantly changes rental terms and eviction timelines for landlords."
+  },
+  "40045eb5ec90": {
+   "relevant": true,
+   "headline": "UAE Introduces Ten-Year Golden Visa Program",
+   "summary": "The UAE has launched a ten-year residency visa initiative. This program aims to attract long-term foreign investment and talent.",
+   "why": "Residency rules directly influence foreign property buyer interest and market demand.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Boosts long-term investor confidence and property demand."
+  },
+  "bb2f7aaef1bf": {
+   "relevant": false,
+   "headline": "Tokenized Property Transaction Supported in Dubai",
+   "summary": "Forbes Global Properties backed Stake's initial tokenized property deal.",
+   "why": "It focuses on a specific company partnership rather than broad market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Single transaction news with minimal broad market impact."
+  },
+  "2931833cc36a": {
+   "relevant": false,
+   "headline": "RAMRE Opens New Window on Dubai Property",
+   "summary": "RAMRE has introduced a new channel for Dubai real estate.",
+   "why": "The teaser lacks sufficient detail to provide meaningful market insight.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Lacks specific data affecting the broader real estate sector."
+  },
+  "eee30b2e8c61": {
+   "relevant": true,
+   "headline": "Abu Dhabi Property Prices Projected to Rise Moderately",
+   "summary": "Prices and rents in Abu Dhabi are expected to climb moderately by 2027. Buyers will simultaneously benefit from increased housing options.",
+   "why": "It forecasts future price trends and supply growth in the capital.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides future market performance and supply forecasts."
+  },
+  "efdb82de6ed8": {
+   "relevant": true,
+   "headline": "Dubai Issues Seven Key Updates on Rental Laws",
+   "summary": "New legislation introduces crucial adjustments regarding evictions, Ejari registrations, and dispute resolutions. Landlords and tenants must navigate these updated tenancy regulations.",
+   "why": "It outlines essential updates affecting everyday rental contracts and dispute procedures.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly impacts rental agreements and landlord-tenant legal frameworks."
+  },
+  "85f8c436f726": {
+   "relevant": false,
+   "headline": "Dubai Property Guidance Issued for Ghanaian Buyers",
+   "summary": "Guidelines have been published detailing what buyers from Ghana should verify.",
+   "why": "It offers generic buyer advice rather than actionable local market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General advisory piece without macroeconomic significance."
+  },
+  "8ee1c76c5cf1": {
+   "relevant": true,
+   "headline": "Dubai Updates Rental Laws Regarding Evictions and Dispute Resolution",
+   "summary": "Dubai has introduced updated rental regulations affecting property evictions, Ejari registrations, and dispute resolution processes. These changes aim to reshape the landlord and tenant legal landscape.",
+   "why": "It modifies the legal framework governing Dubai rental agreements and tenant rights.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Alters tenant eviction and rental dispute procedures."
   }
  }
 }
