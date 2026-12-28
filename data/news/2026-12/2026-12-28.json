@@ -464,5 +464,53 @@
 "impact_reason": "Boosts long-term investor confidence and property demand.",
 "watch": false,
 "topic": "golden visa"
+},
+{
+"id": "1ac9b3c60fc0",
+"headline": "Dubai Introduces Seven Key Rental Law Updates",
+"summary": "New rental regulations cover important changes regarding evictions, Ejari registrations, and dispute resolutions. Landlords and tenants must navigate these updated legal frameworks.",
+"why": "Regulatory changes directly affect tenancy rights, rental management, and landlord-tenant relations.",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeExUUGsyc2tWWnZ6NUJVTFZQbnJuSVpRWXZ1RzlNWmNUdGIxX0QxMk0tS3VrRng2NWRVZkNvUldIaHVJLTNEUFFDTzJnVEZ2akJWSDVGdTlEaE1PWGl2TmhZMjJHREFTTmxmdzh6eVBxeWN6N3JBbkZfTUlVeXlYVVpDMDFJNUVscTRsYjZLZlJYVlR1OGtBbFZFU3FERHA1NEHSAbQBQVVfeXFMUFR2YW1PNEYxQlp1NzQ3OXJjNkkzRlJZWUVzZ2FSWDltanJnZnFxWWQ3ZmtDNUNMbm1HU09YdW1WRzY3bF84cDlLQ0dDUks1SEV1U1ZRMldHUE15amdHeUo2bFUweDVYa1NNb0VsWVBGekkyMGZTVHRBVkVWXzJYV3I3SGlNWlNZUU5CeV8xZlZRX3RIOVVHT2R2QXM0eHlHVlptQXhLS0lybXgyNjVhN1J4Y0VI?oc=5",
+"published": "2026-12-28T12:22+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Directly alters rental agreements, evictions, and dispute rules.",
+"watch": false,
+"also": [
+"Gulf News"
+],
+"topic": "ejari"
+},
+{
+"id": "5d50c54f6564",
+"headline": "Abu Dhabi Targets Strong Residential Sales Growth by 2027",
+"summary": "The capital is gearing up for robust residential sales expansion heading toward 2027. Market indicators point to sustained upward momentum for property buyers.",
+"why": "It signals continued developer confidence and growth in the wider UAE residential market.",
+"source": "Magzter",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakp2S3dEdmwtMjdmaXNSVnVFX3k3a3pCaEVObWI1elYtZGNKR2FvRzhfU0lXNzRLX1RKS3JNNURzZURFWi1JYnJzMS1DcTZBLTRaNG9kcHQwa3psc2t6T0NHRUZjUkhLal93UXZKMFZRSjUzcTcwdzJaTmJLOTNOUzBzYXRjNnpIR0NRdHRfci1LbEpBMW1YZ3o3NjlzY3hma1N6dGc2bE5VUXdIVjlMNGxOV01ITlBzdUV1YUNn?oc=5",
+"published": "2026-12-28T04:34+04:00",
+"category": "Developer news",
+"impact": "Medium",
+"impact_reason": "Highlights positive sales outlook and sector growth.",
+"watch": false,
+"also": [
+"Gulf Today"
+],
+"topic": "abu dhabi"
+},
+{
+"id": "23ada2f0e0e7",
+"headline": "Sharjah Budget Enhances Real Estate Sector Appeal",
+"summary": "Sharjah's latest financial budget is designed to increase the attractiveness of the local property market. Government spending aims to bolster investor confidence.",
+"why": "Fiscal allocations directly impact regional property sentiment and investment appeal.",
+"source": "Gulf Today",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWRmZ25TVk8zZGFXZHl4QW14RVVXQjFqMHZZcVRaQWxnbzhEd0VGTnRJeUMwMkVzTllxM1dWXzd4QTNpMnY2QUlzc2lMTmR1azhNMWdDLTBrTWZwdXdselpFZ3Vhb3VOSmxpY3VxQU8wLWV4amhtMjlpYklvTGlWbnoxd3hoOFAtaGt4ZmxzQWZkMl93MGdJTGtydldtNHlQbGkw?oc=5",
+"published": "2026-12-28T16:43+04:00",
+"category": "Regulation & fees",
+"impact": "Low",
+"impact_reason": "Boosts regional market appeal through government spending.",
+"watch": true,
+"topic": "sharjah"
 }
 ]

@@ -334,6 +334,33 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Alters tenant eviction and rental dispute procedures."
+  },
+  "5d50c54f6564": {
+   "relevant": true,
+   "headline": "Abu Dhabi Targets Strong Residential Sales Growth by 2027",
+   "summary": "The capital is gearing up for robust residential sales expansion heading toward 2027. Market indicators point to sustained upward momentum for property buyers.",
+   "why": "It signals continued developer confidence and growth in the wider UAE residential market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Highlights positive sales outlook and sector growth."
+  },
+  "23ada2f0e0e7": {
+   "relevant": true,
+   "headline": "Sharjah Budget Enhances Real Estate Sector Appeal",
+   "summary": "Sharjah's latest financial budget is designed to increase the attractiveness of the local property market. Government spending aims to bolster investor confidence.",
+   "why": "Fiscal allocations directly impact regional property sentiment and investment appeal.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Boosts regional market appeal through government spending."
+  },
+  "1ac9b3c60fc0": {
+   "relevant": true,
+   "headline": "Dubai Introduces Seven Key Rental Law Updates",
+   "summary": "New rental regulations cover important changes regarding evictions, Ejari registrations, and dispute resolutions. Landlords and tenants must navigate these updated legal frameworks.",
+   "why": "Regulatory changes directly affect tenancy rights, rental management, and landlord-tenant relations.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly alters rental agreements, evictions, and dispute rules."
   }
  }
 }
