@@ -19,9 +19,9 @@
    "headline": "Dubai Shortens Landlord Eviction Notice Period to Three Months",
    "summary": "Landlords in Dubai must now provide a three-month eviction notice under updated legislation. This change alters the timeline for reclaiming properties.",
    "why": "It directly alters tenant-landlord regulations and notice requirements in Dubai.",
-   "age_hours": 4.6,
+   "age_hours": 5.0,
    "topic": "Regulation & fees",
-   "more": 4
+   "more": 5
   },
   {
    "id": "1ac9b3c60fc0",
@@ -42,7 +42,7 @@
    "headline": "Dubai Introduces Seven Key Rental Law Updates",
    "summary": "New rental regulations cover important changes regarding evictions, Ejari registrations, and dispute resolutions. Landlords and tenants must navigate these updated legal frameworks.",
    "why": "Regulatory changes directly affect tenancy rights, rental management, and landlord-tenant relations.",
-   "age_hours": 4.9,
+   "age_hours": 5.4,
    "topic": "ejari"
   },
   {
@@ -64,7 +64,7 @@
    "headline": "New Dubai tenancy legislation alters rules for landlords and tenants",
    "summary": "Dubai has introduced updated tenancy regulations that change the legal landscape for leasing. These modifications outline fresh guidelines for both property owners and renters.",
    "why": "Regulatory updates directly affect rental yields, tenant relations, and leasing practices.",
-   "age_hours": 11.3,
+   "age_hours": 11.7,
    "topic": "Regulation & fees"
   },
   {
@@ -83,7 +83,7 @@
    "headline": "UAE Introduces Ten-Year Golden Visa Program",
    "summary": "The UAE has launched a ten-year residency visa initiative. This program aims to attract long-term foreign investment and talent.",
    "why": "Residency rules directly influence foreign property buyer interest and market demand.",
-   "age_hours": 1.0,
+   "age_hours": 1.5,
    "topic": "golden visa"
   },
   {
@@ -105,7 +105,7 @@
    "headline": "Abu Dhabi Property Prices Projected to Rise Moderately",
    "summary": "Prices and rents in Abu Dhabi are expected to climb moderately by 2027. Buyers will simultaneously benefit from increased housing options.",
    "why": "It forecasts future price trends and supply growth in the capital.",
-   "age_hours": 4.8,
+   "age_hours": 5.3,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -125,7 +125,7 @@
    "headline": "Abu Dhabi cuts villa building permit processing times significantly",
    "summary": "Permit processing times for building villas in Abu Dhabi have been reduced by almost half. This streamlining aims to speed up residential development.",
    "why": "Faster approvals reduce construction delays and costs for developers and homeowners.",
-   "age_hours": 5.4,
+   "age_hours": 5.8,
    "topic": "abu dhabi"
   },
   {
@@ -144,7 +144,7 @@
    "headline": "Dubai Updates Rental Laws Regarding Evictions and Dispute Resolution",
    "summary": "Dubai has introduced updated rental regulations affecting property evictions, Ejari registrations, and dispute resolution processes. These changes aim to reshape the landlord and tenant legal landscape.",
    "why": "It modifies the legal framework governing Dubai rental agreements and tenant rights.",
-   "age_hours": 4.5,
+   "age_hours": 5.0,
    "topic": "ejari"
   },
   {
@@ -168,7 +168,7 @@
    "headline": "Updated tenancy laws strengthen trust in Dubai property market",
    "summary": "Recent tenancy regulations are expected to enhance overall sentiment and confidence in Dubai real estate. Industry experts note these legal changes support a healthier leasing environment.",
    "why": "Positive market sentiment supports ongoing buyer and investor confidence.",
-   "age_hours": 6.4,
+   "age_hours": 6.9,
    "topic": "Macro & geopolitics"
   },
   {
@@ -187,17 +187,17 @@
    "headline": "Sharjah Budget Enhances Real Estate Sector Appeal",
    "summary": "Sharjah's latest financial budget is designed to increase the attractiveness of the local property market. Government spending aims to bolster investor confidence.",
    "why": "Fiscal allocations directly impact regional property sentiment and investment appeal.",
-   "age_hours": 0.6,
+   "age_hours": 1.0,
    "topic": "sharjah"
   }
  ],
  "window_hours": 24,
- "count_relevant": 18,
- "count_fetched": 384,
+ "count_relevant": 19,
+ "count_fetched": 382,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-28T17:17+04:00",
- "saved_at": "2026-12-28T17:17+04:00"
+ "as_of": "2026-12-28T17:44+04:00",
+ "saved_at": "2026-12-28T17:44+04:00"
 }

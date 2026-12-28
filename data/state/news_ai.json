@@ -361,6 +361,15 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Directly alters rental agreements, evictions, and dispute rules."
+  },
+  "2423613e7bfd": {
+   "relevant": true,
+   "headline": "Dubai launches new rental laws and restructures dispute center",
+   "summary": "Dubai has updated its rental regulations and reorganized the Rental Disputes Centre. These changes aim to streamline tenancy issues in the emirate.",
+   "why": "It directly affects landlord-tenant legal frameworks and dispute resolutions in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant rights and rental dispute resolution processes significantly."
   }
  }
 }
