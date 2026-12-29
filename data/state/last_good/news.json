@@ -1,29 +1,6 @@
 {
  "top": [
   {
-   "id": "5e06c2d782b6",
-   "title": "Dubai\u2019s new rental laws cut eviction notice to 3 months from a year: What tenants, landlords and Indian investors should know | Real Estate News",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPemZPZmwzdDlEbzZPZmI3bzZzOF95TlV5eWdGcEJOdlcyZFhvOW1BM3FHTlUxYmJUdXQ4QllTS1BBbV9iU2c1YnNjcE5NQ1hfelFVU1g5WUE4aDZsLVhOUk85YnVIOGNXM01ETEJfZkl3ek11RGVWUG53WEhUZWlMaE11RnJ4M0huVi1BUDlXWFAwTGxEcGl4Yzg2Wkw3X1JBMVU4YWMtTGhkZnFrWTFHdXY0Z1BCejhDeUMzXzB2QzE5RnFtZWVHODFsU2tmczZfSnkyVmVoU0VxaFNjdjNubUI4eHhGYXFOa05hRDdYQ2RlbDFLWjUzSGxxUVFMSVVXVFVXcW1VZlFxZWszS096a2c4bHd6ZGxjOHfSAZoCQVVfeXFMT3pmT2ZsM3Q5RG82T2ZiN282czhfeU5VeXlnRnBCTnZXMmRYbzltQTNxR05VMWJiVHV0OEJZU0tQQW1fYlNnNWJzY3BOTUNYX3pRVVNYOVlBOGg2bC1YTlJPOWJ1SDhjVzNNRExCX2ZJd3pNdURlVlBud1hIVGVpTGhNdUZyeDNIblYtQVA5V1hQMExsRHBpeGM4NlpMN19SQTFVOGFjLUxoZGZxa1kxR3V2NGdQQno4Q3lDM18wdkMxOUZxbWVlRzgxbFNrZnM2X0p5MlZlaFNFcWhTY3Yzbm1COHh4RmFxTmtOYUQ3WENkZWwxS1o1M0hscVFRTElVV1RVV3FtVWZRcWVrM0tPemtnOGx3emRsYzh3?oc=5",
-   "source": "Hindustan Times",
-   "kind": "search",
-   "published": "2026-12-29T09:09+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes tenant eviction timelines and impacts landlord rights.",
-   "watch": true,
-   "also": [
-    "Hindustan Times"
-   ],
-   "headline": "Dubai reduces rental eviction notice period to three months",
-   "summary": "New legislation shortens the required landlord notification window for property evictions. This shift significantly impacts both local tenants and property investors.",
-   "why": "Rental regulations directly affect investor yields and tenant stability.",
-   "age_hours": 4.9,
-   "topic": "Regulation & fees",
-   "more": 3
-  },
-  {
    "id": "72b988830262",
    "title": "Dubai real estate crackdown: 106 offices suspended, 1,228 warnings issued",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVdxZU1TOS1QX1pMcGxWY0VyVnh3VXhiZmoxaWY3ZE1odENja2NIRjc5RzVHSFlNT1R6V2hMbUJldXJZSXVhemtKV1dDNG1TdTZtNDVmSDdNX1JXTk9SYW44dmljZGFSUW96T29QRzhvS25lbnFWNFhpem1Wc1VnTDREZG1raDNhRG9zTnZrRGtlakt5WldndTkxT2Jmc284QjlkMmlPdlVJenhmZnBWZGJ5cDh2NEMteUE?oc=5",
@@ -37,13 +14,40 @@
    "impact_reason": "Enforces strict compliance across Dubai brokerages.",
    "watch": false,
    "also": [
-    "Gulf Business",
     "Gulf Business"
    ],
    "headline": "Authorities suspend multiple real estate offices in Dubai",
    "summary": "Regulators cracked down on compliance by suspending over a hundred offices and issuing numerous warnings.",
    "why": "Regulatory enforcement maintains market integrity and protects investors.",
-   "age_hours": 2.7,
+   "age_hours": 4.3,
+   "topic": "Regulation & fees",
+   "more": 1
+  },
+  {
+   "id": "0b38c76de46e",
+   "title": "Dubai's new 3-month eviction rule: Can tenants still negotiate 12 months' notice?",
+   "link": "https://gulfnews.com/living-in-uae/housing/dubai-three-month-eviction-notice-negotiate-12-months-1.500799107",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-29T10:18+04:00",
+   "tags": [
+    "Living-Housing",
+    "Dubai",
+    "Property"
+   ],
+   "teaser": "Dubai: Three months instead of 12 \u2013 Dubai\u2019s new eviction notice rules have raised questions about how much time tenants have to find a new home and what rights they still have. Law No. (31) of 2026 amends Dubai\u2019s existing rental legislation, requiring landlords to notify tenants of the reasons for eviction at least three months before the proposed eviction date , unless both parties agree otherwis",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly impacts leasing agreements and tenant stability.",
+   "watch": false,
+   "also": [
+    "Gulf News",
+    "Gulf News"
+   ],
+   "headline": "Tenant rights under Dubai's new eviction notice timeline",
+   "summary": "Law No. (31) of 2026 introduces a three-month eviction notice period. Tenants and analysts are evaluating what negotiation rights remain under the updated rules.",
+   "why": "Understanding rental law changes is vital for property management and leasing.",
+   "age_hours": 5.4,
    "topic": "Regulation & fees"
   },
   {
@@ -62,30 +66,91 @@
    "headline": "UAE Introduces Ten-Year Golden Visa Program",
    "summary": "The UAE has launched a ten-year residency visa initiative. This program aims to attract long-term foreign investment and talent.",
    "why": "Residency rules directly influence foreign property buyer interest and market demand.",
-   "age_hours": 21.8,
+   "age_hours": 23.4,
    "topic": "golden visa"
   },
   {
-   "id": "bcf58603cb40",
-   "title": "Sharjah\u2019s 2027 budget boosts property sector appeal: SRERD | Gulf Today - newspaper",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVdobHlYa0NwcGNmdGxiN2dLem1aX1ZFS0d2d1AwZjFwNF9XdkJ5LS14dkQ0SGlsTDJRYnNYTFpMbVNtQVkyWlRfWlpxd3Z1dm1SOGsxaTBqMWJXUzhkSnBDZUdwUl9YUGxSNlA1SWs2cW1HeVNoMm5ucTVyMEZmUFR2S3BBYzM1ZGFMX3dBSEc5Q2RjVjVpSzZUVUhEZzAyaThDTHBRSVMzcUJzUXc?oc=5",
-   "source": "Magzter",
+   "id": "6c11def60564",
+   "title": "Heading to Burj Khalifa on New Year\u2019s Eve? Here\u2019s your guide to Dubai road closures, Metro timings and parking",
+   "link": "https://economymiddleeast.com/news/heading-to-burj-khalifa-on-new-years-eve-heres-your-guide-to-dubai-road-closures-metro-timings-and-parking/?utm_source=rss&utm_medium=rss&utm_campaign=heading-to-burj-khalifa-on-new-years-eve-heres-your-guide-to-dubai-road-closures-metro-timings-and-parking",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-29T15:19+04:00",
+   "tags": [
+    "Dubai"
+   ],
+   "teaser": "Dubai will extend public transport operating hours and introduce phased road closures on Thursday, December 31, 2026, as the emirate prepares to welcome 2027 with 42 fireworks displays across 33 locations. Dubai Metro will operate continuously for 44 hours, while Dubai Tram will run for 43 consecutive hours, according to the latest updates shared by [\u2026] The post Heading to Burj Khalifa on New Year",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Infrastructure that can move area demand",
+   "watch": false,
+   "headline": "Heading to Burj Khalifa on New Year\u2019s Eve? Here\u2019s your guide to Dubai road closures, Metro timings and parking",
+   "summary": "",
+   "why": "infrastructure can shift which areas buyers favour over time (analysis, not a forecast).",
+   "age_hours": 0.4,
+   "topic": "metro"
+  },
+  {
+   "id": "45f0154bc8db",
+   "title": "Abu Dhabi announces new rental index allowing increases up to 20 per cent",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-12-29T15:02+04:00",
+   "tags": [],
+   "teaser": "Abu Dhabi is to introduce a new rental index for residential renewals from January, allowing increases of up to 20 per cent. The index will replace the 5 per cent rent cap across the emirate and end the temporary rent freeze introduced in the middle of this year. The system will also regulate permissible rent increases during tenancy contract renewal. Under the new rules, led by Abu Dhabi Real Est",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "New market data or report",
+   "watch": false,
+   "headline": "Abu Dhabi announces new rental index allowing increases up to 20 per cent",
+   "summary": "",
+   "why": "fresh data on prices or supply, useful context when discussing value and timing.",
+   "age_hours": 0.7,
+   "topic": "abu dhabi",
+   "more": 2
+  },
+  {
+   "id": "b05b12219915",
+   "title": "Dubai announces road closures and revised Metro timings for New Year\u2019s Eve",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9Id1FEZFJiQzhjQ1hscUdiUnpGNVdsbVJhbXFHXzlDNUhnQ1d2Sm1nRmxDYldES2VBWnF3T0hWYV9jNUp6QVdBakFpV3JMTHlmcHpJNUdyZllYNzFpclJZWWFqN1Y5S1E1UENpRDNTQlU0aWxyZTZSQk1yVm55UkVNRnVXR0phdm5PWVFXRk82ZkxFWWVOLXFVVTV6eF9jWDNMVUxjMnhIVW94Uk9TcWUzclN2bk14U2N6NC02SF9yUQ?oc=5",
+   "source": "Arabian Business",
    "kind": "search",
-   "published": "2026-12-29T03:56+04:00",
+   "published": "2026-12-29T14:53+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Developer news",
+   "category": "Infrastructure",
    "impact": "Medium",
-   "impact_reason": "Boosts regional investor confidence and market demand.",
-   "watch": true,
-   "also": [
-    "Gulf Today"
+   "impact_reason": "Infrastructure that can move area demand",
+   "watch": false,
+   "headline": "Dubai announces road closures and revised Metro timings for New Year\u2019s Eve",
+   "summary": "",
+   "why": "infrastructure can shift which areas buyers favour over time (analysis, not a forecast).",
+   "age_hours": 0.8,
+   "topic": "metro"
+  },
+  {
+   "id": "53763d94a04a",
+   "title": "ADREC and ADGM introduce new index-based framework for residential tenancy renewals from January 1",
+   "link": "https://economymiddleeast.com/news/adrec-and-adgm-introduce-new-index-based-framework-for-residential-tenancy-renewals-from-january-1/?utm_source=rss&utm_medium=rss&utm_campaign=adrec-and-adgm-introduce-new-index-based-framework-for-residential-tenancy-renewals-from-january-1",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-29T14:21+04:00",
+   "tags": [
+    "Abu Dhabi",
+    "ADGM",
+    "Property"
    ],
-   "headline": "Sharjah budget announcements enhance local property sector appeal",
-   "summary": "The latest budget allocations from Sharjah are expected to increase investor interest in the emirate's real estate market.",
-   "why": "Government spending plans directly influence regional property market confidence.",
-   "age_hours": 10.1,
-   "topic": "sharjah"
+   "teaser": "Abu Dhabi Real Estate Centre (ADREC), an affiliate of the Department of Municipalities and Transport and the custodian and regulator of Abu Dhabi\u2019s real estate sector, and the Registration Authority (RA) of ADGM, which oversees real estate regulation on Al Maryah Island and Al Reem Island, have jointly introduced a new index-based framework for residential [\u2026] The post ADREC and ADGM introduce new",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "New market data or report",
+   "watch": false,
+   "headline": "ADREC and ADGM introduce new index-based framework for residential tenancy renewals from January 1",
+   "summary": "",
+   "why": "fresh data on prices or supply, useful context when discussing value and timing.",
+   "age_hours": 1.3,
+   "topic": "Supply & market reports"
   },
   {
    "id": "60d6f1c3d5c0",
@@ -109,7 +174,7 @@
    "headline": "Greenback Stays Strong Near Two-Year High",
    "summary": "The U.S. dollar hovered near a 21-month peak amid global geopolitical tensions and anticipated Federal Reserve tightening. Because the UAE dirham is pegged to the dollar, this strength directly impacts local financing costs.",
    "why": "A strong dollar influences local currency stability and investor financing costs.",
-   "age_hours": 1.0,
+   "age_hours": 2.7,
    "topic": "Rates & mortgages"
   },
   {
@@ -125,15 +190,11 @@
    "impact": "Medium",
    "impact_reason": "Provides vital market foresight for investors.",
    "watch": false,
-   "also": [
-    "Gulf News"
-   ],
    "headline": "Projections for property prices and rents in UAE",
    "summary": "Market analysts share forecasts regarding where property valuations and rental rates are heading across Dubai and Abu Dhabi.",
    "why": "Price and rent forecasts guide buyer and investor decisions.",
-   "age_hours": 8.1,
-   "topic": "abu dhabi",
-   "more": 1
+   "age_hours": 9.8,
+   "topic": "abu dhabi"
   },
   {
    "id": "dadd4aac6ccc",
@@ -151,80 +212,18 @@
    "headline": "Stake completes initial property tokenisation deal in City Walk",
    "summary": "The fractional ownership platform has successfully tokenized its first transaction involving two apartments in City Walk.",
    "why": "Digital tokenisation represents a growing trend in real estate investment access.",
-   "age_hours": 12.3,
+   "age_hours": 13.9,
    "topic": "Developer news"
-  },
-  {
-   "id": "cff70e91330a",
-   "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-   "link": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
-   "source": "The National",
-   "kind": "outlet",
-   "published": "2026-12-28T20:14+04:00",
-   "tags": [],
-   "teaser": "The UAE Central Bank has cut its growth forecast for the Arab world\u2019s second-largest economy next year to 9.4 per cent, while raising its outlook for non-oil activity. Real gross domestic product is projected to expand by 9.4 per cent in 2027, compared with an estimated 1.3 per cent this year, the regulator said in its Quarterly Economic Review for December, published on Monday, Wam reported. In i",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Shifts broader economic outlook and investor sentiment.",
-   "watch": false,
-   "headline": "UAE Central Bank Lowers 2027 GDP Forecast",
-   "summary": "The UAE Central Bank reduced its overall 2027 growth projection to 9.4 percent while boosting expectations for the non-oil sector. Real GDP is anticipated to experience significant expansion compared to previous figures.",
-   "why": "Broader economic performance heavily influences investor confidence and real estate market momentum.",
-   "age_hours": 17.8,
-   "topic": "oil"
-  },
-  {
-   "id": "c0c5fb71386d",
-   "title": "Abu Dhabi Reduces Villa Building Permit Times By 48%",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDV3MGViQjJYUXJaLXpCdldlLTQySndjakczb0pXU0RGLVRWTTZEQkx0OHRLTW85bC1qWWdpVHF2cnV5Q2tfamNsQTVVNFNYS3huc2k5VFVoR1MwNHM1OEFtZFNBOFhQaGVwaW1sd1RvYWl0MkNGdzlUWkF2YlM0TzZtOWpPbEtQWnlEZExqdw?oc=5",
-   "source": "MEP Middle East",
-   "kind": "search",
-   "published": "2026-12-29T12:14+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Accelerates construction timelines and reduces bureaucratic delays.",
-   "watch": false,
-   "headline": "Abu Dhabi Cuts Villa Permit Times",
-   "summary": "Abu Dhabi has successfully reduced villa building permit processing times by nearly half.",
-   "why": "Faster permitting speeds up project delivery and lowers development hurdles for villa builders.",
-   "age_hours": 1.8,
-   "topic": "abu dhabi"
-  },
-  {
-   "id": "7be770f76e74",
-   "title": "UAE property market poised for growth in 2027",
-   "link": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-29T13:14+04:00",
-   "tags": [
-    "Property"
-   ],
-   "teaser": "Dubai: Strong population growth, economic expansion and rising demand for commercial properties are expected to create new real estate investment opportunities in the UAE in 2027, despite global economic uncertainties and a substantial pipeline of residential developments. Bilal Moti, Chairman and CEO of Windmills Group, believes the UAE property market remains well positioned for sustainable long",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Offers long-term projections rather than immediate changes.",
-   "watch": false,
-   "also": [
-    "Gulf News",
-    "Gulf News"
-   ],
-   "headline": "UAE Real Estate Forecasted for 2027 Expansion",
-   "summary": "Continuous population gains and robust commercial demand are projected to generate fresh investment avenues across the UAE property sector by 2027. These positive fundamentals persist despite heavy residential delivery pipelines and global headwinds.",
-   "why": "Provides long-term market sentiment and investment outlook for agents.",
-   "age_hours": 0.8,
-   "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
- "count_relevant": 21,
- "count_fetched": 428,
+ "count_relevant": 26,
+ "count_fetched": 391,
  "feed_errors": {
-  "Khaleej Times": "HTTPError"
+  "Khaleej Times": "HTTPError",
+  "News search: Sharjah and Abu Dhabi": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2026-12-29T14:03+04:00",
- "saved_at": "2026-12-29T14:03+04:00"
+ "mode": "AI summaries for 16 of 24 stories; rules for the rest (gemini: HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.google)",
+ "as_of": "2026-12-29T15:41+04:00",
+ "saved_at": "2026-12-29T15:41+04:00"
 }
