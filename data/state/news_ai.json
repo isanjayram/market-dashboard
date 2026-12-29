@@ -1,159 +1,4 @@
 {
- "2026-12-27": {
-  "2945001299c4": {
-   "relevant": true,
-   "headline": "NRIs face a fast-approaching December 31 Indian tax deadline.",
-   "summary": "Non-resident Indians owning Dubai real estate must address tax compliance before the year ends. Failing to meet the deadline could trigger regulatory penalties.",
-   "why": "It directly affects Indian nationals investing in Dubai property regarding overseas tax compliance.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Affects tax compliance and financial penalties for NRI investors."
-  },
-  "e467407c8b59": {
-   "relevant": true,
-   "headline": "Rental yields and Golden Visas attract US buyers to Dubai.",
-   "summary": "American investors are increasingly targeting the Dubai property market driven by strong rental returns and residency benefits. These factors continue to boost foreign buyer demand.",
-   "why": "It highlights key investor drivers shaping current market demand from American nationals.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Highlights key demand drivers from a specific investor segment."
-  },
-  "557d939978b0": {
-   "relevant": true,
-   "headline": "Dubai implements fresh rental laws with mandatory lease registration.",
-   "summary": "The updated regulations introduce exclusive judge hearings, fee refunds up to 50 percent, and compulsory lease registrations. These changes aim to streamline tenancy dispute resolutions.",
-   "why": "It updates landlords and tenants on significant legal changes regarding lease agreements and dispute procedures.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Changes legal procedures and fees for landlords and tenants."
-  },
-  "6e17a466b56c": {
-   "relevant": true,
-   "headline": "Dubai International Airport relocation to Al Maktoum targets 2032.",
-   "summary": "Full closure of Dubai International is not imminent, but a phased transition to Al Maktoum International is scheduled for 2032. This long-term aviation shift will transform surrounding urban planning.",
-   "why": "It provides clarity on major aviation infrastructure shifts affecting long-term city development.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Outlines long-term infrastructure shifts impacting future urban growth."
-  },
-  "4189ee094a77": {
-   "relevant": true,
-   "headline": "New transport links will influence Dubai property buying spots by 2027.",
-   "summary": "Upcoming road, rail, and metro expansions are set to redefine high-demand residential areas across the emirate. Buyers should evaluate transit connectivity when picking future locations.",
-   "why": "It connects upcoming infrastructure projects directly to real estate investment decisions.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Helps buyers identify high-potential areas based on transit access."
-  },
-  "c8db385db722": {
-   "relevant": true,
-   "headline": "Addressing bank account requirements for overseas Dubai property buyers.",
-   "summary": "Non-residents often question whether a local bank account is mandatory to finalize property transactions in Dubai. Clear guidance helps international purchasers navigate remote buying requirements.",
-   "why": "It answers a practical transaction question for overseas buyers looking to invest locally.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Provides general guidance for an individual overseas buyer scenario."
-  },
-  "55833de0078b": {
-   "relevant": false,
-   "headline": "Family reaps rewards from timely Ajman townhouse purchase.",
-   "summary": "A family successfully bought a five-bedroom Ajman townhouse for over Dh1 million, seeing strong value appreciation.",
-   "why": "It is a personal human-interest story focused on a specific end-user purchase outside Dubai.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Single personal anecdote with no broader market impact."
-  },
-  "d323318d3e84": {
-   "relevant": true,
-   "headline": "Dubai introduces new legislation governing rental disputes and contracts.",
-   "summary": "The emirate has rolled out updated legal frameworks targeting tenancy agreements and dispute resolutions. These rules provide clearer guidelines for both property owners and renters.",
-   "why": "It informs stakeholders of new legal frameworks impacting rental agreements and dispute resolutions.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Updates legal processes for tenancy contracts and dispute resolution."
-  },
-  "f4c4d0b07510": {
-   "relevant": true,
-   "headline": "Dubai Real Estate Trends for 2027",
-   "summary": "Analysts outline the major market shifts anticipated to influence Dubai property in 2027. These projected trends will help investors prepare for upcoming market cycles.",
-   "why": "Provides a forward-looking perspective on future market conditions and trends.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Outlines future market direction for strategic planning."
-  },
-  "cc176be88ef0": {
-   "relevant": true,
-   "headline": "New Dubai Rental Eviction Notice Rules",
-   "summary": "Landlords must provide a three-month eviction notice starting January 1st under updated rental regulations. This change alters the legal timeline for tenant removals.",
-   "why": "Directly impacts tenancy regulations and landlord-tenant legal obligations.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes legal timelines for tenant evictions."
-  },
-  "d58dd2015e62": {
-   "relevant": true,
-   "headline": "Builders in Dubai make health and wellness a priority",
-   "summary": "Real estate developers across Dubai are integrating health-focused features into upcoming residential projects. This design shift aims to attract buyers seeking healthier living environments.",
-   "why": "Wellness amenities are becoming a major selling point for new properties.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Influences buyer preferences and project design trends."
-  },
-  "8e3e7bf809e3": {
-   "relevant": true,
-   "headline": "Dubai updates rental legislation ahead of 2027 changes",
-   "summary": "Authorities have revised local tenancy laws impacting both property owners and renters. The updates outline new rules that will take full effect by 2027.",
-   "why": "Rental law updates directly alter landlord and tenant obligations.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Directly impacts leasing rules and tenant stability."
-  },
-  "224c58b55a89": {
-   "relevant": true,
-   "headline": "Dubai moves rental disputes to judges and sets eviction notice",
-   "summary": "The emirate has transitioned rent dispute handling to court judges. Additionally, landlords must now provide a 90-day notice period for tenant evictions.",
-   "why": "Changes the legal process for resolving tenancy disputes and evictions.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Alters legal dispute procedures and eviction timelines."
-  },
-  "43860c744500": {
-   "relevant": true,
-   "headline": "New decree regulates Dubai rental disputes and landlord relations",
-   "summary": "A fresh legislative decree governs the Rental Disputes Centre in Dubai. The framework provides clearer guidelines for managing relations between property owners and tenants.",
-   "why": "Establishes formal governance for tenancy relationships and dispute resolution.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Redefines dispute resolution and landlord-tenant legal frameworks."
-  },
-  "d707d2ac5959": {
-   "relevant": false,
-   "headline": "Nairobi Luxury Property Outpaces Dubai Growth",
-   "summary": "Nairobi luxury real estate experienced a ten percent increase in values, growing faster than Dubai.",
-   "why": "This news focuses on Nairobi's property market rather than Dubai's real estate sector.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "No direct effect on the local Dubai market."
-  },
-  "3b03669156c0": {
-   "relevant": true,
-   "headline": "Dubai introduces new regulations for tenancy contracts and evictions",
-   "summary": "Updated legal frameworks govern rental contracts and eviction procedures in the emirate. These changes aim to streamline landlord and tenant relations.",
-   "why": "New rental laws directly affect property management, landlord rights, and tenant stability in Dubai.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes legal framework for tenancies and evictions."
-  },
-  "60baaf242210": {
-   "relevant": true,
-   "headline": "Dubai makes lease registration mandatory and assigns judges to rental disputes",
-   "summary": "Lease registrations are now compulsory under the latest legal updates. Additionally, rental disputes will be handled directly by judges.",
-   "why": "Mandatory lease registration and judicial oversight alter how rental agreements and disputes are handled.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Alters lease registration and dispute resolution processes."
-  }
- },
  "2026-12-28": {
   "a758a6d9b057": {
    "relevant": true,
@@ -370,6 +215,143 @@
    "category": "Regulation & fees",
    "impact": "High",
    "impact_reason": "Changes tenant rights and rental dispute resolution processes significantly."
+  }
+ },
+ "2026-12-29": {
+  "522a6a5ba403": {
+   "relevant": false,
+   "headline": "Gold rises following dip caused by US rates",
+   "summary": "Gold prices ticked upward as bargain hunters entered the market. Investors are now awaiting Federal Reserve minutes for rate clues.",
+   "why": "This news focuses on global commodity prices rather than the local real estate market.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Precious metals movement affects broader investor sentiment."
+  },
+  "5e06c2d782b6": {
+   "relevant": true,
+   "headline": "Dubai reduces rental eviction notice period to three months",
+   "summary": "New legislation shortens the required landlord notification window for property evictions. This shift significantly impacts both local tenants and property investors.",
+   "why": "Rental regulations directly affect investor yields and tenant stability.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant eviction timelines and impacts landlord rights."
+  },
+  "bcf58603cb40": {
+   "relevant": true,
+   "headline": "Sharjah budget announcements enhance local property sector appeal",
+   "summary": "The latest budget allocations from Sharjah are expected to increase investor interest in the emirate's real estate market.",
+   "why": "Government spending plans directly influence regional property market confidence.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Boosts regional investor confidence and market demand."
+  },
+  "72b988830262": {
+   "relevant": true,
+   "headline": "Authorities suspend multiple real estate offices in Dubai",
+   "summary": "Regulators cracked down on compliance by suspending over a hundred offices and issuing numerous warnings.",
+   "why": "Regulatory enforcement maintains market integrity and protects investors.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Enforces strict compliance across Dubai brokerages."
+  },
+  "0b38c76de46e": {
+   "relevant": true,
+   "headline": "Tenant rights under Dubai's new eviction notice timeline",
+   "summary": "Law No. (31) of 2026 introduces a three-month eviction notice period. Tenants and analysts are evaluating what negotiation rights remain under the updated rules.",
+   "why": "Understanding rental law changes is vital for property management and leasing.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly impacts leasing agreements and tenant stability."
+  },
+  "55bdc044a1a7": {
+   "relevant": false,
+   "headline": "Dubai court dismisses massive property management lawsuit claim",
+   "summary": "A local court threw out a multi-million dirham compensation claim against an owners' committee representative due to lack of proof.",
+   "why": "This is a specific litigation case that does not impact general market trends.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Isolated legal case with no broad market impact."
+  },
+  "c01c0b5aff72": {
+   "relevant": true,
+   "headline": "Projections for property prices and rents in UAE",
+   "summary": "Market analysts share forecasts regarding where property valuations and rental rates are heading across Dubai and Abu Dhabi.",
+   "why": "Price and rent forecasts guide buyer and investor decisions.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides vital market foresight for investors."
+  },
+  "dadd4aac6ccc": {
+   "relevant": true,
+   "headline": "Stake completes initial property tokenisation deal in City Walk",
+   "summary": "The fractional ownership platform has successfully tokenized its first transaction involving two apartments in City Walk.",
+   "why": "Digital tokenisation represents a growing trend in real estate investment access.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Demonstrates growth in fractional real estate investment models."
+  },
+  "cff70e91330a": {
+   "relevant": true,
+   "headline": "UAE Central Bank Lowers 2027 GDP Forecast",
+   "summary": "The UAE Central Bank reduced its overall 2027 growth projection to 9.4 percent while boosting expectations for the non-oil sector. Real GDP is anticipated to experience significant expansion compared to previous figures.",
+   "why": "Broader economic performance heavily influences investor confidence and real estate market momentum.",
+   "category": "Macro & geopolitics",
+   "impact": "Medium",
+   "impact_reason": "Shifts broader economic outlook and investor sentiment."
+  },
+  "c0c5fb71386d": {
+   "relevant": true,
+   "headline": "Abu Dhabi Cuts Villa Permit Times",
+   "summary": "Abu Dhabi has successfully reduced villa building permit processing times by nearly half.",
+   "why": "Faster permitting speeds up project delivery and lowers development hurdles for villa builders.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Accelerates construction timelines and reduces bureaucratic delays."
+  },
+  "d995592a993d": {
+   "relevant": true,
+   "headline": "Dubizzle Launches AI Property Valuations",
+   "summary": "Dubizzle has rolled out TruEstimate, an artificial intelligence tool providing property valuations across the UAE market.",
+   "why": "New valuation tools improve pricing transparency for buyers and sellers in the local market.",
+   "category": "Supply & market reports",
+   "impact": "Low",
+   "impact_reason": "Improves data accessibility without altering market fundamentals."
+  },
+  "690a94fb56f4": {
+   "relevant": false,
+   "headline": "Al Mujassam Publishes Villa Portfolio",
+   "summary": "Al Mujassam has published a portfolio showcasing nine completed villa projects across six communities.",
+   "why": "This is a company portfolio showcase rather than a broader market or regulatory update.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Marketing material with no broader market impact."
+  },
+  "c973f9ff7b73": {
+   "relevant": true,
+   "headline": "Stake RWA Tokenises US Healthcare Fund",
+   "summary": "Dubai-based platform Stake RWA has launched a tokenized offering valued at AED 368 on a US healthcare property fund.",
+   "why": "Highlights the growing adoption of real estate tokenization and cross-border fractional investing from Dubai.",
+   "category": "Developer news",
+   "impact": "Low",
+   "impact_reason": "Niche financial product launch with limited immediate local impact."
+  },
+  "d2c18f4da312": {
+   "relevant": false,
+   "headline": "FIA Closes Inquiries Into Dubai Properties",
+   "summary": "The Islamabad FIA Anti-Corruption Circle has closed inquiries concerning 58 properties located in Dubai.",
+   "why": "This is a foreign law enforcement matter regarding overseas asset investigations rather than local property news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Foreign legal proceedings with no direct effect on UAE property."
+  },
+  "a6e128b4b69e": {
+   "relevant": false,
+   "headline": "Islamabad Shuts Down Dubai Property Probes",
+   "summary": "Anti-corruption authorities in Islamabad have officially shut down over 50 investigations linked to Dubai real estate holdings.",
+   "why": "Involves foreign political and legal proceedings rather than local real estate market conditions.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Relates to foreign anti-corruption probes, not domestic market changes."
   }
  }
 }

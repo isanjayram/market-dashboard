@@ -1,53 +1,4 @@
 {
-"a7fb51622e6e": {
-"id": "a7fb51622e6e",
-"title": "Sharjah to Fujairah in 25 minutes: Etihad Rail tickets start at Dh19",
-"link": "https://gulfnews.com/uae/etihad-rail-sharjah-tickets-al-dhaid-fujairah-dh19-1.500692359",
-"source": "Gulf News",
-"category": "Infrastructure",
-"published": "2026-09-29T18:08+04:00",
-"first_seen": "2026-09-29",
-"kind": "Infrastructure",
-"region": "Sharjah",
-"catalyst": {
-"name": "Etihad Rail passenger stations",
-"status": "Al Yalayis (Dubai) and Al Dhaid (Sharjah) open 30 Sep 2026",
-"source": "Gulf News",
-"url": "https://gulfnews.com/uae/dubai/etihad-rail-is-coming-to-dubai-what-changes-when-al-yalayis-station-opens-september-30-1.500679227"
-},
-"fields": {
-"project": null,
-"developer": null,
-"location": null,
-"type": null,
-"launch_date": null,
-"handover": null,
-"starting_price": null,
-"payment_plan": null
-}
-},
-"a3d91808c155": {
-"id": "a3d91808c155",
-"title": "Bayut launches AI search for conversational property discovery",
-"link": "https://www.thenationalnews.com/advertorial/2026/09/28/bayut-expands-conversational-property-discovery-with-new-ai-search/",
-"source": "The National",
-"category": "Developer news",
-"published": "2026-09-28T14:34+04:00",
-"first_seen": "2026-09-29",
-"kind": "Off-plan launch",
-"region": "UAE",
-"catalyst": null,
-"fields": {
-"project": null,
-"developer": null,
-"location": null,
-"type": null,
-"launch_date": null,
-"handover": null,
-"starting_price": null,
-"payment_plan": null
-}
-},
 "81db29914478": {
 "id": "81db29914478",
 "title": "Etihad Rail launches first Dubai to Abu Dhabi passenger train service",
@@ -5032,6 +4983,33 @@
 "project": null,
 "developer": null,
 "location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"dadd4aac6ccc": {
+"id": "dadd4aac6ccc",
+"title": "Stake completes initial property tokenisation deal in City Walk",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTUVZQlVrQ1JLYkVFdHpiMDk0TndyNS1OVEJjQ0VwdlgxQXRlSzhkd3BwS2VSWTd0SU9vblhJWlNRMzZRdUFKU0toLWwzM25JR3JqYktHLUd1OElpR05IbWhnRVVtbGM0YmswWEh4TXJiVHJNSXI2czBfNjZmbmdhbEVGTjIta2UwdDNTY1dBRldJV0hhemVKdUFjM3NLYmRUcl9nM25Fa2RRWVdCM1QyV2VzYnFyMW1VWndGYjlERlVEdGU1NTA4Tjg2M3Y4UjZVVWtJQjJYRmJYOVc2?oc=5",
+"source": "Arabian Business",
+"category": "Developer news",
+"published": "2026-12-29T01:47+04:00",
+"first_seen": "2026-12-29",
+"kind": "Off-plan launch",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Gold Line",
+"status": "approved 22 Apr 2026; due 9 Sep 2032 (18 stations, underground)",
+"source": "Dubai Media Office",
+"url": "https://www.mediaoffice.ae/en/news/2026/april/22-04/mohammed-bin-rashid-approves-dubai-metro-gold-line"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": "City Walk",
 "type": null,
 "launch_date": null,
 "handover": null,
