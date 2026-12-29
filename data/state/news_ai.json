@@ -487,6 +487,15 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Establishes formal guidelines for future rental price adjustments."
+  },
+  "e1c26f03ddfe": {
+   "relevant": true,
+   "headline": "Dubai introduces new three-month eviction rule for tenants",
+   "summary": "Dubai has implemented a shorter three-month notice period for certain tenant evictions. This shift alters traditional rental dispute timelines across the emirate.",
+   "why": "It directly impacts landlord and tenant legal obligations in Dubai's rental market.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes tenant eviction timelines and notice periods."
   }
  }
 }

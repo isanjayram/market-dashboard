@@ -19,7 +19,7 @@
    "headline": "Dubai reduces rental eviction notice period to three months.",
    "summary": "Landlords in Dubai can now issue eviction notices to tenants with a three-month warning instead of the previous twelve months. This change significantly alters the rental landscape for both property owners and renters.",
    "why": "This directly impacts tenancy laws, altering tenant security and landlord flexibility.",
-   "age_hours": 7.6,
+   "age_hours": 8.0,
    "topic": "Regulation & fees",
    "more": 3
   },
@@ -42,7 +42,7 @@
    "headline": "Dubai Property Investors Eligible For Three Residency Choices Up To 10 Years",
    "summary": "Property investors in Dubai can choose from three distinct residency pathways lasting up to ten years. These options aim to attract long-term foreign real estate investment.",
    "why": "Directly impacts buyer eligibility and long-term residency incentives for property investors.",
-   "age_hours": 1.1,
+   "age_hours": 1.6,
    "topic": "Regulation & fees"
   },
   {
@@ -58,13 +58,10 @@
    "impact": "Medium",
    "impact_reason": "Boosts regional investor confidence and market demand.",
    "watch": true,
-   "also": [
-    "Gulf Today"
-   ],
    "headline": "Sharjah budget announcements enhance local property sector appeal",
    "summary": "The latest budget allocations from Sharjah are expected to increase investor interest in the emirate's real estate market.",
    "why": "Government spending plans directly influence regional property market confidence.",
-   "age_hours": 12.8,
+   "age_hours": 13.2,
    "topic": "sharjah"
   },
   {
@@ -83,7 +80,7 @@
    "headline": "Rules For Landlords Failing To Provide 60-Day Notice Under Abu Dhabi Rent Index",
    "summary": "Abu Dhabi's new rental index outlines specific regulations regarding lease renewals and the consequences when landlords miss the mandatory 60-day notice period.",
    "why": "Affects tenancy renewal rules and landlord-tenant compliance in the capital.",
-   "age_hours": 0.3,
+   "age_hours": 0.8,
    "topic": "abu dhabi",
    "more": 6
   },
@@ -105,7 +102,7 @@
    "headline": "Dubai Metro To Operate For 44 Hours Straight During New Year",
    "summary": "The RTA announced that Dubai Metro will run continuously for 44 hours and the tram for 43 hours during New Year celebrations. This extension helps manage heavy holiday crowds and city transport.",
    "why": "Provides crucial infrastructure updates for holiday transit and accessibility.",
-   "age_hours": 0.9,
+   "age_hours": 1.4,
    "topic": "metro",
    "more": 1
   },
@@ -127,7 +124,7 @@
    "headline": "Dubai Outlines New Year Road Closures And Extended Public Transport Timings",
    "summary": "Dubai is extending public transit hours and implementing phased road closures for New Year celebrations across multiple fireworks locations. The transport network will operate non-stop to accommodate large crowds.",
    "why": "Details transportation adjustments affecting connectivity around major developments.",
-   "age_hours": 1.4,
+   "age_hours": 1.8,
    "topic": "metro"
   },
   {
@@ -149,7 +146,7 @@
    "headline": "Abu Dhabi Introduces Rental Index Permitting Up To 20 Percent Rent Increases",
    "summary": "Abu Dhabi is launching a residential rental index that allows hikes of up to 20 percent starting in January. This replaces the previous 5 percent cap and lifts the summer rent freeze.",
    "why": "Significantly alters tenant costs and landlord pricing flexibility in Abu Dhabi.",
-   "age_hours": 1.7,
+   "age_hours": 2.1,
    "topic": "abu dhabi"
   },
   {
@@ -176,7 +173,7 @@
    "headline": "ADREC And ADGM Launch New Tenancy Renewal Index Framework In January",
    "summary": "The Abu Dhabi Real Estate Centre and ADGM Registration Authority have partnered to introduce an index-based framework for residential lease renewals starting January 1. This system standardizes rent adjustments across designated zones.",
    "why": "Introduces a regulated framework governing rental increases in specific jurisdictions.",
-   "age_hours": 2.4,
+   "age_hours": 2.8,
    "topic": "Supply & market reports"
   },
   {
@@ -195,7 +192,7 @@
    "headline": "Stake completes initial property tokenisation deal in City Walk",
    "summary": "The fractional ownership platform has successfully tokenized its first transaction involving two apartments in City Walk.",
    "why": "Digital tokenisation represents a growing trend in real estate investment access.",
-   "age_hours": 14.9,
+   "age_hours": 15.4,
    "topic": "Developer news"
   },
   {
@@ -214,17 +211,17 @@
    "headline": "UAE Central Bank Lowers 2027 GDP Forecast",
    "summary": "The UAE Central Bank reduced its overall 2027 growth projection to 9.4 percent while boosting expectations for the non-oil sector. Real GDP is anticipated to experience significant expansion compared to previous figures.",
    "why": "Broader economic performance heavily influences investor confidence and real estate market momentum.",
-   "age_hours": 20.5,
+   "age_hours": 20.9,
    "topic": "oil"
   }
  ],
  "window_hours": 24,
  "count_relevant": 34,
- "count_fetched": 447,
+ "count_fetched": 450,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-29T16:42+04:00",
- "saved_at": "2026-12-29T16:42+04:00"
+ "as_of": "2026-12-29T17:09+04:00",
+ "saved_at": "2026-12-29T17:09+04:00"
 }

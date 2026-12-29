@@ -597,5 +597,22 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "e1c26f03ddfe",
+"headline": "Dubai introduces new three-month eviction rule for tenants",
+"summary": "Dubai has implemented a shorter three-month notice period for certain tenant evictions. This shift alters traditional rental dispute timelines across the emirate.",
+"why": "It directly impacts landlord and tenant legal obligations in Dubai's rental market.",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkxac09SMGxWUl9janl3dVlUSGNBNEJsRjU3QTdRaUwyeDNDRHkwbEQ2b2xEcUFjVGpObEl2aHplTTh5TjMzWUhVQk5xemE5X3pDdDlZcW9GTHlvT0ZtbER0dTdxZkxEdm96ME9vdWkzeDlIblU4UkdtTFYwTnNtbkdZM0otTjB5MDJEcGtDbEVuS0pna0YwMm9OaC14TnVhd3VXX0V5STlkUFRj0gG_AUFVX3lxTE1FZ09rREVYSVJ3NjIya2dWMXczbWIxMlhuS1FNOFdjMVQ4aXR1VC0tUmxtMnNObXpJeXN6U3BhaEtJR0xvMDFrRmVENDUzS3hwOVZyU0JPVHJsNXBRSWlLaHREOFRzeWpCZmllMkFpRDQ1VHc1RDVkY2xqZ1dxNVZpNGhFWGFTcHV6LTMzZlZzUmNzZl9DaF9KUlRTclNWRlZ3VDQ4YUROR0VZNnhwa25OUkpyNTZqdFI0Y2M5QzE4?oc=5",
+"published": "2026-12-29T10:18+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Changes tenant eviction timelines and notice periods.",
+"watch": false,
+"also": [
+"Gulf News"
+],
+"topic": "Regulation & fees"
 }
 ]
