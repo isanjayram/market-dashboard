@@ -352,6 +352,42 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Relates to foreign anti-corruption probes, not domestic market changes."
+  },
+  "60d6f1c3d5c0": {
+   "relevant": true,
+   "headline": "Greenback Stays Strong Near Two-Year High",
+   "summary": "The U.S. dollar hovered near a 21-month peak amid global geopolitical tensions and anticipated Federal Reserve tightening. Because the UAE dirham is pegged to the dollar, this strength directly impacts local financing costs.",
+   "why": "A strong dollar influences local currency stability and investor financing costs.",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Affects currency peg strength and borrowing costs."
+  },
+  "2bf99f5f640a": {
+   "relevant": true,
+   "headline": "Dubai Shortens Landlord Eviction Notice Period",
+   "summary": "Authorities in Dubai reduced the mandatory eviction notice timeframe for property owners to three months under a newly enacted law. This update significantly alters the legal process for regaining possession of residential units.",
+   "why": "Directly impacts rental dispute timelines and tenant-landlord regulations.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes legal timelines for property eviction."
+  },
+  "7be770f76e74": {
+   "relevant": true,
+   "headline": "UAE Real Estate Forecasted for 2027 Expansion",
+   "summary": "Continuous population gains and robust commercial demand are projected to generate fresh investment avenues across the UAE property sector by 2027. These positive fundamentals persist despite heavy residential delivery pipelines and global headwinds.",
+   "why": "Provides long-term market sentiment and investment outlook for agents.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Offers long-term projections rather than immediate changes."
+  },
+  "ac0eda7af4d4": {
+   "relevant": true,
+   "headline": "Abu Dhabi Landlords Face Tenant Retention Risks",
+   "summary": "Abu Dhabi commercial property owners could lose occupants prior to upcoming tower completions, according to industry experts. The looming supply shift threatens current occupancy rates in older commercial buildings.",
+   "why": "Highlights upcoming commercial supply and rental competition risks.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Relates to local commercial leasing competition."
   }
  }
 }

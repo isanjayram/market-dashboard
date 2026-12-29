@@ -19,7 +19,7 @@
    "headline": "Dubai reduces rental eviction notice period to three months",
    "summary": "New legislation shortens the required landlord notification window for property evictions. This shift significantly impacts both local tenants and property investors.",
    "why": "Rental regulations directly affect investor yields and tenant stability.",
-   "age_hours": 3.2,
+   "age_hours": 4.9,
    "topic": "Regulation & fees",
    "more": 3
   },
@@ -43,30 +43,8 @@
    "headline": "Authorities suspend multiple real estate offices in Dubai",
    "summary": "Regulators cracked down on compliance by suspending over a hundred offices and issuing numerous warnings.",
    "why": "Regulatory enforcement maintains market integrity and protects investors.",
-   "age_hours": 0.9,
+   "age_hours": 2.7,
    "topic": "Regulation & fees"
-  },
-  {
-   "id": "1ac9b3c60fc0",
-   "title": "Dubai's new rental laws: 7 key updates on eviction, Ejari and rental disputes",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeExUUGsyc2tWWnZ6NUJVTFZQbnJuSVpRWXZ1RzlNWmNUdGIxX0QxMk0tS3VrRng2NWRVZkNvUldIaHVJLTNEUFFDTzJnVEZ2akJWSDVGdTlEaE1PWGl2TmhZMjJHREFTTmxmdzh6eVBxeWN6N3JBbkZfTUlVeXlYVVpDMDFJNUVscTRsYjZLZlJYVlR1OGtBbFZFU3FERHA1NEHSAbQBQVVfeXFMUFR2YW1PNEYxQlp1NzQ3OXJjNkkzRlJZWUVzZ2FSWDltanJnZnFxWWQ3ZmtDNUNMbm1HU09YdW1WRzY3bF84cDlLQ0dDUks1SEV1U1ZRMldHUE15amdHeUo2bFUweDVYa1NNb0VsWVBGekkyMGZTVHRBVkVWXzJYV3I3SGlNWlNZUU5CeV8xZlZRX3RIOVVHT2R2QXM0eHlHVlptQXhLS0lybXgyNjVhN1J4Y0VI?oc=5",
-   "source": "Gulf News",
-   "kind": "search",
-   "published": "2026-12-28T12:22+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Directly alters rental agreements, evictions, and dispute rules.",
-   "watch": false,
-   "also": [
-    "Gulf News"
-   ],
-   "headline": "Dubai Introduces Seven Key Rental Law Updates",
-   "summary": "New rental regulations cover important changes regarding evictions, Ejari registrations, and dispute resolutions. Landlords and tenants must navigate these updated legal frameworks.",
-   "why": "Regulatory changes directly affect tenancy rights, rental management, and landlord-tenant relations.",
-   "age_hours": 23.9,
-   "topic": "ejari"
   },
   {
    "id": "40045eb5ec90",
@@ -84,7 +62,7 @@
    "headline": "UAE Introduces Ten-Year Golden Visa Program",
    "summary": "The UAE has launched a ten-year residency visa initiative. This program aims to attract long-term foreign investment and talent.",
    "why": "Residency rules directly influence foreign property buyer interest and market demand.",
-   "age_hours": 20.0,
+   "age_hours": 21.8,
    "topic": "golden visa"
   },
   {
@@ -106,8 +84,33 @@
    "headline": "Sharjah budget announcements enhance local property sector appeal",
    "summary": "The latest budget allocations from Sharjah are expected to increase investor interest in the emirate's real estate market.",
    "why": "Government spending plans directly influence regional property market confidence.",
-   "age_hours": 8.4,
+   "age_hours": 10.1,
    "topic": "sharjah"
+  },
+  {
+   "id": "60d6f1c3d5c0",
+   "title": "U.S. dollar holds near 21-month high as geopolitical tensions weigh on yen",
+   "link": "https://economymiddleeast.com/news/u-s-dollar-holds-near-21-month-high-as-geopolitical-tensions-weigh-on-yen/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-dollar-holds-near-21-month-high-as-geopolitical-tensions-weigh-on-yen",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-29T13:02+04:00",
+   "tags": [
+    "Central Bank",
+    "China",
+    "interest rate",
+    "Middle East",
+    "United States"
+   ],
+   "teaser": "The U.S. dollar edged down on Tuesday but remained near its highest level in nearly two years, while the Japanese yen stayed under pressure amid rising geopolitical tensions and expectations of further monetary tightening by the Federal Reserve. The greenback drew support from growing uncertainty following U.S. military strikes on Cuba, renewed concerns over trade [\u2026] The post U.S. dollar holds ne",
+   "category": "Rates & mortgages",
+   "impact": "Medium",
+   "impact_reason": "Affects currency peg strength and borrowing costs.",
+   "watch": false,
+   "headline": "Greenback Stays Strong Near Two-Year High",
+   "summary": "The U.S. dollar hovered near a 21-month peak amid global geopolitical tensions and anticipated Federal Reserve tightening. Because the UAE dirham is pegged to the dollar, this strength directly impacts local financing costs.",
+   "why": "A strong dollar influences local currency stability and investor financing costs.",
+   "age_hours": 1.0,
+   "topic": "Rates & mortgages"
   },
   {
    "id": "c01c0b5aff72",
@@ -128,7 +131,7 @@
    "headline": "Projections for property prices and rents in UAE",
    "summary": "Market analysts share forecasts regarding where property valuations and rental rates are heading across Dubai and Abu Dhabi.",
    "why": "Price and rent forecasts guide buyer and investor decisions.",
-   "age_hours": 6.4,
+   "age_hours": 8.1,
    "topic": "abu dhabi",
    "more": 1
   },
@@ -148,7 +151,7 @@
    "headline": "Stake completes initial property tokenisation deal in City Walk",
    "summary": "The fractional ownership platform has successfully tokenized its first transaction involving two apartments in City Walk.",
    "why": "Digital tokenisation represents a growing trend in real estate investment access.",
-   "age_hours": 10.5,
+   "age_hours": 12.3,
    "topic": "Developer news"
   },
   {
@@ -167,61 +170,61 @@
    "headline": "UAE Central Bank Lowers 2027 GDP Forecast",
    "summary": "The UAE Central Bank reduced its overall 2027 growth projection to 9.4 percent while boosting expectations for the non-oil sector. Real GDP is anticipated to experience significant expansion compared to previous figures.",
    "why": "Broader economic performance heavily influences investor confidence and real estate market momentum.",
-   "age_hours": 16.1,
+   "age_hours": 17.8,
    "topic": "oil"
   },
   {
-   "id": "eee30b2e8c61",
-   "title": "Abu Dhabi property prices, rents expected to rise moderately in 2027 as buyers gain more choice",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNy0yMVJHcWNnT3p1SGlRQzF3ZkZObHNJU3R3UzVTLWxCOHhuOWllN3otT1QtNUJkWG5fdmRDNFZrc3N0Smw3Y3hoVkZ2aXNCVWRSX2dxTklKQ04zdkNnWVNsUFltVTE0QmR4emhEWVp1Y0ZldDhtQzdYcnJEdlVmekFWTlR5TzM3NXZhWlR6dkVBbVpHN3dRUGV1ckNSdFZXR1ZUNGFlUUFYUGNZN2c3cHhRLVluUXZJWl9RU1VSQ1NtNnAwbzRRTlBCaW_SAdQBQVVfeXFMTjZrOHh1ZzlPOVFnS0xTa2ZFcHFDMFU2U2dQRzRtY2NKX256b2dCSkNXeWRDNkV1R29kZk5vZ2ExZ3RoUUoyZGV1aUd4UUptN1Z0YXgtUVpOTDhmRW85TVJKQi0xRXZEUU1aTVhDU1NiOTFtVUNFTFJDdi1DNkI2QkJ1Vmc5VGdTNGVHaEtsVnhQT1FkOTZaUHpiZmhVeGtpQm1aUXlzV254U3V2LVd5dzZoUjZPaERmV0hCYlhDZmhqZ21KRUJPeXh2MUJBUW9samw1WEc?oc=5",
-   "source": "Khaleej Times",
+   "id": "c0c5fb71386d",
+   "title": "Abu Dhabi Reduces Villa Building Permit Times By 48%",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDV3MGViQjJYUXJaLXpCdldlLTQySndjakczb0pXU0RGLVRWTTZEQkx0OHRLTW85bC1qWWdpVHF2cnV5Q2tfamNsQTVVNFNYS3huc2k5VFVoR1MwNHM1OEFtZFNBOFhQaGVwaW1sd1RvYWl0MkNGdzlUWkF2YlM0TzZtOWpPbEtQWnlEZExqdw?oc=5",
+   "source": "MEP Middle East",
    "kind": "search",
-   "published": "2026-12-28T12:27+04:00",
+   "published": "2026-12-29T12:14+04:00",
    "tags": [],
    "teaser": "",
-   "category": "Supply & market reports",
+   "category": "Infrastructure",
    "impact": "Medium",
-   "impact_reason": "Provides future market performance and supply forecasts.",
+   "impact_reason": "Accelerates construction timelines and reduces bureaucratic delays.",
    "watch": false,
-   "also": [
-    "Khaleej Times"
-   ],
-   "headline": "Abu Dhabi Property Prices Projected to Rise Moderately",
-   "summary": "Prices and rents in Abu Dhabi are expected to climb moderately by 2027. Buyers will simultaneously benefit from increased housing options.",
-   "why": "It forecasts future price trends and supply growth in the capital.",
-   "age_hours": 23.9,
+   "headline": "Abu Dhabi Cuts Villa Permit Times",
+   "summary": "Abu Dhabi has successfully reduced villa building permit processing times by nearly half.",
+   "why": "Faster permitting speeds up project delivery and lowers development hurdles for villa builders.",
+   "age_hours": 1.8,
    "topic": "abu dhabi"
   },
   {
-   "id": "d995592a993d",
-   "title": "Dubizzle Introduces TruEstimate: AI-Powered Property Valuations Hit UAE Market",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzB0S3N2dDdKb3JtV2tfVnQ1RUdoeVc4ejlxdERSY1d6cFA1VW5ENmlsdXNTYXFZb05oV2tsT0U1N1pIRWp0WWdzaEQwVUo0aENzRVh5QXRVeFVQU1labHBqc0pnTm5kLTRId3ZOMW81V0pJWkQ4aTdHN19XNmtlRF9NWnJjaTBmdkVoWFh0Ym5pWFpsNGl2Z2VpUUNrMVhqMU1ibmRRRQ?oc=5",
-   "source": "Arageek",
-   "kind": "search",
-   "published": "2026-12-29T07:04+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
+   "id": "7be770f76e74",
+   "title": "UAE property market poised for growth in 2027",
+   "link": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-29T13:14+04:00",
+   "tags": [
+    "Property"
+   ],
+   "teaser": "Dubai: Strong population growth, economic expansion and rising demand for commercial properties are expected to create new real estate investment opportunities in the UAE in 2027, despite global economic uncertainties and a substantial pipeline of residential developments. Bilal Moti, Chairman and CEO of Windmills Group, believes the UAE property market remains well positioned for sustainable long",
+   "category": "Macro & geopolitics",
    "impact": "Low",
-   "impact_reason": "Improves data accessibility without altering market fundamentals.",
+   "impact_reason": "Offers long-term projections rather than immediate changes.",
    "watch": false,
    "also": [
-    "Arageek"
+    "Gulf News",
+    "Gulf News"
    ],
-   "headline": "Dubizzle Launches AI Property Valuations",
-   "summary": "Dubizzle has rolled out TruEstimate, an artificial intelligence tool providing property valuations across the UAE market.",
-   "why": "New valuation tools improve pricing transparency for buyers and sellers in the local market.",
-   "age_hours": 5.2,
-   "topic": "Supply & market reports"
+   "headline": "UAE Real Estate Forecasted for 2027 Expansion",
+   "summary": "Continuous population gains and robust commercial demand are projected to generate fresh investment avenues across the UAE property sector by 2027. These positive fundamentals persist despite heavy residential delivery pipelines and global headwinds.",
+   "why": "Provides long-term market sentiment and investment outlook for agents.",
+   "age_hours": 0.8,
+   "topic": "Macro & geopolitics"
   }
  ],
  "window_hours": 24,
- "count_relevant": 20,
- "count_fetched": 413,
+ "count_relevant": 21,
+ "count_fetched": 428,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-29T12:18+04:00",
- "saved_at": "2026-12-29T12:19+04:00"
+ "as_of": "2026-12-29T14:03+04:00",
+ "saved_at": "2026-12-29T14:03+04:00"
 }
