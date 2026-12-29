@@ -388,6 +388,105 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Relates to local commercial leasing competition."
+  },
+  "823d433c9783": {
+   "relevant": true,
+   "headline": "Dubai Property Investors Eligible For Three Residency Choices Up To 10 Years",
+   "summary": "Property investors in Dubai can choose from three distinct residency pathways lasting up to ten years. These options aim to attract long-term foreign real estate investment.",
+   "why": "Directly impacts buyer eligibility and long-term residency incentives for property investors.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Influences buyer eligibility and investment sentiment."
+  },
+  "dcd863d12218": {
+   "relevant": true,
+   "headline": "Rules For Landlords Failing To Provide 60-Day Notice Under Abu Dhabi Rent Index",
+   "summary": "Abu Dhabi's new rental index outlines specific regulations regarding lease renewals and the consequences when landlords miss the mandatory 60-day notice period.",
+   "why": "Affects tenancy renewal rules and landlord-tenant compliance in the capital.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Changes rental increase protocols and tenant rights."
+  },
+  "41c2e5c03b82": {
+   "relevant": true,
+   "headline": "Dubai Metro To Operate For 44 Hours Straight During New Year",
+   "summary": "The RTA announced that Dubai Metro will run continuously for 44 hours and the tram for 43 hours during New Year celebrations. This extension helps manage heavy holiday crowds and city transport.",
+   "why": "Provides crucial infrastructure updates for holiday transit and accessibility.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves community accessibility during major events."
+  },
+  "6c11def60564": {
+   "relevant": true,
+   "headline": "Dubai Outlines New Year Road Closures And Extended Public Transport Timings",
+   "summary": "Dubai is extending public transit hours and implementing phased road closures for New Year celebrations across multiple fireworks locations. The transport network will operate non-stop to accommodate large crowds.",
+   "why": "Details transportation adjustments affecting connectivity around major developments.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Affects local transit and event accessibility."
+  },
+  "45f0154bc8db": {
+   "relevant": true,
+   "headline": "Abu Dhabi Introduces Rental Index Permitting Up To 20 Percent Rent Increases",
+   "summary": "Abu Dhabi is launching a residential rental index that allows hikes of up to 20 percent starting in January. This replaces the previous 5 percent cap and lifts the summer rent freeze.",
+   "why": "Significantly alters tenant costs and landlord pricing flexibility in Abu Dhabi.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Changes rental pricing caps and market dynamics."
+  },
+  "b05b12219915": {
+   "relevant": true,
+   "headline": "Dubai Announces Special New Year Road Closures And Revised Metro Timings",
+   "summary": "Dubai has scheduled road closures and extended metro hours to manage New Year celebrations. Commuters can rely on continuous transit services throughout the holiday period.",
+   "why": "Highlights infrastructure adjustments for citywide transport during peak celebrations.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Informs public transit availability and community mobility."
+  },
+  "1c22ca2d28ec": {
+   "relevant": true,
+   "headline": "Abu Dhabi Sets Residential Rent Hike Rules Using New Rental Index",
+   "summary": "Abu Dhabi has established new guidelines determining residential rent increases based on an official rental index taking effect in January 2027.",
+   "why": "Regulates rental adjustments and brings structured oversight to lease renewals.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Establishes clear rules for rental price adjustments."
+  },
+  "53763d94a04a": {
+   "relevant": true,
+   "headline": "ADREC And ADGM Launch New Tenancy Renewal Index Framework In January",
+   "summary": "The Abu Dhabi Real Estate Centre and ADGM Registration Authority have partnered to introduce an index-based framework for residential lease renewals starting January 1. This system standardizes rent adjustments across designated zones.",
+   "why": "Introduces a regulated framework governing rental increases in specific jurisdictions.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Provides a structured regulatory framework for renewals."
+  },
+  "123071d9bd04": {
+   "relevant": true,
+   "headline": "Dubai reduces rental eviction notice period to three months.",
+   "summary": "Landlords in Dubai can now issue eviction notices to tenants with a three-month warning instead of the previous twelve months. This change significantly alters the rental landscape for both property owners and renters.",
+   "why": "This directly impacts tenancy laws, altering tenant security and landlord flexibility.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Alters eviction timelines and affects tenant stability significantly."
+  },
+  "58d72908f6ce": {
+   "relevant": true,
+   "headline": "Abu Dhabi residential rents may increase by 20 percent.",
+   "summary": "New regulations in Abu Dhabi tie maximum rent hikes to existing market rates for comparable properties. Consequently, some tenants could see increases reaching 20 percent starting early 2027.",
+   "why": "It changes rental cost expectations and regulations in the UAE capital.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Increases potential tenant costs and changes rental governance."
+  },
+  "2f0bcf4b510f": {
+   "relevant": true,
+   "headline": "Abu Dhabi establishes a new residential rent increase framework.",
+   "summary": "The capital is rolling out a structured framework to regulate how much residential rents can be increased. This move brings more clarity to property adjustments for landlords and tenants.",
+   "why": "New rental frameworks directly influence local housing markets and investment returns.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Establishes formal guidelines for future rental price adjustments."
   }
  }
 }
