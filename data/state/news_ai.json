@@ -505,6 +505,33 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Shifts tenant behavior and housing supply."
+  },
+  "b74759838967": {
+   "relevant": true,
+   "headline": "Abu Dhabi Looks to Dubai Rental Index for Tenant Protection",
+   "summary": "Abu Dhabi's upcoming rental renewal regulations on January 1 draw inspiration from Dubai's established tenant protection index. Property experts note that Dubai's framework successfully prevents excessive landlord increases.",
+   "why": "It shows how neighboring rental regulations are evolving to protect tenants and stabilize leasing markets.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Influences tenant protection and future lease renewal rules."
+  },
+  "a739b96a2ffe": {
+   "relevant": true,
+   "headline": "UAE Rental Market Shifts as New Housing Supply Expands",
+   "summary": "Expanding residential inventory and robust leasing activity are transforming the UAE property sector. Dubai alone recorded AED 32.2 billion in rental contracts alongside numerous new agreements during early 2026.",
+   "why": "It highlights shifting market conditions and strong leasing volumes across the emirates.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing changes in rental market supply and demand."
+  },
+  "0c80b8fa1e2c": {
+   "relevant": true,
+   "headline": "Abu Dhabi Introduces Index-Based Tenancy Renewal Framework for 2027",
+   "summary": "The Abu Dhabi Real Estate Centre and ADGM are launching a new index-based system for residential tenancy renewals starting January 1, 2027.",
+   "why": "It introduces a structured index for lease renewals in Abu Dhabi.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes how future residential lease renewals will be regulated."
   }
  }
 }

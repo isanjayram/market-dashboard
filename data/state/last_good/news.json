@@ -16,7 +16,7 @@
    "headline": "Abu Dhabi Launches New Rental Price Index",
    "summary": "A fresh rent renewal index starts in January to bring transparency. It establishes clear limits on permitted rent increases and notice periods.",
    "why": "This directly impacts rental regulations and tenant-landlord dynamics in the UAE property market.",
-   "age_hours": 3.3,
+   "age_hours": 4.0,
    "topic": "abu dhabi",
    "more": 8
   },
@@ -35,14 +35,12 @@
    "watch": false,
    "also": [
     "The National",
-    "The National",
-    "Emirates 24|7",
-    "Emirates 24|7"
+    "The National"
    ],
    "headline": "Dubai launches three new residency pathways via Taskeen platform.",
    "summary": "Property owners can now access two, five, and ten-year residency permits through streamlined services. These options cater specifically to real estate investors and retirees.",
    "why": "New residency options enhance the attractiveness of local real estate for international buyers.",
-   "age_hours": 9.3,
+   "age_hours": 10.0,
    "topic": "Regulation & fees",
    "more": 4
   },
@@ -66,30 +64,56 @@
    "headline": "Dubai property investors gain rapid access to residency permits.",
    "summary": "Real estate buyers can now secure residency documents in under five minutes through updated digital channels.",
    "why": "Streamlined visa procedures make Dubai real estate more accessible for foreign buyers.",
-   "age_hours": 20.3,
+   "age_hours": 21.0,
    "topic": "Regulation & fees"
   },
   {
-   "id": "a4c485e5e8ad",
-   "title": "Abu Dhabi announces new rental rules for 2027: What tenants need to know",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVBtcUNvd3kzVkpVMUc4UWwtU01odDZSVGlRV05ZbWhIYi02dXNoMDN6MkE1WldLOHZfOWtTUnRkZjZzSE5saTJSNzlIc0d1Y3FpVVQ5YzR6R1RiZ1YzQko3b0tCRzc0WkllQllValNESkM1bkVCdWVQeWpMLU53eVlmTndCcXM0ejZvMWthbmxTVXhNMHN3ZXloRVJiSUQtWjJ3SEpldmVSLXd5YWVZ?oc=5",
-   "source": "Gulf Business",
-   "kind": "search",
-   "published": "2026-12-30T15:11+04:00",
+   "id": "b74759838967",
+   "title": "What Dubai's rental index tells us about Abu Dhabi's new rent rules",
+   "link": "https://www.thenationalnews.com/news/uae/2026/12/30/what-dubais-rental-index-tells-us-about-abu-dhabis-new-rent-rules/",
+   "source": "The National",
+   "kind": "outlet",
+   "published": "2026-12-30T15:44+04:00",
    "tags": [],
-   "teaser": "",
+   "teaser": "Dubai's rental index has helped tenants challenge excessive rent increases, and Abu Dhabi residents could gain similar protection when new rules governing rental renewals take effect on January 1. Property experts told The National that Dubai's experience demonstrates the benefits of a system that gives landlords and tenants a clearer understanding of how much a property should cost to rent. Dubai",
    "category": "Regulation & fees",
    "impact": "Medium",
-   "impact_reason": "Shifts tenant costs and lease regulations.",
+   "impact_reason": "Influences tenant protection and future lease renewal rules.",
    "watch": false,
    "also": [
-    "Gulf Business"
+    "www.thenationalnews.com",
+    "www.thenationalnews.com"
    ],
-   "headline": "Abu Dhabi Reveals Updated Rental Regulations",
-   "summary": "Abu Dhabi has published new guidelines governing tenancy agreements. Tenants need to review these adjustments ahead of upcoming lease renewals.",
-   "why": "Updated rental rules impact landlord-tenant relations and local housing market conditions.",
-   "age_hours": 0.1,
+   "headline": "Abu Dhabi Looks to Dubai Rental Index for Tenant Protection",
+   "summary": "Abu Dhabi's upcoming rental renewal regulations on January 1 draw inspiration from Dubai's established tenant protection index. Property experts note that Dubai's framework successfully prevents excessive landlord increases.",
+   "why": "It shows how neighboring rental regulations are evolving to protect tenants and stabilize leasing markets.",
+   "age_hours": 0.2,
    "topic": "abu dhabi"
+  },
+  {
+   "id": "a739b96a2ffe",
+   "title": "UAE rental market enters new phase as housing options expand",
+   "link": "https://economymiddleeast.com/news/uae-rental-market-housing-choices-expand/?utm_source=rss&utm_medium=rss&utm_campaign=uae-rental-market-housing-choices-expand",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-30T15:26+04:00",
+   "tags": [
+    "Abu Dhabi",
+    "Dubai",
+    "dubai real estate",
+    "economy"
+   ],
+   "teaser": "The UAE\u2019s rental market is entering a new phase, with sustained leasing activity and expanding residential supply helping reshape conditions for tenants and property investors. In Dubai, rental contracts worth AED 32.2 billion were registered in the first quarter of 2026, alongside 118,385 new rental contracts and 135,607 renewals, according to the Dubai Land Department\u2019s [\u2026] The post UAE rental m",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing changes in rental market supply and demand.",
+   "watch": false,
+   "headline": "UAE Rental Market Shifts as New Housing Supply Expands",
+   "summary": "Expanding residential inventory and robust leasing activity are transforming the UAE property sector. Dubai alone recorded AED 32.2 billion in rental contracts alongside numerous new agreements during early 2026.",
+   "why": "It highlights shifting market conditions and strong leasing volumes across the emirates.",
+   "age_hours": 0.5,
+   "topic": "Supply & market reports",
+   "more": 1
   },
   {
    "id": "eff05633b09d",
@@ -107,9 +131,8 @@
    "headline": "UAE Property Investment Shifts Toward Income Assets",
    "summary": "Experts predict a disciplined growth phase for UAE real estate. Demand is moving primarily toward income-generating properties.",
    "why": "Market reports guide investor strategies and highlight shifting capital trends in the UAE property sector.",
-   "age_hours": 3.7,
-   "topic": "Supply & market reports",
-   "more": 1
+   "age_hours": 4.4,
+   "topic": "Supply & market reports"
   },
   {
    "id": "7c0e5f91de62",
@@ -127,48 +150,8 @@
    "headline": "Etihad Rail passenger services transform UAE transport after launch.",
    "summary": "The nationwide passenger rail network expanded to six stops across four emirates during its initial months of operation. This initiative represents a major milestone for domestic connectivity.",
    "why": "Expanded transit networks connect different emirates, indirectly affecting regional development and housing demand.",
-   "age_hours": 9.3,
+   "age_hours": 10.0,
    "topic": "etihad rail"
-  },
-  {
-   "id": "d792918b8680",
-   "title": "Dubai tenants could increasingly turn homeowners in 2027 as market shifts",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUhFT0tJaDBEZ0NwNUZxQXppWFBQcXlpUEtFN2RmWTJQd05ZWjVZWXNlWGJBbUxRZkNuRERDTklBNDk4LUFzWkhMZzgxZElMeUMyMHZQM3k5UlVZVEx1MDR3b192LTZBSTA1bk1WZHBXMGhnQVNDS3BMVVV1dmt4ZURiT2RDN2xQX2FKdkZfMDJOa1I1ZTVfM2h0OVR1MkpCUEpVNW9ycnFmMzk5ZlA2bNIBuAFBVV95cUxOWmZVWFJuS01ZOXdfbU9RQVNXTWExVllMZWlkaklJb1JRYUR4Si1NV3h0TGZjY2xPTi1BYVZEZG1QWk1ZckNLc1BrVWNRdVhPaF8tcXhUdXoyb1NrMl9RTk5WWnlZdHdxcGlFTlRabDFldm10TU94MGY4VDA0RlJKYjZvcVBpdUpPa2ZfYlpUcUo5OFlEN3g0Z3JUSThuVnVCWVpCOEZ4RXpPcTRvZzZnckloVmQ4VkRv?oc=5",
-   "source": "Khaleej Times",
-   "kind": "search",
-   "published": "2026-12-30T06:00+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Shifts tenant demand toward property purchases.",
-   "watch": false,
-   "headline": "Dubai tenants may transition to homeownership by 2027.",
-   "summary": "Changing market conditions in Dubai could encourage more renters to purchase properties by the year 2027. Shifting dynamics are expected to bridge the gap between renting and buying.",
-   "why": "It highlights a potential shift in buyer behavior and market demand.",
-   "age_hours": 9.3,
-   "topic": "Supply & market reports"
-  },
-  {
-   "id": "41c2e5c03b82",
-   "title": "Dubai Metro will run for 44 hours over New Year\u2019s Eve. Here are the timings",
-   "link": "https://gulfnews.com/uae/transport/dubai-metro-will-run-for-44-hours-over-new-years-eve-here-are-the-timings-1.500799538",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2026-12-29T15:46+04:00",
-   "tags": [
-    "Transport"
-   ],
-   "teaser": "Dubai: Dubai Metro will run for 44 consecutive hours and Dubai Tram for 43 hours during New Year\u2019s Eve celebrations, the Roads and Transport Authority (RTA) announced on Tuesday. Metro services will begin at 5am on Thursday, December 31, 2026, and continue without interruption until 1am on Saturday, January 2, 2027. Dubai Tram will operate from 6am on December 31 until 1am on January 2. The extend",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves community accessibility during major events.",
-   "watch": false,
-   "headline": "Dubai Metro To Operate For 44 Hours Straight During New Year",
-   "summary": "The RTA announced that Dubai Metro will run continuously for 44 hours and the tram for 43 hours during New Year celebrations. This extension helps manage heavy holiday crowds and city transport.",
-   "why": "Provides crucial infrastructure updates for holiday transit and accessibility.",
-   "age_hours": 23.5,
-   "topic": "metro"
   },
   {
    "id": "fc148b702ab8",
@@ -189,9 +172,28 @@
    "headline": "Dubai reveals the five most expensive apartment sales of 2026",
    "summary": "Data highlights Dubai's top five luxury apartment transactions completed throughout 2026. These mega-deals showcase the strength of the ultra-prime property segment.",
    "why": "Luxury transaction data highlights the performance of the high-end property sector.",
-   "age_hours": 4.5,
+   "age_hours": 5.2,
    "topic": "Macro & geopolitics",
-   "more": 5
+   "more": 6
+  },
+  {
+   "id": "d792918b8680",
+   "title": "Dubai tenants could increasingly turn homeowners in 2027 as market shifts",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUhFT0tJaDBEZ0NwNUZxQXppWFBQcXlpUEtFN2RmWTJQd05ZWjVZWXNlWGJBbUxRZkNuRERDTklBNDk4LUFzWkhMZzgxZElMeUMyMHZQM3k5UlVZVEx1MDR3b192LTZBSTA1bk1WZHBXMGhnQVNDS3BMVVV1dmt4ZURiT2RDN2xQX2FKdkZfMDJOa1I1ZTVfM2h0OVR1MkpCUEpVNW9ycnFmMzk5ZlA2bNIBuAFBVV95cUxOWmZVWFJuS01ZOXdfbU9RQVNXTWExVllMZWlkaklJb1JRYUR4Si1NV3h0TGZjY2xPTi1BYVZEZG1QWk1ZckNLc1BrVWNRdVhPaF8tcXhUdXoyb1NrMl9RTk5WWnlZdHdxcGlFTlRabDFldm10TU94MGY4VDA0RlJKYjZvcVBpdUpPa2ZfYlpUcUo5OFlEN3g0Z3JUSThuVnVCWVpCOEZ4RXpPcTRvZzZnckloVmQ4VkRv?oc=5",
+   "source": "Khaleej Times",
+   "kind": "search",
+   "published": "2026-12-30T06:00+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "General market context",
+   "watch": false,
+   "headline": "Dubai tenants could increasingly turn homeowners in 2027 as market shifts",
+   "summary": "",
+   "why": "can move investor sentiment; expect questions about where the market is heading.",
+   "age_hours": 10.0,
+   "topic": "Macro & geopolitics"
   },
   {
    "id": "dc635fedcaf9",
@@ -210,22 +212,23 @@
    "watch": false,
    "also": [
     "Gulf Business",
+    "Gulf Business",
     "Gulf Business"
    ],
    "headline": "Dubai announces free parking and extended transport for New Year",
    "summary": "The RTA offers free public parking on January 1, 2027, alongside extended Metro and Tram hours. Multi-storey car parks are excluded from this holiday exemption.",
    "why": "Transport updates affect city accessibility and community convenience for residents and visitors.",
-   "age_hours": 22.2,
+   "age_hours": 22.9,
    "topic": "metro"
   }
  ],
  "window_hours": 24,
- "count_relevant": 36,
- "count_fetched": 433,
+ "count_relevant": 37,
+ "count_fetched": 439,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2026-12-30T15:15+04:00",
- "saved_at": "2026-12-30T15:15+04:00"
+ "as_of": "2026-12-30T15:57+04:00",
+ "saved_at": "2026-12-30T15:57+04:00"
 }
