@@ -433,6 +433,60 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Shifts tenant demand toward property purchases."
+  },
+  "8e5881a46fa6": {
+   "relevant": false,
+   "headline": "UAE New Year’s Eve 2027 Transport Guidelines",
+   "summary": "Authorities outline transport updates and access rules for New Year celebrations. Registrations for the Ras Al Khaimah festival are now complete.",
+   "why": "This news covers holiday transport and event access rather than real estate or property markets.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Relates to holiday logistics only."
+  },
+  "1a11740bab9c": {
+   "relevant": true,
+   "headline": "Abu Dhabi Launches New Rental Price Index",
+   "summary": "A fresh rent renewal index starts in January to bring transparency. It establishes clear limits on permitted rent increases and notice periods.",
+   "why": "This directly impacts rental regulations and tenant-landlord dynamics in the UAE property market.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Changes rental increase caps and market stability."
+  },
+  "ad8a933f8959": {
+   "relevant": true,
+   "headline": "Fast Digital Residency Service for Property Investors",
+   "summary": "A new digital platform allows property investors to secure residency quickly. The streamlined process takes only five minutes.",
+   "why": "Residency perks directly influence investor sentiment and buyer demand for Dubai real estate.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Improves investor visa access and encourages property investment."
+  },
+  "40045eb5ec90": {
+   "relevant": true,
+   "headline": "UAE Introduces 10-Year Golden Visa Scheme",
+   "summary": "The UAE has officially announced the availability of a ten-year residency visa. This program aims to attract long-term foreign investment and talent.",
+   "why": "Golden visas strongly influence property buying decisions and long-term resident retention in the UAE.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Boosts long-term buyer demand and market stability."
+  },
+  "a4c485e5e8ad": {
+   "relevant": true,
+   "headline": "Abu Dhabi Reveals Updated Rental Regulations",
+   "summary": "Abu Dhabi has published new guidelines governing tenancy agreements. Tenants need to review these adjustments ahead of upcoming lease renewals.",
+   "why": "Updated rental rules impact landlord-tenant relations and local housing market conditions.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Shifts tenant costs and lease regulations."
+  },
+  "eff05633b09d": {
+   "relevant": true,
+   "headline": "UAE Property Investment Shifts Toward Income Assets",
+   "summary": "Experts predict a disciplined growth phase for UAE real estate. Demand is moving primarily toward income-generating properties.",
+   "why": "Market reports guide investor strategies and highlight shifting capital trends in the UAE property sector.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights evolving investor preferences and market maturity."
   }
  }
 }

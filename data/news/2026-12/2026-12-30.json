@@ -657,5 +657,83 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "ejari"
+},
+{
+"id": "1a11740bab9c",
+"headline": "Abu Dhabi Launches New Rental Price Index",
+"summary": "A fresh rent renewal index starts in January to bring transparency. It establishes clear limits on permitted rent increases and notice periods.",
+"why": "This directly impacts rental regulations and tenant-landlord dynamics in the UAE property market.",
+"source": "The National",
+"link": "https://www.thenationalnews.com/news/uae/2026/12/30/abu-dhabi-rent-index-how-much-can-prices-rise-how-is-it-calculated-and-what-notice-period-is-required/",
+"published": "2026-12-30T11:55+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Changes rental increase caps and market stability.",
+"watch": false,
+"more": 12,
+"topic": "abu dhabi"
+},
+{
+"id": "ad8a933f8959",
+"headline": "Fast Digital Residency Service for Property Investors",
+"summary": "A new digital platform allows property investors to secure residency quickly. The streamlined process takes only five minutes.",
+"why": "Residency perks directly influence investor sentiment and buyer demand for Dubai real estate.",
+"source": "Curly Tales",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHEzRmFLaTlaZGFiX2x0UnhJT0FUbHFiT0NyV1VUdF9NUUxWSEpkQWxpbWduRzhwVHNDU3BiSW9xcFpHR2RtSzJXME04NmZSWlUzRFpPX3NjWjhOUFB4djA2Qy00cDBuYm5SNGJibFFkVEZ5QUR6c3g3bGZQTG16a3MtTFhfT3k2SnZsaVg2bWRJRl92NXhmcmtreGRzWkM3WEcxdjRBNHV2R3R6RmhQWU1ucTNNZXV4cmlhM3ZfNmFVcjdGSFd2TXY4VDR4RTk3NlRCQdIB2gFBVV95cUxPM1V4WkU1QVdBVHFWeGNEZ3pONjR4VWNzbDNNTTRKeXBDRzVvXzZaTXM4bGVKcTRBRlRIdlhnd3BpUl8wWHhiWVJhQnYyeDRobDREN0V6MHlsU1dYNENVUGJfUmNwWmZnNmxDVHcxbl93S0dpWEQ3WkpCbWdoLXpuU0FoRzM2QVF5Ny1wd0xyRFg2UTNRYlp6Qk82eTV1VEgtR0twS3RQVFRVOVdvdklFa25mZ1VyRUl0eEZib0g5SF9tTlhHa25BZlFpMVhjMmYzSVhUV1JsTFR5Zw?oc=5",
+"published": "2026-12-30T12:41+04:00",
+"category": "Regulation & fees",
+"impact": "High",
+"impact_reason": "Improves investor visa access and encourages property investment.",
+"watch": false,
+"also": [
+"Curly Tales"
+],
+"topic": "Regulation & fees"
+},
+{
+"id": "eff05633b09d",
+"headline": "UAE Property Investment Shifts Toward Income Assets",
+"summary": "Experts predict a disciplined growth phase for UAE real estate. Demand is moving primarily toward income-generating properties.",
+"why": "Market reports guide investor strategies and highlight shifting capital trends in the UAE property sector.",
+"source": "Zawya",
+"link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOc0RBNU1wSF9Ya2E1UENwdkNSdmVVZ3drMllOWldHRnpYb0Y4TVZ1NUxtZWtveDQ4WXJKMHF0QW5Ecm14NHpTWHlVZlBEWjhJTHNPV0QzeDlTXzNKTVZwZ202T2p5Mm9xeFBDRUsyTHBMZlB5Tlh2cnVORXFjWmZ2YVZPOGs5eEs0UmxpOFZFUzJmU042WG1XaUk5ZlczeFpFUzdraE50ck1ELWNOVVFUYzBycjh0bXFOejdfWWZPdEtFbWhsQXlDc0ZjWVJ5X05QbmpXVTBSaWtMai1NV09zNmJaUGJCWEZEbVFTUV8yS1BSeXAzUnlxZUI4QWloNzdBa2JuZGRZUXFHLTlodXFZamNhNUl5TG9EY19HTy1tbm0ycXNlWHNzb3B3?oc=5",
+"published": "2026-12-30T11:32+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Highlights evolving investor preferences and market maturity.",
+"watch": false,
+"topic": "Supply & market reports"
+},
+{
+"id": "41c2e5c03b82",
+"headline": "Dubai Metro To Operate For 44 Hours Straight During New Year",
+"summary": "The RTA announced that Dubai Metro will run continuously for 44 hours and the tram for 43 hours during New Year celebrations. This extension helps manage heavy holiday crowds and city transport.",
+"why": "Provides crucial infrastructure updates for holiday transit and accessibility.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/transport/dubai-metro-will-run-for-44-hours-over-new-years-eve-here-are-the-timings-1.500799538",
+"published": "2026-12-29T15:46+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Improves community accessibility during major events.",
+"watch": false,
+"more": 1,
+"topic": "metro"
+},
+{
+"id": "38c6c02231ff",
+"headline": "Dubai's New Rental Laws Set 3-Month Eviction Notice, Could Push More Renters To Buy",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "Forbes Middle East",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMk04aHNYVmlaNjdOc28zWlg0Nl9RQXRWemVMNzIwWmRiOWZVa3BOZEpsS0ZkTDRoMENVNVhjOFhmdWtLUElvUTVVVk40MWZ0OUlIcmlXS0FGaTR1WHlPRm5sT0VfMHQweExDSEg2MjRzemdPWUlkM240Yk5UN1BwanE2TWswMzIxcG5zRTY4ZWplemc1OFpEWExPTWdFNW9MZjJsM2Utc3JfSThmZWQ3R1YwcHBveThxZDEtSHlMZDZsdWRySjVCS3dfeTJhVTg?oc=5",
+"published": "2026-12-29T19:18+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"also": [
+"Forbes Middle East"
+],
+"topic": "Macro & geopolitics"
 }
 ]
