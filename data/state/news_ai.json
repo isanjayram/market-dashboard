@@ -532,6 +532,15 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Changes how future residential lease renewals will be regulated."
+  },
+  "59ab2d0bad1f": {
+   "relevant": true,
+   "headline": "Dubai Introduces Five-Minute Online Visas for Property Investors",
+   "summary": "Real estate investors can now complete visa applications online within five minutes. This digital upgrade streamlines the residency acquisition process for buyers.",
+   "why": "It improves the bureaucratic process of obtaining investor residency in Dubai.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Streamlines investor residency processes, boosting buyer convenience."
   }
  }
 }
