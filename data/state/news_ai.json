@@ -487,6 +487,24 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Highlights evolving investor preferences and market maturity."
+  },
+  "a56c50f2abc4": {
+   "relevant": false,
+   "headline": "Supreme Court amicus curiae proposes RERA and settlement reforms",
+   "summary": "An Indian legal official suggests revamping RERA and introducing settlement schemes for troubled buyers.",
+   "why": "This news focuses entirely on the domestic Indian property market rather than Dubai real estate.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Irrelevant to Dubai property."
+  },
+  "255ec7681c69": {
+   "relevant": true,
+   "headline": "Upcoming Dubai rental law reforms projected to boost homeownership by 2027",
+   "summary": "New legislative changes in Dubai's rental sector are expected to increase housing supply and motivate renters to transition into buyers in a few years.",
+   "why": "This directly affects Dubai's rental market dynamics, future housing supply, and potential buyer demand.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Shifts tenant behavior and housing supply."
   }
  }
 }
