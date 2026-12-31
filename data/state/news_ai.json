@@ -1,285 +1,4 @@
 {
- "2026-12-29": {
-  "522a6a5ba403": {
-   "relevant": false,
-   "headline": "Gold rises following dip caused by US rates",
-   "summary": "Gold prices ticked upward as bargain hunters entered the market. Investors are now awaiting Federal Reserve minutes for rate clues.",
-   "why": "This news focuses on global commodity prices rather than the local real estate market.",
-   "category": "Rates & mortgages",
-   "impact": "Medium",
-   "impact_reason": "Precious metals movement affects broader investor sentiment."
-  },
-  "5e06c2d782b6": {
-   "relevant": true,
-   "headline": "Dubai reduces rental eviction notice period to three months",
-   "summary": "New legislation shortens the required landlord notification window for property evictions. This shift significantly impacts both local tenants and property investors.",
-   "why": "Rental regulations directly affect investor yields and tenant stability.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes tenant eviction timelines and impacts landlord rights."
-  },
-  "bcf58603cb40": {
-   "relevant": true,
-   "headline": "Sharjah budget announcements enhance local property sector appeal",
-   "summary": "The latest budget allocations from Sharjah are expected to increase investor interest in the emirate's real estate market.",
-   "why": "Government spending plans directly influence regional property market confidence.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Boosts regional investor confidence and market demand."
-  },
-  "72b988830262": {
-   "relevant": true,
-   "headline": "Authorities suspend multiple real estate offices in Dubai",
-   "summary": "Regulators cracked down on compliance by suspending over a hundred offices and issuing numerous warnings.",
-   "why": "Regulatory enforcement maintains market integrity and protects investors.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Enforces strict compliance across Dubai brokerages."
-  },
-  "0b38c76de46e": {
-   "relevant": true,
-   "headline": "Tenant rights under Dubai's new eviction notice timeline",
-   "summary": "Law No. (31) of 2026 introduces a three-month eviction notice period. Tenants and analysts are evaluating what negotiation rights remain under the updated rules.",
-   "why": "Understanding rental law changes is vital for property management and leasing.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Directly impacts leasing agreements and tenant stability."
-  },
-  "55bdc044a1a7": {
-   "relevant": false,
-   "headline": "Dubai court dismisses massive property management lawsuit claim",
-   "summary": "A local court threw out a multi-million dirham compensation claim against an owners' committee representative due to lack of proof.",
-   "why": "This is a specific litigation case that does not impact general market trends.",
-   "category": "Regulation & fees",
-   "impact": "Low",
-   "impact_reason": "Isolated legal case with no broad market impact."
-  },
-  "c01c0b5aff72": {
-   "relevant": true,
-   "headline": "Projections for property prices and rents in UAE",
-   "summary": "Market analysts share forecasts regarding where property valuations and rental rates are heading across Dubai and Abu Dhabi.",
-   "why": "Price and rent forecasts guide buyer and investor decisions.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides vital market foresight for investors."
-  },
-  "dadd4aac6ccc": {
-   "relevant": true,
-   "headline": "Stake completes initial property tokenisation deal in City Walk",
-   "summary": "The fractional ownership platform has successfully tokenized its first transaction involving two apartments in City Walk.",
-   "why": "Digital tokenisation represents a growing trend in real estate investment access.",
-   "category": "Developer news",
-   "impact": "Medium",
-   "impact_reason": "Demonstrates growth in fractional real estate investment models."
-  },
-  "cff70e91330a": {
-   "relevant": true,
-   "headline": "UAE Central Bank Lowers 2027 GDP Forecast",
-   "summary": "The UAE Central Bank reduced its overall 2027 growth projection to 9.4 percent while boosting expectations for the non-oil sector. Real GDP is anticipated to experience significant expansion compared to previous figures.",
-   "why": "Broader economic performance heavily influences investor confidence and real estate market momentum.",
-   "category": "Macro & geopolitics",
-   "impact": "Medium",
-   "impact_reason": "Shifts broader economic outlook and investor sentiment."
-  },
-  "c0c5fb71386d": {
-   "relevant": true,
-   "headline": "Abu Dhabi Cuts Villa Permit Times",
-   "summary": "Abu Dhabi has successfully reduced villa building permit processing times by nearly half.",
-   "why": "Faster permitting speeds up project delivery and lowers development hurdles for villa builders.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Accelerates construction timelines and reduces bureaucratic delays."
-  },
-  "d995592a993d": {
-   "relevant": true,
-   "headline": "Dubizzle Launches AI Property Valuations",
-   "summary": "Dubizzle has rolled out TruEstimate, an artificial intelligence tool providing property valuations across the UAE market.",
-   "why": "New valuation tools improve pricing transparency for buyers and sellers in the local market.",
-   "category": "Supply & market reports",
-   "impact": "Low",
-   "impact_reason": "Improves data accessibility without altering market fundamentals."
-  },
-  "690a94fb56f4": {
-   "relevant": false,
-   "headline": "Al Mujassam Publishes Villa Portfolio",
-   "summary": "Al Mujassam has published a portfolio showcasing nine completed villa projects across six communities.",
-   "why": "This is a company portfolio showcase rather than a broader market or regulatory update.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Marketing material with no broader market impact."
-  },
-  "c973f9ff7b73": {
-   "relevant": true,
-   "headline": "Stake RWA Tokenises US Healthcare Fund",
-   "summary": "Dubai-based platform Stake RWA has launched a tokenized offering valued at AED 368 on a US healthcare property fund.",
-   "why": "Highlights the growing adoption of real estate tokenization and cross-border fractional investing from Dubai.",
-   "category": "Developer news",
-   "impact": "Low",
-   "impact_reason": "Niche financial product launch with limited immediate local impact."
-  },
-  "d2c18f4da312": {
-   "relevant": false,
-   "headline": "FIA Closes Inquiries Into Dubai Properties",
-   "summary": "The Islamabad FIA Anti-Corruption Circle has closed inquiries concerning 58 properties located in Dubai.",
-   "why": "This is a foreign law enforcement matter regarding overseas asset investigations rather than local property news.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Foreign legal proceedings with no direct effect on UAE property."
-  },
-  "a6e128b4b69e": {
-   "relevant": false,
-   "headline": "Islamabad Shuts Down Dubai Property Probes",
-   "summary": "Anti-corruption authorities in Islamabad have officially shut down over 50 investigations linked to Dubai real estate holdings.",
-   "why": "Involves foreign political and legal proceedings rather than local real estate market conditions.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Relates to foreign anti-corruption probes, not domestic market changes."
-  },
-  "60d6f1c3d5c0": {
-   "relevant": true,
-   "headline": "Greenback Stays Strong Near Two-Year High",
-   "summary": "The U.S. dollar hovered near a 21-month peak amid global geopolitical tensions and anticipated Federal Reserve tightening. Because the UAE dirham is pegged to the dollar, this strength directly impacts local financing costs.",
-   "why": "A strong dollar influences local currency stability and investor financing costs.",
-   "category": "Rates & mortgages",
-   "impact": "Medium",
-   "impact_reason": "Affects currency peg strength and borrowing costs."
-  },
-  "2bf99f5f640a": {
-   "relevant": true,
-   "headline": "Dubai Shortens Landlord Eviction Notice Period",
-   "summary": "Authorities in Dubai reduced the mandatory eviction notice timeframe for property owners to three months under a newly enacted law. This update significantly alters the legal process for regaining possession of residential units.",
-   "why": "Directly impacts rental dispute timelines and tenant-landlord regulations.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Changes legal timelines for property eviction."
-  },
-  "7be770f76e74": {
-   "relevant": true,
-   "headline": "UAE Real Estate Forecasted for 2027 Expansion",
-   "summary": "Continuous population gains and robust commercial demand are projected to generate fresh investment avenues across the UAE property sector by 2027. These positive fundamentals persist despite heavy residential delivery pipelines and global headwinds.",
-   "why": "Provides long-term market sentiment and investment outlook for agents.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Offers long-term projections rather than immediate changes."
-  },
-  "ac0eda7af4d4": {
-   "relevant": true,
-   "headline": "Abu Dhabi Landlords Face Tenant Retention Risks",
-   "summary": "Abu Dhabi commercial property owners could lose occupants prior to upcoming tower completions, according to industry experts. The looming supply shift threatens current occupancy rates in older commercial buildings.",
-   "why": "Highlights upcoming commercial supply and rental competition risks.",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "Relates to local commercial leasing competition."
-  },
-  "823d433c9783": {
-   "relevant": true,
-   "headline": "Dubai Property Investors Eligible For Three Residency Choices Up To 10 Years",
-   "summary": "Property investors in Dubai can choose from three distinct residency pathways lasting up to ten years. These options aim to attract long-term foreign real estate investment.",
-   "why": "Directly impacts buyer eligibility and long-term residency incentives for property investors.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Influences buyer eligibility and investment sentiment."
-  },
-  "dcd863d12218": {
-   "relevant": true,
-   "headline": "Rules For Landlords Failing To Provide 60-Day Notice Under Abu Dhabi Rent Index",
-   "summary": "Abu Dhabi's new rental index outlines specific regulations regarding lease renewals and the consequences when landlords miss the mandatory 60-day notice period.",
-   "why": "Affects tenancy renewal rules and landlord-tenant compliance in the capital.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Changes rental increase protocols and tenant rights."
-  },
-  "41c2e5c03b82": {
-   "relevant": true,
-   "headline": "Dubai Metro To Operate For 44 Hours Straight During New Year",
-   "summary": "The RTA announced that Dubai Metro will run continuously for 44 hours and the tram for 43 hours during New Year celebrations. This extension helps manage heavy holiday crowds and city transport.",
-   "why": "Provides crucial infrastructure updates for holiday transit and accessibility.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Improves community accessibility during major events."
-  },
-  "6c11def60564": {
-   "relevant": true,
-   "headline": "Dubai Outlines New Year Road Closures And Extended Public Transport Timings",
-   "summary": "Dubai is extending public transit hours and implementing phased road closures for New Year celebrations across multiple fireworks locations. The transport network will operate non-stop to accommodate large crowds.",
-   "why": "Details transportation adjustments affecting connectivity around major developments.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Affects local transit and event accessibility."
-  },
-  "45f0154bc8db": {
-   "relevant": true,
-   "headline": "Abu Dhabi Introduces Rental Index Permitting Up To 20 Percent Rent Increases",
-   "summary": "Abu Dhabi is launching a residential rental index that allows hikes of up to 20 percent starting in January. This replaces the previous 5 percent cap and lifts the summer rent freeze.",
-   "why": "Significantly alters tenant costs and landlord pricing flexibility in Abu Dhabi.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Changes rental pricing caps and market dynamics."
-  },
-  "b05b12219915": {
-   "relevant": true,
-   "headline": "Dubai Announces Special New Year Road Closures And Revised Metro Timings",
-   "summary": "Dubai has scheduled road closures and extended metro hours to manage New Year celebrations. Commuters can rely on continuous transit services throughout the holiday period.",
-   "why": "Highlights infrastructure adjustments for citywide transport during peak celebrations.",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Informs public transit availability and community mobility."
-  },
-  "1c22ca2d28ec": {
-   "relevant": true,
-   "headline": "Abu Dhabi Sets Residential Rent Hike Rules Using New Rental Index",
-   "summary": "Abu Dhabi has established new guidelines determining residential rent increases based on an official rental index taking effect in January 2027.",
-   "why": "Regulates rental adjustments and brings structured oversight to lease renewals.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Establishes clear rules for rental price adjustments."
-  },
-  "53763d94a04a": {
-   "relevant": true,
-   "headline": "ADREC And ADGM Launch New Tenancy Renewal Index Framework In January",
-   "summary": "The Abu Dhabi Real Estate Centre and ADGM Registration Authority have partnered to introduce an index-based framework for residential lease renewals starting January 1. This system standardizes rent adjustments across designated zones.",
-   "why": "Introduces a regulated framework governing rental increases in specific jurisdictions.",
-   "category": "Supply & market reports",
-   "impact": "Medium",
-   "impact_reason": "Provides a structured regulatory framework for renewals."
-  },
-  "123071d9bd04": {
-   "relevant": true,
-   "headline": "Dubai reduces rental eviction notice period to three months.",
-   "summary": "Landlords in Dubai can now issue eviction notices to tenants with a three-month warning instead of the previous twelve months. This change significantly alters the rental landscape for both property owners and renters.",
-   "why": "This directly impacts tenancy laws, altering tenant security and landlord flexibility.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Alters eviction timelines and affects tenant stability significantly."
-  },
-  "58d72908f6ce": {
-   "relevant": true,
-   "headline": "Abu Dhabi residential rents may increase by 20 percent.",
-   "summary": "New regulations in Abu Dhabi tie maximum rent hikes to existing market rates for comparable properties. Consequently, some tenants could see increases reaching 20 percent starting early 2027.",
-   "why": "It changes rental cost expectations and regulations in the UAE capital.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Increases potential tenant costs and changes rental governance."
-  },
-  "2f0bcf4b510f": {
-   "relevant": true,
-   "headline": "Abu Dhabi establishes a new residential rent increase framework.",
-   "summary": "The capital is rolling out a structured framework to regulate how much residential rents can be increased. This move brings more clarity to property adjustments for landlords and tenants.",
-   "why": "New rental frameworks directly influence local housing markets and investment returns.",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Establishes formal guidelines for future rental price adjustments."
-  },
-  "e1c26f03ddfe": {
-   "relevant": true,
-   "headline": "Dubai introduces new three-month eviction rule for tenants",
-   "summary": "Dubai has implemented a shorter three-month notice period for certain tenant evictions. This shift alters traditional rental dispute timelines across the emirate.",
-   "why": "It directly impacts landlord and tenant legal obligations in Dubai's rental market.",
-   "category": "Regulation & fees",
-   "impact": "High",
-   "impact_reason": "Changes tenant eviction timelines and notice periods."
-  }
- },
  "2026-12-30": {
   "7ae72d52257a": {
    "relevant": true,
@@ -541,6 +260,116 @@
    "category": "Regulation & fees",
    "impact": "Medium",
    "impact_reason": "Streamlines investor residency processes, boosting buyer convenience."
+  }
+ },
+ "2026-12-31": {
+  "35121611afef": {
+   "relevant": true,
+   "headline": "US Federal Reserve Officials Back Further Interest Rate Increases",
+   "summary": "Minutes from the US Federal Reserve show nearly unanimous support for ongoing interest rate hikes to combat inflation. Officials also noted that more aggressive monetary tightening may be required.",
+   "why": "US monetary policy directly dictates borrowing costs and mortgage rates in Dubai through the peg.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Drives up borrowing costs and mortgage rates in Dubai."
+  },
+  "edd95bd1a29f": {
+   "relevant": true,
+   "headline": "High Probability of January Rate Hike and 2027 Increases",
+   "summary": "Global markets anticipate further monetary tightening following the release of Federal Reserve meeting minutes. Persistent inflation and strong economic growth continue to shape financial outlooks.",
+   "why": "Expectations of continued rate hikes influence local financing costs and property investment sentiment.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Signals sustained high financing costs for property buyers."
+  },
+  "0c9e16bf15c9": {
+   "relevant": true,
+   "headline": "RTA Tenders Dubai Metro Gold Line Contract Worth $9.2 Billion",
+   "summary": "Dubai's Road and Transport Authority has issued a massive tender for the new Metro Gold Line. This infrastructure project will cost $9.2 billion.",
+   "why": "Major transit expansions enhance neighborhood accessibility and boost surrounding property values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Improves long-term community connectivity and real estate value."
+  },
+  "2f0e1845e05b": {
+   "relevant": true,
+   "headline": "UAE Residents Face Higher Borrowing Costs Throughout 2027",
+   "summary": "Borrowers in the UAE must prepare for increased expenses as the Federal Reserve signals additional rate hikes. Recent minutes confirm that officials overwhelmingly support ongoing monetary tightening.",
+   "why": "Directly impacts mortgage affordability and monthly repayments for property owners and buyers.",
+   "category": "Rates & mortgages",
+   "impact": "High",
+   "impact_reason": "Increases mortgage servicing costs for property buyers."
+  },
+  "71b007e74e67": {
+   "relevant": false,
+   "headline": "Dubai New Year's Eve: Guide to road closures and transport",
+   "summary": "Roads will close early for New Year celebrations while the Dubai Metro operates continuously for 44 hours. Free shuttle buses will also assist commuters.",
+   "why": "This is a temporary holiday transport guide with no direct real estate market impact.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary holiday logistics without long-term property impact."
+  },
+  "039e9e73e744": {
+   "relevant": true,
+   "headline": "Abu Dhabi Caps Residential Rent Increases Based on Index",
+   "summary": "Abu Dhabi is introducing a cap on residential rent hikes tied to a comparable property index starting in 2027.",
+   "why": "Regulatory changes to rental caps directly affect tenant stability and landlord yields.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Regulates rental growth and landlord returns in Abu Dhabi."
+  },
+  "6144326eef71": {
+   "relevant": false,
+   "headline": "Dubai Metro to run for 44 hours over New Year",
+   "summary": "The Dubai Metro will operate continuously for 44 hours during the New Year holiday period.",
+   "why": "This is a short-term public transit announcement unrelated to property markets.",
+   "category": "Infrastructure",
+   "impact": "Low",
+   "impact_reason": "Temporary holiday transport schedule update."
+  },
+  "0fe7dbb2b591": {
+   "relevant": true,
+   "headline": "Understanding Abu Dhabi’s New Rental Index and Rent Increases",
+   "summary": "Abu Dhabi has introduced a new rental index to help tenants check if their upcoming rent increases are permitted.",
+   "why": "Provides critical clarity on rental regulations and tenant protections in the capital.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Clarifies legal rental limits for tenants and landlords."
+  },
+  "79e52e21a200": {
+   "relevant": false,
+   "headline": "Jake Paul plans Abu Dhabi property purchase",
+   "summary": "American boxer Jake Paul expressed interest in buying a waterfront home in Abu Dhabi.",
+   "why": "Celebrity real estate interest has no material impact on market fundamentals.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "No material impact on the market."
+  },
+  "a55596dc0428": {
+   "relevant": true,
+   "headline": "New Dubai tenancy law impacts renewals and evictions",
+   "summary": "Law No 31 of 2026 influences rental negotiations, with tenants seeking extended eviction notices potentially facing higher costs.",
+   "why": "Changes to tenancy laws directly affect landlord-tenant relations and rental pricing.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Directly changes tenant rights and lease costs."
+  },
+  "cf0d1533bced": {
+   "relevant": true,
+   "headline": "New Dubai rental law enforces mandatory Ejari registration",
+   "summary": "The newly enacted rental legislation introduces a three-month eviction notice period and mandates Ejari registration.",
+   "why": "New rental regulations alter legal requirements for property leases and tenancy management.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Alters core leasing rules and eviction timelines."
+  },
+  "4601cc1c9fe3": {
+   "relevant": false,
+   "headline": "Analyzing 2027 Dubai real estate investment opportunities",
+   "summary": "An opinion piece discusses whether the Dubai property market is currently overpriced or still offers viable opportunities.",
+   "why": "Opinion-based market commentary without concrete news is not actionable for daily briefings.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece lacking concrete news."
   }
  }
 }

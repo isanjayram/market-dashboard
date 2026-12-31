@@ -1,75 +1,4 @@
 {
-"5c51a2d9566c": {
-"id": "5c51a2d9566c",
-"title": "Etihad Rail passenger service connects Dubai and Abu Dhabi.",
-"link": "https://www.thenationalnews.com/news/uae/2026/09/30/etihad-rail-dubai-al-yalayis-station-reaching-abu-dhabi/",
-"source": "The National",
-"category": "Infrastructure",
-"published": "2026-09-30T17:01+04:00",
-"first_seen": "2026-10-01",
-"kind": "Infrastructure",
-"region": "Dubai",
-"catalyst": {
-"name": "Dubai Metro Gold Line",
-"status": "approved 22 Apr 2026; due 9 Sep 2032 (18 stations, underground)",
-"source": "Dubai Media Office",
-"url": "https://www.mediaoffice.ae/en/news/2026/april/22-04/mohammed-bin-rashid-approves-dubai-metro-gold-line"
-},
-"fields": {
-"project": null,
-"developer": null,
-"location": null,
-"type": null,
-"launch_date": null,
-"handover": null,
-"starting_price": null,
-"payment_plan": null
-}
-},
-"df454f5d8205": {
-"id": "df454f5d8205",
-"title": "UAE fuel price spike drives residents towards public transport.",
-"link": "https://www.khaleejtimes.com/uae/transport/petrol-prices-jump-october-2026-residents-plans-dubai-metro-trips-fewer-office-days",
-"source": "Khaleej Times",
-"category": "Infrastructure",
-"published": "2026-10-01T06:00+04:00",
-"first_seen": "2026-10-01",
-"kind": "Infrastructure",
-"region": "Dubai",
-"catalyst": null,
-"fields": {
-"project": null,
-"developer": null,
-"location": null,
-"type": null,
-"launch_date": null,
-"handover": null,
-"starting_price": null,
-"payment_plan": null
-}
-},
-"7efce23c936f": {
-"id": "7efce23c936f",
-"title": "Rove Hotels and IRTH Partner for UAE Residences",
-"link": "https://www.khaleejtimes.com/business/rove-hotels-irth-group-to-launch-new-residential-projects-across-uae",
-"source": "Khaleej Times",
-"category": "Developer news",
-"published": "2026-10-01T12:00+04:00",
-"first_seen": "2026-10-01",
-"kind": "Off-plan launch",
-"region": "Dubai",
-"catalyst": null,
-"fields": {
-"project": "Rove Home The Greens",
-"developer": "Rove Hotels and IRTH Group",
-"location": "The Greens, Dubai",
-"type": "residential",
-"launch_date": null,
-"handover": null,
-"starting_price": null,
-"payment_plan": null
-}
-},
 "8a10c24ff835": {
 "id": "8a10c24ff835",
 "title": "Etihad Rail celebrates launch with nationwide light shows",
@@ -5049,6 +4978,33 @@
 "project": null,
 "developer": null,
 "location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"0c9e16bf15c9": {
+"id": "0c9e16bf15c9",
+"title": "RTA Tenders Dubai Metro Gold Line Contract Worth $9.2 Billion",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHJsa01xT0stM0taVjlNRmRwRDdqWjZCa3gxTmJOZ1BnbTllQVFGbUc2NnFRaEVFay0yWk11M1FIQzRFRk40bUtEM2hrSmd1aHJMMmtUVnJnTWtZY3A0eGpELWJEdTlTaENBV1VFT3R5a1FiMUxWNjJTeS1ZYkpfLUtPY2lDdUhiZDFmR3ZmRjFuQlJPckNIdGF6cVBNY3AyVG9zcnVqc1RGLXhWSXZCeA?oc=5",
+"source": "Arabian Business",
+"category": "Infrastructure",
+"published": "2026-12-31T11:44+04:00",
+"first_seen": "2026-12-31",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": {
+"name": "Dubai Metro Gold Line",
+"status": "approved 22 Apr 2026; due 9 Sep 2032 (18 stations, underground)",
+"source": "Dubai Media Office",
+"url": "https://www.mediaoffice.ae/en/news/2026/april/22-04/mohammed-bin-rashid-approves-dubai-metro-gold-line"
+},
+"fields": {
+"project": null,
+"developer": null,
+"location": "Dubai",
 "type": null,
 "launch_date": null,
 "handover": null,
