@@ -5011,5 +5011,27 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"7dc501e439c9": {
+"id": "7dc501e439c9",
+"title": "Dubai New Year’s Eve: RTA reminds motorists of road closures from 4pm",
+"link": "https://gulfnews.com/uae/transport/dubai-new-years-eve-rta-reminds-motorists-of-road-closures-from-4pm-1.500801446",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-31T11:58+04:00",
+"first_seen": "2026-12-31",
+"kind": "Infrastructure",
+"region": "Dubai",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
 }
 }
