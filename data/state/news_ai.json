@@ -442,6 +442,24 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Celebrity gossip has no material impact on market dynamics."
+  },
+  "727a645f4a06": {
+   "relevant": true,
+   "headline": "Dubai economy hits Dh239 billion despite sector slowdowns",
+   "summary": "Dubai recorded an economic output of Dh239 billion. This occurred despite growth slowing down in real estate, retail, and hospitality sectors.",
+   "why": "It shows broader economic resilience even when key property and retail markets face slowing momentum.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Broader economic indicator with little direct near-term property change."
+  },
+  "6ac628466ff6": {
+   "relevant": true,
+   "headline": "Top five prriest apartment sales in Dubai for 2026 disclosed",
+   "summary": "Details of the five highest-priced apartment transactions in Dubai for 2026 have been made public.",
+   "why": "It highlights luxury segment performance and ultra-prime buyer activity in the emirate.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Reflects ongoing strength in the luxury real estate segment."
   }
  }
 }
