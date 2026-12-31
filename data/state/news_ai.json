@@ -370,6 +370,78 @@
    "category": "Macro & geopolitics",
    "impact": "Low",
    "impact_reason": "Opinion piece lacking concrete news."
+  },
+  "7dc501e439c9": {
+   "relevant": true,
+   "headline": "RTA announces phased road closures around Downtown Dubai for NYE",
+   "summary": "Authorities will begin closing major routes near Burj Khalifa starting at 4 PM. Motorists should anticipate significant traffic disruptions during the New Year festivities.",
+   "why": "It impacts immediate accessibility and travel times for residents and visitors in Downtown Dubai.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Temporary road closures affect local traffic and area accessibility."
+  },
+  "9db68f4125fc": {
+   "relevant": true,
+   "headline": "UAE transport network sees major advancements throughout 2026",
+   "summary": "The country introduced passenger rail networks, expanded driverless taxi services, and progressed air taxi initiatives. Artificial intelligence was also increasingly integrated into mobility management.",
+   "why": "Enhanced national transport infrastructure improves overall connectivity and long-term regional property appeal.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Major transport upgrades boost overall regional connectivity."
+  },
+  "e1f72386d70c": {
+   "relevant": true,
+   "headline": "Dubai property values projected to climb up to 5% next year",
+   "summary": "The real estate market is transitioning into a more selective growth phase. Investors are increasingly prioritizing rental yields, high asset quality, and long-term returns over quick flips.",
+   "why": "It provides critical valuation forecasts and highlights shifting investment trends in the local market.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Market forecast influences buyer strategy and investment sentiment."
+  },
+  "631b65638b38": {
+   "relevant": true,
+   "headline": "Arif Developments starts handing over Ajman luxury villas",
+   "summary": "The developer successfully commenced villa handovers at Kabbali Hills. This fulfills the delivery timeline promised during the project's launch earlier this year.",
+   "why": "It demonstrates reliable developer delivery tracking and adds completed residential supply to the market.",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Completed handovers increase active residential supply."
+  },
+  "ac7f53a14583": {
+   "relevant": true,
+   "headline": "Dubai introduces five-minute digital residency applications for property investors",
+   "summary": "Property investors can now complete their residency applications digitally within just five minutes. This new initiative streamlines the administrative process for international buyers.",
+   "why": "It directly improves the ease of obtaining residency for property investors, boosting market attractiveness.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Streamlined residency processes directly encourage property investment."
+  },
+  "bff2616182b4": {
+   "relevant": true,
+   "headline": "UAE real estate enters disciplined growth cycle focused on income assets",
+   "summary": "Investment demand is shifting toward income-generating properties as the market matures. Experts predict a more disciplined approach to capital allocation moving forward.",
+   "why": "It outlines changing investor priorities that will shape upcoming real estate demand patterns.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Macro outlook provides qualitative insight without immediate cost changes."
+  },
+  "61beace0a7a2": {
+   "relevant": true,
+   "headline": "Dubai Q3 GDP hits Dh239 billion despite sector slowdowns",
+   "summary": "The emirate maintained strong economic momentum with third-quarter GDP reaching Dh239 billion. Growth was heavily driven by financial services, construction, and utilities.",
+   "why": "Broad macroeconomic expansion underpins the overall health and stability of the real estate sector.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Broad economic data reflects general health rather than direct property metrics."
+  },
+  "f2b743c073ea": {
+   "relevant": false,
+   "headline": "Celebrity expresses interest in purchasing Abu Dhabi waterfront real estate",
+   "summary": "",
+   "why": "Celebrity real estate interest is a lifestyle piece with no substantive market news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Celebrity gossip has no material impact on market dynamics."
   }
  }
 }

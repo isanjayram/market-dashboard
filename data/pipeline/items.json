@@ -5033,5 +5033,49 @@
 "starting_price": null,
 "payment_plan": null
 }
+},
+"9db68f4125fc": {
+"id": "9db68f4125fc",
+"title": "UAE transport network sees major advancements throughout 2026",
+"link": "https://gulfnews.com/uae/from-etihad-rail-to-robotaxis-how-the-uaes-transport-changed-in-2026-1.500801652",
+"source": "Gulf News",
+"category": "Infrastructure",
+"published": "2026-12-31T15:01+04:00",
+"first_seen": "2026-12-31",
+"kind": "Infrastructure",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": null,
+"developer": null,
+"location": null,
+"type": null,
+"launch_date": null,
+"handover": null,
+"starting_price": null,
+"payment_plan": null
+}
+},
+"631b65638b38": {
+"id": "631b65638b38",
+"title": "Arif Developments starts handing over Ajman luxury villas",
+"link": "https://gulfnews.com/gn-reach/a-commitment-fulfilled-arif-developments-begins-villa-handovers-at-kabbali-hills-in-ajman-1.500801499",
+"source": "Gulf News",
+"category": "Developer news",
+"published": "2026-12-31T13:05+04:00",
+"first_seen": "2026-12-31",
+"kind": "Off-plan launch",
+"region": "UAE",
+"catalyst": null,
+"fields": {
+"project": "Kabbali Hills",
+"developer": "Arif Developments",
+"location": "Ajman",
+"type": "villa",
+"launch_date": "February 2026",
+"handover": "December 2026",
+"starting_price": null,
+"payment_plan": null
+}
 }
 }

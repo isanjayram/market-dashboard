@@ -19,7 +19,7 @@
    "headline": "UAE Residents Face Higher Borrowing Costs Throughout 2027",
    "summary": "Borrowers in the UAE must prepare for increased expenses as the Federal Reserve signals additional rate hikes. Recent minutes confirm that officials overwhelmingly support ongoing monetary tightening.",
    "why": "Directly impacts mortgage affordability and monthly repayments for property owners and buyers.",
-   "age_hours": 2.4,
+   "age_hours": 4.1,
    "topic": "Rates & mortgages"
   },
   {
@@ -41,7 +41,7 @@
    "headline": "New Dubai tenancy law impacts renewals and evictions",
    "summary": "Law No 31 of 2026 influences rental negotiations, with tenants seeking extended eviction notices potentially facing higher costs.",
    "why": "Changes to tenancy laws directly affect landlord-tenant relations and rental pricing.",
-   "age_hours": 7.9,
+   "age_hours": 9.6,
    "topic": "Regulation & fees"
   },
   {
@@ -60,8 +60,30 @@
    "headline": "US Federal Reserve Officials Back Further Interest Rate Increases",
    "summary": "Minutes from the US Federal Reserve show nearly unanimous support for ongoing interest rate hikes to combat inflation. Officials also noted that more aggressive monetary tightening may be required.",
    "why": "US monetary policy directly dictates borrowing costs and mortgage rates in Dubai through the peg.",
-   "age_hours": 13.1,
+   "age_hours": 14.8,
    "topic": "Rates & mortgages"
+  },
+  {
+   "id": "ac7f53a14583",
+   "title": "Dubai launches 5-minute digital residency applications for property investors",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORVJ3ejE5bjNPU1FxOWNHaFhaZXpwR2lPUFJMZ1BQWDc5TmRxcEVXRnVVN2hreFE4TlZXLUNINFkxdkpva2NMbURyZnhHT3kxS3Z4ODlBeXpsbTlkclAwNHZqOTcwM1o5TEtOYzdzakVxbVpQalhTamdvdVVYWC1heEZrQzdLRzNKY19Wd2FvczNhZTZvQjYwejI1ZEhtd0lQWHRNVEhUakxtTHBoTFdWMFd4LTNfeVk3QmtYZDY3ZVpaS0N3aXY1bDVOQ0I?oc=5",
+   "source": "www.facilitiesmanagement-now.com",
+   "kind": "search",
+   "published": "2026-12-31T13:52+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Streamlined residency processes directly encourage property investment.",
+   "watch": false,
+   "also": [
+    "www.facilitiesmanagement-now.com"
+   ],
+   "headline": "Dubai introduces five-minute digital residency applications for property investors",
+   "summary": "Property investors can now complete their residency applications digitally within just five minutes. This new initiative streamlines the administrative process for international buyers.",
+   "why": "It directly improves the ease of obtaining residency for property investors, boosting market attractiveness.",
+   "age_hours": 1.7,
+   "topic": "Regulation & fees"
   },
   {
    "id": "7dc501e439c9",
@@ -76,13 +98,60 @@
    "teaser": "Dubai: Dubai's Roads and Transport Authority (RTA) has reminded motorists that roads leading to Downtown Dubai and Burj Khalifa will close in stages from 4pm today ahead of New Year's Eve celebrations. Five roads will be affected by the initial closures, with restrictions extending to Al Sukook Street, Financial Centre Street and part of Sheikh Zayed Road later in the evening. Get updated faster a",
    "category": "Infrastructure",
    "impact": "Medium",
-   "impact_reason": "Infrastructure that can move area demand",
+   "impact_reason": "Temporary road closures affect local traffic and area accessibility.",
    "watch": true,
-   "headline": "Dubai New Year\u2019s Eve: RTA reminds motorists of road closures from 4pm",
-   "summary": "",
-   "why": "infrastructure can shift which areas buyers favour over time (analysis, not a forecast).",
-   "age_hours": 1.9,
+   "headline": "RTA announces phased road closures around Downtown Dubai for NYE",
+   "summary": "Authorities will begin closing major routes near Burj Khalifa starting at 4 PM. Motorists should anticipate significant traffic disruptions during the New Year festivities.",
+   "why": "It impacts immediate accessibility and travel times for residents and visitors in Downtown Dubai.",
+   "age_hours": 3.6,
    "topic": "Infrastructure"
+  },
+  {
+   "id": "9db68f4125fc",
+   "title": "From Etihad Rail to robotaxis: How the UAE's transport changed in 2026",
+   "link": "https://gulfnews.com/uae/from-etihad-rail-to-robotaxis-how-the-uaes-transport-changed-in-2026-1.500801652",
+   "source": "Gulf News",
+   "kind": "outlet",
+   "published": "2026-12-31T15:01+04:00",
+   "tags": [
+    "UAE",
+    "Abu Dhabi"
+   ],
+   "teaser": "The UAE\u2019s transport sector changed markedly in 2026, with the launch of a national passenger rail network, the expansion of driverless taxis, further progress towards air taxi services and wider use of artificial intelligence (AI) in managing mobility. The developments reflect the country\u2019s investment in infrastructure, its work on regulatory and operational frameworks and its partnerships with in",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Major transport upgrades boost overall regional connectivity.",
+   "watch": false,
+   "headline": "UAE transport network sees major advancements throughout 2026",
+   "summary": "The country introduced passenger rail networks, expanded driverless taxi services, and progressed air taxi initiatives. Artificial intelligence was also increasingly integrated into mobility management.",
+   "why": "Enhanced national transport infrastructure improves overall connectivity and long-term regional property appeal.",
+   "age_hours": 0.6,
+   "topic": "etihad rail"
+  },
+  {
+   "id": "e1f72386d70c",
+   "title": "Dubai property prices could rise by up to 5 percent in 2027. Here\u2019s how investor preferences are changing",
+   "link": "https://economymiddleeast.com/news/dubai-property-prices-could-rise-by-up-to-5-percent-in-2027-heres-how-investor-preferences-are-changing/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-property-prices-could-rise-by-up-to-5-percent-in-2027-heres-how-investor-preferences-are-changing",
+   "source": "Economy Middle East",
+   "kind": "outlet",
+   "published": "2026-12-31T14:16+04:00",
+   "tags": [
+    "Abu Dhabi",
+    "Abu Dhabi real estate",
+    "Dubai",
+    "dubai real estate",
+    "Property"
+   ],
+   "teaser": "The UAE\u2019s real estate investment market is expected to enter a more selective phase of growth in 2027, with investors placing greater emphasis on rental income, property quality and long-term returns rather than short-term capital appreciation. According to the latest market outlook from Nisus Finance, an investment company operating across India and the UAE, institutional [\u2026] The post Dubai prope",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Market forecast influences buyer strategy and investment sentiment.",
+   "watch": false,
+   "headline": "Dubai property values projected to climb up to 5% next year",
+   "summary": "The real estate market is transitioning into a more selective growth phase. Investors are increasingly prioritizing rental yields, high asset quality, and long-term returns over quick flips.",
+   "why": "It provides critical valuation forecasts and highlights shifting investment trends in the local market.",
+   "age_hours": 1.3,
+   "topic": "Supply & market reports"
   },
   {
    "id": "631b65638b38",
@@ -97,12 +166,12 @@
    "teaser": "Arif Developments has officially commenced villa handovers at Kabbali Hills, its signature luxury villa community in Ajman, honouring the December 2026 delivery commitment made at the time of its launch in February 2026. Within ten months of its launch, Kabbali Hills has reached a significant milestone, underscoring Arif Developments\u2019 ability to translate architectural ambition into reality while ",
    "category": "Developer news",
    "impact": "Medium",
-   "impact_reason": "New launch or developer update",
+   "impact_reason": "Completed handovers increase active residential supply.",
    "watch": false,
-   "headline": "A commitment fulfilled: Arif Developments begins villa handovers at Kabbali Hills in Ajman",
-   "summary": "",
-   "why": "new launches or results change the options and prices you can offer clients.",
-   "age_hours": 0.8,
+   "headline": "Arif Developments starts handing over Ajman luxury villas",
+   "summary": "The developer successfully commenced villa handovers at Kabbali Hills. This fulfills the delivery timeline promised during the project's launch earlier this year.",
+   "why": "It demonstrates reliable developer delivery tracking and adds completed residential supply to the market.",
+   "age_hours": 2.5,
    "topic": "Developer news"
   },
   {
@@ -124,7 +193,7 @@
    "headline": "Abu Dhabi Reveals Updated Rental Regulations",
    "summary": "Abu Dhabi has published new guidelines governing tenancy agreements. Tenants need to review these adjustments ahead of upcoming lease renewals.",
    "why": "Updated rental rules impact landlord-tenant relations and local housing market conditions.",
-   "age_hours": 1.5,
+   "age_hours": 3.2,
    "topic": "abu dhabi",
    "more": 2
   },
@@ -144,82 +213,17 @@
    "headline": "RTA Tenders Dubai Metro Gold Line Contract Worth $9.2 Billion",
    "summary": "Dubai's Road and Transport Authority has issued a massive tender for the new Metro Gold Line. This infrastructure project will cost $9.2 billion.",
    "why": "Major transit expansions enhance neighborhood accessibility and boost surrounding property values.",
-   "age_hours": 2.2,
+   "age_hours": 3.9,
    "topic": "gold line"
-  },
-  {
-   "id": "b74759838967",
-   "title": "What Dubai's rental index tells us about Abu Dhabi's new rent rules",
-   "link": "https://www.thenationalnews.com/news/uae/2026/12/30/what-dubais-rental-index-tells-us-about-abu-dhabis-new-rent-rules/",
-   "source": "The National",
-   "kind": "outlet",
-   "published": "2026-12-30T15:44+04:00",
-   "tags": [],
-   "teaser": "Dubai's rental index has helped tenants challenge excessive rent increases, and Abu Dhabi residents could gain similar protection when new rules governing rental renewals take effect on January 1. Property experts told The National that Dubai's experience demonstrates the benefits of a system that gives landlords and tenants a clearer understanding of how much a property should cost to rent. Dubai",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Influences tenant protection and future lease renewal rules.",
-   "watch": false,
-   "also": [
-    "The National",
-    "The National"
-   ],
-   "headline": "Abu Dhabi Looks to Dubai Rental Index for Tenant Protection",
-   "summary": "Abu Dhabi's upcoming rental renewal regulations on January 1 draw inspiration from Dubai's established tenant protection index. Property experts note that Dubai's framework successfully prevents excessive landlord increases.",
-   "why": "It shows how neighboring rental regulations are evolving to protect tenants and stabilize leasing markets.",
-   "age_hours": 22.2,
-   "topic": "abu dhabi"
-  },
-  {
-   "id": "ac7f53a14583",
-   "title": "Dubai launches 5-minute digital residency applications for property investors",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORVJ3ejE5bjNPU1FxOWNHaFhaZXpwR2lPUFJMZ1BQWDc5TmRxcEVXRnVVN2hreFE4TlZXLUNINFkxdkpva2NMbURyZnhHT3kxS3Z4ODlBeXpsbTlkclAwNHZqOTcwM1o5TEtOYzdzakVxbVpQalhTamdvdVVYWC1heEZrQzdLRzNKY19Wd2FvczNhZTZvQjYwejI1ZEhtd0lQWHRNVEhUakxtTHBoTFdWMFd4LTNfeVk3QmtYZDY3ZVpaS0N3aXY1bDVOQ0I?oc=5",
-   "source": "www.facilitiesmanagement-now.com",
-   "kind": "search",
-   "published": "2026-12-31T13:52+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Regulation & fees",
-   "impact": "Medium",
-   "impact_reason": "Could change who can buy or get a visa",
-   "watch": false,
-   "also": [
-    "www.facilitiesmanagement-now.com"
-   ],
-   "headline": "Dubai launches 5-minute digital residency applications for property investors",
-   "summary": "",
-   "why": "rules or fees may change what clients pay or who can buy, so check the details before advising.",
-   "age_hours": 0.0,
-   "topic": "Regulation & fees"
-  },
-  {
-   "id": "bff2616182b4",
-   "title": "UAE real estate investment set for a more disciplined growth cycle in 2027 as demand shifts towards income-generating assets: Nisus Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNMkJnT2gwWHAtNnJPeTdKZG02anFtRHZOU2NESk1YTTd5VEhqQ1FCUDBlYkFTM0ZCZHN4NkV3YlE1MGJudVBOLWRrSXo0ZG1Fa094ZUVKMFRqd01reDhRb1dmRWMycFlvb2JpekR4V1NzUUZHMC1kbVQtOWZCNHBYMGg5cVVKSTBJWVpZWWpQUmsxMkxPOG1TdVdzSHZZdzI4NnBSSTd0cUJZUW5VdlJoVEQwMENHWTZ0RHpEbUp3cWZoQ3FNRDlndHFGMDYxZGhfTC1fcUpzcHFCcFk4QW55am0tMGFQSWlwX0hoVzRUTm9zRWxTWi05eHBVYkM5LXZMekRXeDNnX012ajk4c2VSbHZVRFluU0ZPbUstNHR1SW1NZDd5Z291SXZ3?oc=5",
-   "source": "Zawya",
-   "kind": "search",
-   "published": "2026-12-31T12:15+04:00",
-   "tags": [],
-   "teaser": "",
-   "category": "Macro & geopolitics",
-   "impact": "Low",
-   "impact_reason": "General market context",
-   "watch": false,
-   "headline": "UAE real estate investment set for a more disciplined growth cycle in 2027 as demand shifts towards income-generating assets: Nisus Finance",
-   "summary": "",
-   "why": "can move investor sentiment; expect questions about where the market is heading.",
-   "age_hours": 1.6,
-   "topic": "Macro & geopolitics",
-   "more": 3
   }
  ],
  "window_hours": 24,
  "count_relevant": 26,
- "count_fetched": 408,
+ "count_fetched": 406,
  "feed_errors": {
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries for 18 of 24 stories; rules for the rest (gemini: HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.google)",
- "as_of": "2026-12-31T13:53+04:00",
- "saved_at": "2026-12-31T13:53+04:00"
+ "mode": "AI summaries (gemini)",
+ "as_of": "2026-12-31T15:35+04:00",
+ "saved_at": "2026-12-31T15:36+04:00"
 }

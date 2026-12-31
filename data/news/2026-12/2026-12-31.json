@@ -425,5 +425,64 @@
 "impact_reason": "General market context",
 "watch": false,
 "topic": "Macro & geopolitics"
+},
+{
+"id": "9db68f4125fc",
+"headline": "UAE transport network sees major advancements throughout 2026",
+"summary": "The country introduced passenger rail networks, expanded driverless taxi services, and progressed air taxi initiatives. Artificial intelligence was also increasingly integrated into mobility management.",
+"why": "Enhanced national transport infrastructure improves overall connectivity and long-term regional property appeal.",
+"source": "Gulf News",
+"link": "https://gulfnews.com/uae/from-etihad-rail-to-robotaxis-how-the-uaes-transport-changed-in-2026-1.500801652",
+"published": "2026-12-31T15:01+04:00",
+"category": "Infrastructure",
+"impact": "Medium",
+"impact_reason": "Major transport upgrades boost overall regional connectivity.",
+"watch": false,
+"topic": "etihad rail"
+},
+{
+"id": "e1f72386d70c",
+"headline": "Dubai property values projected to climb up to 5% next year",
+"summary": "The real estate market is transitioning into a more selective growth phase. Investors are increasingly prioritizing rental yields, high asset quality, and long-term returns over quick flips.",
+"why": "It provides critical valuation forecasts and highlights shifting investment trends in the local market.",
+"source": "Economy Middle East",
+"link": "https://economymiddleeast.com/news/dubai-property-prices-could-rise-by-up-to-5-percent-in-2027-heres-how-investor-preferences-are-changing/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-property-prices-could-rise-by-up-to-5-percent-in-2027-heres-how-investor-preferences-are-changing",
+"published": "2026-12-31T14:16+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Market forecast influences buyer strategy and investment sentiment.",
+"watch": false,
+"topic": "Supply & market reports"
+},
+{
+"id": "6ac628466ff6",
+"headline": "Revealed: Dubai’s five most expensive apartments sold in 2026",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "Gulf Business",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFBiZ2ZnRmJ6YXNhNXJ1WXBsNlZmWnJnMDdmWi1kVXcwWkx5cm5fdEpFMmtVZWhEd25GNHZCbHEzd25YX3BoX0g0bzVKNUlpelltUTZQaVU0bURlemFZeTRldDdUWnIzbFpXbzMtMzEwQ0hXU3VzeXZySkJfdndFSW5mTTI4R1l1bDEtbFRScDFGUVJaOGQxa1VybUh5b1V3Ullyc0w0UQ?oc=5",
+"published": "2026-12-30T20:06+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"also": [
+"Gulf Business"
+],
+"topic": "Macro & geopolitics"
+},
+{
+"id": "0e04854f5b72",
+"headline": "Dubai Commercial Real Estate: Why Flexible Oaffice",
+"summary": "",
+"why": "can move investor sentiment; expect questions about where the market is heading.",
+"source": "businessnewsthisweek.com",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa3Y2d1AxWUEydUpNZXpER3FlVnE1SkNiXzFDWWFRQ3VPaVdidzFKRlotZ3FUakg4M2JDVjhhNUI2a1lqRjkzaTA5RXJDMmdmdC1ZcTZYZU5JOERDQURaV3VwXzZVYzZOVGJUcGE5V3JNQkFVSU1zRlFJN2x4YVRldEFCZWllQVRaVkdQSjE1SThzdDJWWWRuVW1iS05KWjduZEpBTWlMR2RFTk5UVWZVUWZuRnU5OTBvREs2alhDOGlmdWNjR2JteUFmdkR2aUZFMGVSTjRzQXVzek9X?oc=5",
+"published": "2026-12-31T15:10+04:00",
+"category": "Macro & geopolitics",
+"impact": "Low",
+"impact_reason": "General market context",
+"watch": false,
+"topic": "Macro & geopolitics"
 }
 ]
