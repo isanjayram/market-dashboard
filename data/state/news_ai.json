@@ -262,6 +262,24 @@
    "category": "Developer news",
    "impact": "Medium",
    "impact_reason": "Introduces new fractional investment methods to the market."
+  },
+  "b74759838967": {
+   "relevant": true,
+   "headline": "Abu Dhabi Adopting Dubai-Style Rent Protections",
+   "summary": "Abu Dhabi will introduce new rental renewal regulations on January 1, drawing inspiration from Dubai's established tenant protection index. This system aims to help residents challenge steep rent hikes.",
+   "why": "It shows how rental regulatory frameworks are evolving across the UAE to protect tenants.",
+   "category": "Regulation & fees",
+   "impact": "Medium",
+   "impact_reason": "Changes tenant protections and renewal terms in Abu Dhabi."
+  },
+  "87bd1631a5bb": {
+   "relevant": true,
+   "headline": "Enforceability of Unregistered Dubai Rental Agreements",
+   "summary": "An analysis explores whether tenants in Dubai possess legal recourse when dealing with unregistered lease contracts.",
+   "why": "It clarifies legal rights and lease validity issues for local renters.",
+   "category": "Regulation & fees",
+   "impact": "Low",
+   "impact_reason": "Clarifies legal status of unregistered rental contracts."
   }
  }
 }
