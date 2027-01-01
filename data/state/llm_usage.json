@@ -174,9 +174,9 @@
   }
  },
  "2027-01-01": {
-  "calls": 7,
+  "calls": 8,
   "by_provider": {
-   "gemini": 7
+   "gemini": 8
   }
  }
 }
