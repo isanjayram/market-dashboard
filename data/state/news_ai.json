@@ -280,6 +280,42 @@
    "category": "Regulation & fees",
    "impact": "Low",
    "impact_reason": "Clarifies legal status of unregistered rental contracts."
+  },
+  "338e67299b6c": {
+   "relevant": true,
+   "headline": "Dubai Approves Over Dh33.5 Billion in Major Infrastructure Projects",
+   "summary": "The Executive Council greenlit huge investments for 2026, featuring the Dubai Metro extension to Al Maktoum Airport. New community facilities and street developments are also part of the plan.",
+   "why": "Major transit expansions directly improve property accessibility and boost long-term neighborhood values.",
+   "category": "Infrastructure",
+   "impact": "Medium",
+   "impact_reason": "Major transport upgrades boost surrounding property appeal."
+  },
+  "2fcb0ad0f29f": {
+   "relevant": true,
+   "headline": "Dubai Property Sector Logs Third-Highest Annual Sales Ever at AED 475 Bln",
+   "summary": "W Capital reported that Dubai property transactions reached AED 475 billion throughout 2026, marking a historic sales year for the local market.",
+   "why": "Annual sales figures give investors a clear picture of market depth and buyer demand.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Confirms strong market liquidity and buyer confidence."
+  },
+  "8d9ed3e983be": {
+   "relevant": false,
+   "headline": "PropTech and Artificial Intelligence in Dubai Real Estate",
+   "summary": "PropTech and Artificial Intelligence: The Next Phase of Digital Transformation in Dubai Real Estate",
+   "why": "This is an opinion piece about technology trends lacking concrete real estate news.",
+   "category": "Macro & geopolitics",
+   "impact": "Low",
+   "impact_reason": "Opinion piece without breaking market news."
+  },
+  "19c516317f7c": {
+   "relevant": true,
+   "headline": "Dubai Introduces Five-Minute Online Residency Applications for Property Investors",
+   "summary": "Property investors can now apply for residency permits online through a streamlined process that takes only five minutes.",
+   "why": "Faster visa processing directly removes friction for international property buyers.",
+   "category": "Regulation & fees",
+   "impact": "High",
+   "impact_reason": "Streamlines investor residency, boosting buyer appeal."
   }
  }
 }
