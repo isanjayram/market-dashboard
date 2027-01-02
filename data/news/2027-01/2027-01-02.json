@@ -172,5 +172,23 @@
 "impact_reason": "Routine brokerage listing update.",
 "watch": false,
 "topic": "Supply & market reports"
+},
+{
+"id": "bbc66bca5678",
+"headline": "Dubai Property Records 10,848 Sales in November 2026",
+"summary": "November 2026 saw nearly 11,000 property transactions in Dubai. The report details total sales value and median apartment prices.",
+"why": "Provides important monthly market performance data for sales volume and median apartment prices.",
+"source": "stupidDOPE",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUNweFZ5WkZvOEdrZThoWDhRQjlieVFhUC1Ca2JJZUFWTzR6bk12bkJJUW9JUDF3UVdFLXhfUjlad1RGMEYxWlRKUHd5LXpTcmltU0FuOEdZckMyWmFaS1h4OUNzckJYMWNudnBpVWVqaHRRb0tXNjB5RWpEeHhLRVFTdnUyMjRVWkVLY0FhWFhBSVczUE9nS2VtajV3MkplRlRITDJZYzJwRWFPWWFuRXE5Y2w?oc=5",
+"published": "2027-01-02T14:33+04:00",
+"category": "Supply & market reports",
+"impact": "Medium",
+"impact_reason": "Highlights monthly market activity and apartment pricing trends.",
+"watch": false,
+"also": [
+"stupidDOPE",
+"stupidDOPE"
+],
+"topic": "Supply & market reports"
 }
 ]

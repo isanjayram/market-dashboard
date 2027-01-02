@@ -21,9 +21,9 @@
    "headline": "2027 Outlook Favors Tenants and Buyers in Negotiations",
    "summary": "New tenant rents have dropped below renewal rates, encouraging relocation. Meanwhile, thousands of upcoming housing units provide increased leverage for buyers.",
    "why": "Shifts market dynamics and negotiating power for buyers and renters.",
-   "age_hours": 15.6,
+   "age_hours": 16.8,
    "topic": "Supply & market reports",
-   "more": 3
+   "more": 4
   },
   {
    "id": "2fcb0ad0f29f",
@@ -41,7 +41,7 @@
    "headline": "Dubai Property Sector Logs Third-Highest Annual Sales Ever at AED 475 Bln",
    "summary": "W Capital reported that Dubai property transactions reached AED 475 billion throughout 2026, marking a historic sales year for the local market.",
    "why": "Annual sales figures give investors a clear picture of market depth and buyer demand.",
-   "age_hours": 22.4,
+   "age_hours": 23.6,
    "topic": "Supply & market reports"
   },
   {
@@ -60,18 +60,18 @@
    "headline": "Court Mandates Dhs6.2 Million Refund for Failed Deal",
    "summary": "A Dubai court instructed an individual to return millions following a disputed real estate transaction.",
    "why": "Highlights legal enforcement and court rulings in local property disputes.",
-   "age_hours": 13.3,
+   "age_hours": 14.5,
    "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 10,
- "count_fetched": 327,
+ "count_relevant": 11,
+ "count_fetched": 332,
  "feed_errors": {
   "Reserve Bank of India": "ParseError",
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (saved from an earlier run)",
- "as_of": "2027-01-02T13:38+04:00",
- "saved_at": "2027-01-02T13:38+04:00"
+ "mode": "AI summaries (gemini)",
+ "as_of": "2027-01-02T14:50+04:00",
+ "saved_at": "2027-01-02T14:50+04:00"
 }

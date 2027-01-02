@@ -199,6 +199,15 @@
    "category": "Supply & market reports",
    "impact": "Medium",
    "impact_reason": "Shifts buyer demand dynamics in the property market."
+  },
+  "bbc66bca5678": {
+   "relevant": true,
+   "headline": "Dubai Property Records 10,848 Sales in November 2026",
+   "summary": "November 2026 saw nearly 11,000 property transactions in Dubai. The report details total sales value and median apartment prices.",
+   "why": "Provides important monthly market performance data for sales volume and median apartment prices.",
+   "category": "Supply & market reports",
+   "impact": "Medium",
+   "impact_reason": "Highlights monthly market activity and apartment pricing trends."
   }
  }
 }
