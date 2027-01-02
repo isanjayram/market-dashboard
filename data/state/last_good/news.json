@@ -21,28 +21,51 @@
    "headline": "2027 Outlook Favors Tenants and Buyers in Negotiations",
    "summary": "New tenant rents have dropped below renewal rates, encouraging relocation. Meanwhile, thousands of upcoming housing units provide increased leverage for buyers.",
    "why": "Shifts market dynamics and negotiating power for buyers and renters.",
-   "age_hours": 16.8,
+   "age_hours": 17.6,
    "topic": "Supply & market reports",
-   "more": 4
+   "more": 3
   },
   {
-   "id": "2fcb0ad0f29f",
-   "title": "W Capital: Dubai Real Estate records third-highest annual sales in its history at AED 475bln in 2026",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0J4TE1vbWNDZjVmVUIxeXItYjlaZ0J2aVZfT2otRXlQNzhaZUFMNlU2WUExLTRlWmZsa3ZKa1J0bm9YZlQ1czlvV1hBN0NMdmpmWnBpc3h3NW0tNnhXZ19INjNMbWlSSndBUHQ5LU43SnlHMnFyTXd4TnpIZ3JucjhzcXp0ZktLbVJ5VmNHV2JoeVk2V1oyOFVtWmM2c0tUa0dNMWVqVlBrMURSYkNqQngzUVlzS2tQMkwtQkpPTFF6TGxxamN2c1hmeU8yN2ZpSGdVb0xoaGhRUGxMbXpEbmNyR1NxQWVPaGRReGhCa25ENWs?oc=5",
-   "source": "Zawya",
+   "id": "bbc66bca5678",
+   "title": "Dubai Property November 2026: 10,848 Sales, Value and Median Apartment Prices",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUNweFZ5WkZvOEdrZThoWDhRQjlieVFhUC1Ca2JJZUFWTzR6bk12bkJJUW9JUDF3UVdFLXhfUjlad1RGMEYxWlRKUHd5LXpTcmltU0FuOEdZckMyWmFaS1h4OUNzckJYMWNudnBpVWVqaHRRb0tXNjB5RWpEeHhLRVFTdnUyMjRVWkVLY0FhWFhBSVczUE9nS2VtajV3MkplRlRITDJZYzJwRWFPWWFuRXE5Y2w?oc=5",
+   "source": "stupidDOPE",
    "kind": "search",
-   "published": "2027-01-01T15:15+04:00",
+   "published": "2027-01-02T14:33+04:00",
    "tags": [],
    "teaser": "",
    "category": "Supply & market reports",
    "impact": "Medium",
-   "impact_reason": "Confirms strong market liquidity and buyer confidence.",
+   "impact_reason": "Highlights monthly market activity and apartment pricing trends.",
    "watch": false,
-   "headline": "Dubai Property Sector Logs Third-Highest Annual Sales Ever at AED 475 Bln",
-   "summary": "W Capital reported that Dubai property transactions reached AED 475 billion throughout 2026, marking a historic sales year for the local market.",
-   "why": "Annual sales figures give investors a clear picture of market depth and buyer demand.",
-   "age_hours": 23.6,
+   "also": [
+    "stupidDOPE",
+    "stupidDOPE"
+   ],
+   "headline": "Dubai Property Records 10,848 Sales in November 2026",
+   "summary": "November 2026 saw nearly 11,000 property transactions in Dubai. The report details total sales value and median apartment prices.",
+   "why": "Provides important monthly market performance data for sales volume and median apartment prices.",
+   "age_hours": 1.0,
    "topic": "Supply & market reports"
+  },
+  {
+   "id": "a46e9d0d1ea0",
+   "title": "Binghatti leads Dubai\u2019s real estate developers with over 15,500 units sold in 2026",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2FWa3Nlcm1uOXIyQW9OSUhKVWQxRUVXek5SelBGX2NzWlhzRktZZUV4ZF9ndWo5aTlXMGlKd0JNOTBNZV9wZmRRaDdpdXNremlOdVFVbDMyblNsZ3doeXU5OEowOEtyNHNVaXhZd19lWjNOVEkzSEk3c2t3Q3dHSVg3SHM4Z21tclFfZ1d2LUQtQlJhZW9zclFQTjBoU1pzNGc5U3Nxc09vejNmUmdQbg?oc=5",
+   "source": "\u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f\u064a \u0646\u064a\u0648\u0632",
+   "kind": "search",
+   "published": "2027-01-01T22:45+04:00",
+   "tags": [],
+   "teaser": "",
+   "category": "Developer news",
+   "impact": "Medium",
+   "impact_reason": "Reflects strong developer sales performance.",
+   "watch": false,
+   "headline": "Binghatti Tops Dubai Sales with 15,500 Units in 2026",
+   "summary": "Binghatti achieved the highest sales among Dubai developers by moving over 15,500 residential units this year. The strong sales performance highlights ongoing high demand for the company's properties.",
+   "why": "It shows shifting sales distribution among major local developers.",
+   "age_hours": 16.8,
+   "topic": "binghatti"
   },
   {
    "id": "3e9045cb03f1",
@@ -60,18 +83,18 @@
    "headline": "Court Mandates Dhs6.2 Million Refund for Failed Deal",
    "summary": "A Dubai court instructed an individual to return millions following a disputed real estate transaction.",
    "why": "Highlights legal enforcement and court rulings in local property disputes.",
-   "age_hours": 14.5,
+   "age_hours": 15.3,
    "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
  "count_relevant": 11,
- "count_fetched": 332,
+ "count_fetched": 335,
  "feed_errors": {
   "Reserve Bank of India": "ParseError",
   "Khaleej Times": "HTTPError"
  },
  "mode": "AI summaries (gemini)",
- "as_of": "2027-01-02T14:50+04:00",
- "saved_at": "2027-01-02T14:50+04:00"
+ "as_of": "2027-01-02T15:34+04:00",
+ "saved_at": "2027-01-02T15:34+04:00"
 }

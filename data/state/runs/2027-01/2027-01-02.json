@@ -1,30 +1,30 @@
 {
- "started": "2027-01-02T14:50:35+04:00",
- "finished": "2027-01-02T14:50:51+04:00",
- "llm_calls": 1,
+ "started": "2027-01-02T15:34:06+04:00",
+ "finished": "2027-01-02T15:34:26+04:00",
+ "llm_calls": 2,
  "llm_cap": 20,
  "modules": {
   "dld_sales": {
    "status": "failed",
-   "error": "SourceError: data.dubai listing returned HTTP 200 (text/html; charset=utf-8), not JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 5710785595792780408<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>",
-   "seconds": 2.9
+   "error": "SourceError: data.dubai listing returned HTTP 200 (text/html; charset=utf-8), not JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 5710785595809099130<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>",
+   "seconds": 2.0
   },
   "pulse": {
    "status": "ok",
    "rows": 406309,
    "as_of": "2026-11-26",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "news": {
    "status": "ok",
-   "top": 3,
+   "top": 4,
    "relevant": 11,
    "mode": "AI summaries (gemini)",
    "feed_errors": {
     "Reserve Bank of India": "ParseError",
     "Khaleej Times": "HTTPError"
    },
-   "seconds": 10.7
+   "seconds": 15.7
   },
   "archive": {
    "status": "ok",
@@ -39,7 +39,7 @@
   "rent": {
    "status": "ok",
    "has_data": false,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "developers": {
    "status": "ok",
@@ -47,7 +47,7 @@
   },
   "landmarks": {
    "status": "ok",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "listings": {
    "status": "ok",
@@ -56,12 +56,12 @@
    "missing": 0,
    "error": 0,
    "news": 0,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "brief": {
    "status": "ok",
    "mode": "AI (gemini)",
-   "seconds": 0.0
+   "seconds": 0.9
   },
   "render": {
    "status": "ok",
@@ -74,6 +74,6 @@
   }
  },
  "traces": {
-  "dld_sales": "Traceback (most recent call last):\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/runlog.py\", line 34, in step\n    yield entry\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/run.py\", line 65, in main\n    s.update(refresh_sales(con, args.files))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/run.py\", line 41, in refresh_sales\n    listing, paths = dld.fetch_bulk_files(SETTINGS[\"dld\"][\"transactions_dataset\"], \"transactions\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/dld.py\", line 125, in fetch_bulk_files\n    listing = list_bulk(dataset_id)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/dld.py\", line 82, in list_bulk\n    raise SourceError(f\"data.dubai listing returned HTTP {r.status_code} \"\npipeline.dld.SourceError: data.dubai listing returned HTTP 200 (text/html; charset=utf-8), not JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 5710785595792780408<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\n"
+  "dld_sales": "Traceback (most recent call last):\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/runlog.py\", line 34, in step\n    yield entry\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/run.py\", line 65, in main\n    s.update(refresh_sales(con, args.files))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/run.py\", line 41, in refresh_sales\n    listing, paths = dld.fetch_bulk_files(SETTINGS[\"dld\"][\"transactions_dataset\"], \"transactions\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/dld.py\", line 125, in fetch_bulk_files\n    listing = list_bulk(dataset_id)\n              ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/market-dashboard/market-dashboard/pipeline/dld.py\", line 82, in list_bulk\n    raise SourceError(f\"data.dubai listing returned HTTP {r.status_code} \"\npipeline.dld.SourceError: data.dubai listing returned HTTP 200 (text/html; charset=utf-8), not JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 5710785595809099130<br><br><a href='javascript:history.back();'>[Go Back]</a></body></html>\n"
  }
 }
