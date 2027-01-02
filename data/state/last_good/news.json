@@ -21,31 +21,9 @@
    "headline": "2027 Outlook Favors Tenants and Buyers in Negotiations",
    "summary": "New tenant rents have dropped below renewal rates, encouraging relocation. Meanwhile, thousands of upcoming housing units provide increased leverage for buyers.",
    "why": "Shifts market dynamics and negotiating power for buyers and renters.",
-   "age_hours": 13.7,
+   "age_hours": 15.6,
    "topic": "Supply & market reports",
    "more": 3
-  },
-  {
-   "id": "f1e9b1aac567",
-   "title": "Dubai flights delayed or cancelled after partial UAE airspace closure",
-   "link": "https://gulfnews.com/business/aviation/dubai-flights-delayed-or-cancelled-after-partial-uae-airspace-closure-1.500803014",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2027-01-02T07:52+04:00",
-   "tags": [
-    "Aviation",
-    "Dubai"
-   ],
-   "teaser": "Dubai: Some flights at Dubai International (DXB) and Al Maktoum International Airport (DWC) have been delayed or cancelled following a temporary partial closure of UAE airspace early Saturday morning, Dubai Airports confirmed. In an update on X, the airport operator described the closure as \u201can exceptional precautionary measure amid evolving regional developments\u201d. Get updated faster and for FREE:",
-   "category": "Infrastructure",
-   "impact": "Medium",
-   "impact_reason": "Briefly disrupts travel and investor arrivals.",
-   "watch": false,
-   "headline": "UAE Airspace Closure Causes Dubai Airport Flight Disruptions",
-   "summary": "Temporary partial airspace closure led to flight cancellations and delays at Dubai airports. Airport operators confirmed the schedule impacts following the early morning restriction.",
-   "why": "Air travel disruptions affect business travel and investor arrivals in Dubai.",
-   "age_hours": 3.9,
-   "topic": "Infrastructure"
   },
   {
    "id": "2fcb0ad0f29f",
@@ -63,30 +41,8 @@
    "headline": "Dubai Property Sector Logs Third-Highest Annual Sales Ever at AED 475 Bln",
    "summary": "W Capital reported that Dubai property transactions reached AED 475 billion throughout 2026, marking a historic sales year for the local market.",
    "why": "Annual sales figures give investors a clear picture of market depth and buyer demand.",
-   "age_hours": 20.5,
+   "age_hours": 22.4,
    "topic": "Supply & market reports"
-  },
-  {
-   "id": "c8fdc1ffa901",
-   "title": "Robots are clocking in. Are UAE residents ready?",
-   "link": "https://gulfnews.com/business/property/robots-are-clocking-in-are-uae-residents-ready-1.500802504",
-   "source": "Gulf News",
-   "kind": "outlet",
-   "published": "2027-01-02T08:00+04:00",
-   "tags": [
-    "Property",
-    "Technology"
-   ],
-   "teaser": "Abu Dhabi: Its 2027, so get ready to share your lobby with robots. If you are someone living in Aldar Estate properties in the UAE or plan to do so in the future, be prepared to see these machines quite up close to home. They will be seen cleaning floors, they will be able to report on faults and also work beside people who keep the permise running. With Khidmah, which provides facilities manageme",
-   "category": "Infrastructure",
-   "impact": "Low",
-   "impact_reason": "Technology integration has minor market effect.",
-   "watch": false,
-   "headline": "Aldar Estate Introduces Service Robots in Properties",
-   "summary": "Robotic units will soon handle floor cleaning and fault reporting in UAE communities. Residents can expect to encounter these machines starting in 2027.",
-   "why": "Introduces new property technology trends in regional residential communities.",
-   "age_hours": 3.7,
-   "topic": "Infrastructure"
   },
   {
    "id": "3e9045cb03f1",
@@ -104,18 +60,18 @@
    "headline": "Court Mandates Dhs6.2 Million Refund for Failed Deal",
    "summary": "A Dubai court instructed an individual to return millions following a disputed real estate transaction.",
    "why": "Highlights legal enforcement and court rulings in local property disputes.",
-   "age_hours": 11.4,
+   "age_hours": 13.3,
    "topic": "Regulation & fees"
   }
  ],
  "window_hours": 24,
- "count_relevant": 12,
- "count_fetched": 326,
+ "count_relevant": 10,
+ "count_fetched": 327,
  "feed_errors": {
   "Reserve Bank of India": "ParseError",
   "Khaleej Times": "HTTPError"
  },
- "mode": "AI summaries (gemini)",
- "as_of": "2027-01-02T11:43+04:00",
- "saved_at": "2027-01-02T11:43+04:00"
+ "mode": "AI summaries (saved from an earlier run)",
+ "as_of": "2027-01-02T13:38+04:00",
+ "saved_at": "2027-01-02T13:38+04:00"
 }
